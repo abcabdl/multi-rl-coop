@@ -1,0 +1,50 @@
+[
+ {
+  "name": "p0_smoke",
+  "gpus": 1,
+  "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen8b own_c0 99 2 4.13 /data/fd/zhangrunzhe/h100_results/qwen8b/runs/smoke_own_c0_s99",
+  "after": []
+ },
+ {
+  "name": "p0_mistral7b_audit",
+  "gpus": 1,
+  "cmd": "source ops/h200/env.sh && ops/h200/audit.sh mistral7b /data/fd/zhangrunzhe/h100_results/mistral7b/audit c0 cost",
+  "after": []
+ },
+ {
+  "name": "p0_mistral7b_base",
+  "gpus": 1,
+  "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh mistral7b /data/fd/zhangrunzhe/h100_results/mistral7b/base_gate LHRSWDK base=BASE base_b=BASE && $PY -m analysis.h200_gates base /data/fd/zhangrunzhe/h100_results/mistral7b/base_gate base base_b",
+  "after": []
+ },
+ {
+  "name": "p0_q32_audit",
+  "gpus": 2,
+  "cmd": "source ops/h200/env.sh && ops/h200/audit.sh qwen32b /data/fd/zhangrunzhe/h100_results/qwen32b/audit c0 cost",
+  "after": []
+ },
+ {
+  "name": "p0_anchor",
+  "gpus": 1,
+  "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen8b team_c0 10 20 6.54 /data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10",
+  "after": [
+   "p0_smoke"
+  ]
+ },
+ {
+  "name": "p0_anchor_dev",
+  "gpus": 1,
+  "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh qwen8b /data/fd/zhangrunzhe/h100_results/qwen8b/dev LHRSWDK base=BASE base_b=BASE team20_s10=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+  "after": [
+   "p0_anchor"
+  ]
+ },
+ {
+  "name": "p0_full_smoke",
+  "gpus": 2,
+  "cmd": "source ops/h200/env.sh && ops/h200/train_full.sh qwen8b team_c0 99 2 5e-6 6.54 /data/fd/zhangrunzhe/h100_results/fullft/smoke",
+  "after": [
+   "p0_smoke"
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+{
+  "capture_utc": "2026-10-22T09:01:32.411961+00:00",
+  "historical_queue_launch": {
+    "command": "SECOND_FAMILY=mistral7b HOST_PROFILE=h100 bash ops/h200/run.sh p0",
+    "provenance": "Prior execution record and P0_EXECUTION.json; not a live process capture"
+  },
+  "anchor_training": {
+    "queue_job": {
+      "name": "p0_anchor",
+      "gpus": 1,
+      "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen8b team_c0 10 20 6.54 /data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10",
+      "after": [
+        "p0_smoke"
+      ]
+    },
+    "physical_gpus": [
+      "7"
+    ],
+    "vllm_port": 21040,
+    "effective_arguments_file": "recorded/qwen8b/runs/team_c0_s10/run/config_train_team_c0.json",
+    "gpu_mapping_evidence": "queue.log"
+  },
+  "anchor_evaluation": {
+    "queue_job": {
+      "name": "p0_anchor_dev",
+      "gpus": 1,
+      "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh qwen8b /data/fd/zhangrunzhe/h100_results/qwen8b/dev LHRSWDK base=BASE base_b=BASE team20_s10=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+      "after": [
+        "p0_anchor"
+      ]
+    },
+    "physical_gpus": [
+      "5"
+    ],
+    "vllm_port": 21050,
+    "effective_client_argv_reconstructed": [
+      "/data/fd/zhangrunzhe/.venv/bin/python",
+      "-u",
+      "-m",
+      "eval.dose_eval",
+      "--base",
+      "/data/fd/zhangrunzhe/models/qwen3-8b-b968826",
+      "--blocks",
+      "LHRSWDK",
+      "--output",
+      "/data/fd/zhangrunzhe/h100_results/qwen8b/dev",
+      "base=BASE",
+      "base_b=BASE",
+      "team20_s10=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020"
+    ],
+    "reconstruction_evidence": "jobs.json, evaluator manifest, ops/h200/eval_dev.sh at baseline 0be6654; server argv are original recorded JSON"
+  },
+  "scope_note": "All available P0/preflight server argv and train/audit effective config JSON are included under recorded/. Failed startup attempts are retained. No complete historical environment dump exists in this bundle; current installed package versions are labeled separately."
+}

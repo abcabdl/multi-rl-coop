@@ -1,0 +1,16 @@
+{
+  "base_commit": "0be6654c2cf75e4f200b50d866b2e94ad925d20a",
+  "captured_utc": "2026-10-22T09:01:32.411961+00:00",
+  "archived_patch_identical_to_current_git_diff": true,
+  "execution_source_hashes_match_recorded_P0_EXECUTION": true,
+  "anchor_training_source_hashes_match_training_contract": true,
+  "source_sha256": {
+    "ops/h200/env.sh": "865cf849a54783eedf75c6160c2c919f2d16a8d35e901cc7bd3c6164710c4273",
+    "ops/h200/lib.sh": "26534b595e23bc6a51cc888234bbf6946bc9bba112a8da9f56c099dacdd3d19a",
+    "ops/h200/plan_jobs.py": "61229bed267c566ad3ae647817f61bb994394ca33fbbde32bc444e6c224cd1e1",
+    "ops/h200/setup_env.sh": "b77a425fb1232ec11356c57ecd6672d6035af38908358d8737a29828c586c07d",
+    "ops/rl_window.py": "66e5cfb802ccdd049bc8a424c54df9f03cbe8faf0c49cbdf0eb195ba6612fb32",
+    "train/grpo.py": "02caa3d919ef5269634c48dcc3a90ffb725c3f26f89c7466aff1b4bcf78d6846",
+    "train/grpo_full.py": "1d77a465512759d9174342f49beaf1b5acd2950fc9d0810b3885686880e9a4cc"
+  }
+}

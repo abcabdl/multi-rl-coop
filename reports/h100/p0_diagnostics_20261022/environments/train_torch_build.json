@@ -1,0 +1,7 @@
+{
+  "torch_runtime_version": "2.6.0+cu124",
+  "torch_build_cuda": "12.4",
+  "torch_git_version": "2236df1770800ffea5697b11b0bb0d910b2e59e1",
+  "cuda_initialized": false,
+  "collection_method": "Import torch with CUDA_VISIBLE_DEVICES empty; read build metadata only; no CUDA initialization or model load"
+}

@@ -1,0 +1,169 @@
+{
+  "captured_utc": "2026-10-22T09:01:32.411961+00:00",
+  "method": "SHA-256 streamed from retained files during packaging; not claimed to have been recorded at initialization time",
+  "scope": "Anchor initialization it0000; saved checkpoints it0010 and it0020 plus their source adapters; includes optimizer and config hashes, excludes file contents",
+  "files": [
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0000/README.md",
+      "bytes": 5242,
+      "mtime_ns": 1792652978047434000,
+      "sha256": "05d837894cb64ced4e3df14a6b140d9dc32d5c62b29fcf484b2c9692e42233b6"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0000/adapter_config.json",
+      "bytes": 1199,
+      "mtime_ns": 1792652978230088406,
+      "sha256": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0000/adapter_model.safetensors",
+      "bytes": 174655536,
+      "mtime_ns": 1792652978228521809,
+      "sha256": "532170e7d98ee5fd78b8e4f88b32fafba677d7248318548d06faa1d230a67a01"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0000/optimizer.pt",
+      "bytes": 2344,
+      "mtime_ns": 1792652978231240152,
+      "sha256": "31f822ff7d72e11a9dab188f3bba096b6bf03b982b43259df28f616dd1449c29"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0010/README.md",
+      "bytes": 5242,
+      "mtime_ns": 1792654648159458000,
+      "sha256": "05d837894cb64ced4e3df14a6b140d9dc32d5c62b29fcf484b2c9692e42233b6"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0010/adapter_config.json",
+      "bytes": 1199,
+      "mtime_ns": 1792654648364297585,
+      "sha256": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0010/adapter_model.safetensors",
+      "bytes": 174655536,
+      "mtime_ns": 1792654648353889910,
+      "sha256": "e66b29aac508465fe813a4f30038f69cca6037d71a5d8fc04b1511722fb54c0b"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0010/optimizer.pt",
+      "bytes": 349601274,
+      "mtime_ns": 1792654648656625468,
+      "sha256": "5d430ee0b4f85c11ef45760648153360a0bd6e0af6c4b4ecc58dc43a5fa661de"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0020/README.md",
+      "bytes": 5242,
+      "mtime_ns": 1792656404606874000,
+      "sha256": "05d837894cb64ced4e3df14a6b140d9dc32d5c62b29fcf484b2c9692e42233b6"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0020/adapter_config.json",
+      "bytes": 1199,
+      "mtime_ns": 1792656404815430202,
+      "sha256": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0020/adapter_model.safetensors",
+      "bytes": 174655536,
+      "mtime_ns": 1792656404804269918,
+      "sha256": "20469c4b93fdd5e0956bd93976f92bbfeb4a0153511b48f35c89ccf9675313df"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/run/adapters/it0020/optimizer.pt",
+      "bytes": 349601274,
+      "mtime_ns": 1792656405097324109,
+      "sha256": "c2c4dde83e66728e79f85f8763e5aadc4149989f5744414a847760be0667f98c"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0010/README.md",
+      "bytes": 5242,
+      "mtime_ns": 1792656410916298000,
+      "sha256": "05d837894cb64ced4e3df14a6b140d9dc32d5c62b29fcf484b2c9692e42233b6"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0010/adapter_config.json",
+      "bytes": 1199,
+      "mtime_ns": 1792656410969651355,
+      "sha256": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0010/adapter_model.safetensors",
+      "bytes": 174655536,
+      "mtime_ns": 1792656410969325898,
+      "sha256": "e66b29aac508465fe813a4f30038f69cca6037d71a5d8fc04b1511722fb54c0b"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0010/optimizer.pt",
+      "bytes": 349601274,
+      "mtime_ns": 1792656411359468583,
+      "sha256": "5d430ee0b4f85c11ef45760648153360a0bd6e0af6c4b4ecc58dc43a5fa661de"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020/README.md",
+      "bytes": 5242,
+      "mtime_ns": 1792656411364196000,
+      "sha256": "05d837894cb64ced4e3df14a6b140d9dc32d5c62b29fcf484b2c9692e42233b6"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020/adapter_config.json",
+      "bytes": 1199,
+      "mtime_ns": 1792656411417114304,
+      "sha256": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020/adapter_model.safetensors",
+      "bytes": 174655536,
+      "mtime_ns": 1792656411416839847,
+      "sha256": "20469c4b93fdd5e0956bd93976f92bbfeb4a0153511b48f35c89ccf9675313df"
+    },
+    {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020/optimizer.pt",
+      "bytes": 349601274,
+      "mtime_ns": 1792656411849820069,
+      "sha256": "c2c4dde83e66728e79f85f8763e5aadc4149989f5744414a847760be0667f98c"
+    }
+  ],
+  "export_comparisons": [
+    {
+      "checkpoint": "it0010",
+      "file": "README.md",
+      "source_and_export_sha256_equal": true
+    },
+    {
+      "checkpoint": "it0010",
+      "file": "adapter_config.json",
+      "source_and_export_sha256_equal": true
+    },
+    {
+      "checkpoint": "it0010",
+      "file": "adapter_model.safetensors",
+      "source_and_export_sha256_equal": true
+    },
+    {
+      "checkpoint": "it0010",
+      "file": "optimizer.pt",
+      "source_and_export_sha256_equal": true
+    },
+    {
+      "checkpoint": "it0020",
+      "file": "README.md",
+      "source_and_export_sha256_equal": true
+    },
+    {
+      "checkpoint": "it0020",
+      "file": "adapter_config.json",
+      "source_and_export_sha256_equal": true
+    },
+    {
+      "checkpoint": "it0020",
+      "file": "adapter_model.safetensors",
+      "source_and_export_sha256_equal": true
+    },
+    {
+      "checkpoint": "it0020",
+      "file": "optimizer.pt",
+      "source_and_export_sha256_equal": true
+    }
+  ]
+}

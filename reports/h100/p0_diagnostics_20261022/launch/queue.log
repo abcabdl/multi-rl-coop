@@ -1,0 +1,19 @@
+2026-10-22T07:01:21Z p0_smoke start on gpus 0 port 21000
+2026-10-22T07:01:21Z p0_mistral7b_audit start on gpus 1 port 21010
+2026-10-22T07:01:21Z p0_mistral7b_base start on gpus 2 port 21020
+2026-10-22T07:01:21Z p0_q32_audit start on gpus 3,4 port 21030
+2026-10-22T07:02:01Z p0_mistral7b_audit exit 1 (gpus 1)
+2026-10-22T07:02:01Z p0_mistral7b_base exit 1 (gpus 2)
+2026-10-22T07:03:11Z p0_mistral7b_audit start on gpus 5 port 21010
+2026-10-22T07:03:11Z p0_mistral7b_base start on gpus 6 port 21020
+2026-10-22T07:06:11Z p0_mistral7b_audit exit 0 (gpus 5)
+2026-10-22T07:07:01Z p0_q32_audit exit 0 (gpus 3,4)
+2026-10-22T07:08:41Z p0_smoke exit 0 (gpus 0)
+2026-10-22T07:08:41Z p0_anchor start on gpus 7 port 21040
+2026-10-22T07:08:41Z p0_full_smoke start on gpus 1,2 port 21060
+2026-10-22T07:15:11Z p0_mistral7b_base exit 3 (gpus 6)
+2026-10-22T07:17:41Z p0_full_smoke exit 0 (gpus 1,2)
+2026-10-22T08:06:51Z p0_anchor exit 0 (gpus 7)
+2026-10-22T08:06:51Z p0_anchor_dev start on gpus 5 port 21050
+2026-10-22T08:30:21Z p0_anchor_dev exit 0 (gpus 5)
+2026-10-22T08:30:21Z queue finished; failed/skipped: ['p0_mistral7b_base']
