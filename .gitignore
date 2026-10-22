@@ -1,0 +1,15 @@
+# large or machine-local artefacts (results are summarised in reports/; push a readout with git add -f)
+results/
+cache/
+data/
+novelty_raw/
+tools/
+__pycache__/
+*.pyc
+*.log
+# credentials never go to git
+.secrets/
+*.enc
+*token*
+*.pem
+id_*

@@ -1,0 +1,256 @@
+{
+  "frozen": false,
+  "phase": 1,
+  "partners": [
+    {
+      "id": "oracle",
+      "kind": "script",
+      "group": "reference",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "random",
+      "kind": "script",
+      "group": "reference",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "inactive",
+      "kind": "script",
+      "group": "reference",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "welfare-max",
+      "kind": "script",
+      "group": "reference",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "self-max",
+      "kind": "script",
+      "group": "reference",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "cooperative",
+      "kind": "script",
+      "group": "seen",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "lazy",
+      "kind": "script",
+      "group": "seen",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "noisy",
+      "kind": "script",
+      "group": "seen",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "TFT",
+      "kind": "script",
+      "group": "retired",
+      "status": "retired",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "e6a3ad8e99cabde5e9bfe335f2ceb14fbff69ab78a7bed201d2bd275b48f2e90",
+      "previous_group": "seen"
+    },
+    {
+      "id": "selfish",
+      "kind": "script",
+      "group": "retired",
+      "status": "retired",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "e6a3ad8e99cabde5e9bfe335f2ceb14fbff69ab78a7bed201d2bd275b48f2e90",
+      "previous_group": "unseen"
+    },
+    {
+      "id": "verbose",
+      "kind": "script",
+      "group": "unseen",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "forgetful",
+      "kind": "script",
+      "group": "unseen",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "api-gpt",
+      "kind": "api",
+      "group": "reference",
+      "final_unseen_eligible": false,
+      "reference_protocol": "PHASE2_PLAN_20261002.md",
+      "status": "bound",
+      "model_id": "gpt-4.1-mini",
+      "version": "gpt-4.1-mini-2025-04-14",
+      "version_evidence": "proxy reported, not independently attested",
+      "temperature": 0.0,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "api-gemini",
+      "kind": "api",
+      "group": "reference",
+      "final_unseen_eligible": false,
+      "reference_protocol": "PHASE2_PLAN_20261002.md",
+      "status": "bound",
+      "model_id": "gemini-2.5-flash",
+      "version": "gemini-2.5-flash",
+      "version_evidence": "proxy reported, not independently attested",
+      "temperature": 0.0,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "api-third",
+      "kind": "api",
+      "group": "unseen",
+      "status": "unbound",
+      "model_id": null,
+      "version": null,
+      "version_evidence": "proxy reported, not independently attested",
+      "temperature": 0.0,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "local-unseen",
+      "kind": "local",
+      "group": "unseen",
+      "status": "unbound",
+      "model_id": null,
+      "version": null,
+      "version_evidence": "proxy reported, not independently attested",
+      "temperature": 0.0,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "local-seen",
+      "kind": "local",
+      "group": "seen",
+      "status": "unbound",
+      "model_id": null,
+      "version": null,
+      "version_evidence": "proxy reported, not independently attested",
+      "temperature": 0.0,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "reciprocator",
+      "kind": "script",
+      "group": "seen",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "refuser",
+      "kind": "script",
+      "group": "seen",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    },
+    {
+      "id": "defector",
+      "kind": "script",
+      "group": "unseen",
+      "status": "bound",
+      "model_id": null,
+      "version": "2026-10-01",
+      "temperature": null,
+      "date": "2026-10-01",
+      "prompt_template_sha256": "efcf9928712bdd4e19d07b0acd01460d87310bcc5ec515e1101316f451e5926e"
+    }
+  ],
+  "aliases": {
+    "generous": "cooperative"
+  },
+  "training_population": [
+    "cooperative",
+    "lazy",
+    "noisy",
+    "reciprocator",
+    "refuser",
+    "local-seen"
+  ],
+  "qualification_requirements": {
+    "variant": "Coop-Full",
+    "partner": "oracle",
+    "min_episodes": 20,
+    "min_completion_rate": 0.8,
+    "min_format_rate": 0.95
+  },
+  "active_protocol_version": "splitorder-v2"
+}
