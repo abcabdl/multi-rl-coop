@@ -1,0 +1,2 @@
+2026-10-22T12:16:11Z [bounded_team_c0_s12] train qwen8b team_c0 s12 -> 20 (sigma 6.54, vLLM gpus 5 util 0.40, trainer gpus 5)
+2026-10-22T13:14:29Z [bounded_team_c0_s12] end team_c0 s12 iterations=20/20 rc=0

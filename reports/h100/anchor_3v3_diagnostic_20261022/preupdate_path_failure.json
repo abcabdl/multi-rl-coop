@@ -1,0 +1,21 @@
+{
+  "reason": "AutoTokenizer path heuristic matched dia in anchor_diagnostic, constructed DiaTokenizer without a chat template, all first-rollout requests failed HTTP400 before inference/update. Move to original qwen8b/runs naming layout; no sampling or training parameter changes.",
+  "runs": {
+    "11": {
+      "old_path": "/data/fd/zhangrunzhe/h100_results/anchor_diagnostic_s11_s12_20261022/h100_team_c0_s11",
+      "new_path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022",
+      "completed_iterations": 0,
+      "rollouts_written": 0,
+      "initial_sha256": "9325952cb872645e9e47bf3bfee861ed244d95b3c9bddb69ca6ec61e57a660f7"
+    },
+    "12": {
+      "old_path": "/data/fd/zhangrunzhe/h100_results/anchor_diagnostic_s11_s12_20261022/h100_team_c0_s12",
+      "new_path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022",
+      "completed_iterations": 0,
+      "rollouts_written": 0,
+      "initial_sha256": "eafdc7b0ca1931376b3941f597b388212c933781cfe41068de30bdc3d76c01c0"
+    }
+  },
+  "training_budget_unchanged": true,
+  "utc": "2026-10-22T12:15:49.287711+00:00"
+}

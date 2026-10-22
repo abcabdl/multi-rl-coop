@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-22T14:34:58.041361+00:00",
+  "supersedes": "The phrase all first-rollout requests failed before inference in preupdate_path_failure.json is too broad. Each startup allowed 8 Base-partner requests to succeed. Policy adapter requests failed during chat-template preprocessing. No complete rollout file, optimizer update, or iteration was produced.",
+  "runs": {
+    "11": {
+      "successful_chat_requests": 8,
+      "failed_chat_requests": 68,
+      "logged_successful_requests_all_use_base": true,
+      "completed_iterations": 0,
+      "completed_rollout_files": 0,
+      "optimizer_updates": 0
+    },
+    "12": {
+      "successful_chat_requests": 8,
+      "failed_chat_requests": 66,
+      "logged_successful_requests_all_use_base": true,
+      "completed_iterations": 0,
+      "completed_rollout_files": 0,
+      "optimizer_updates": 0
+    }
+  }
+}

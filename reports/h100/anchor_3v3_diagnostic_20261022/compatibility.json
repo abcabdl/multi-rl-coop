@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-22T13:14:55.661144+00:00",
+  "endpoints": {
+    "gpu5_s10": {
+      "path": "/data/fd/zhangrunzhe/imported/gpu5_team20_s10/checkpoints/it0020",
+      "weights_sha256": "d535074a7ff09858a3863472414858537844ecb3511bcefe67d5ac7b0d395483",
+      "config_sha256": "f6b0817a6c2e3c6e9693ab8e33a806a24bee25674c0fc6f09223a53a267b6ccd",
+      "tensor_count": 504,
+      "base_tokenizer_matches": true
+    },
+    "gpu5_s11": {
+      "path": "/data/fd/zhangrunzhe/imported/gpu5_team20_s11/checkpoints/it0020",
+      "weights_sha256": "336851013a28010f6f8fc94f141d8ce55b9875add1d8a0c9fbd284f8e0b24eae",
+      "config_sha256": "01839e53ac15438163e71070bbe088677b66ffea4b4145a578a468eafa5d5826",
+      "tensor_count": 504,
+      "base_tokenizer_matches": true
+    },
+    "gpu5_s12": {
+      "path": "/data/fd/zhangrunzhe/imported/gpu5_team20_s12/checkpoints/it0020",
+      "weights_sha256": "6562e43026b9f411e7b77204ee0d6e8626aea9ff098af41cb13aa7a221686e18",
+      "config_sha256": "6718e4e16d2a6cbdd4bda2da1002440593f561043311f138d24d64f64b8e7730",
+      "tensor_count": 504,
+      "base_tokenizer_matches": true
+    },
+    "h100_s10": {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+      "weights_sha256": "20469c4b93fdd5e0956bd93976f92bbfeb4a0153511b48f35c89ccf9675313df",
+      "config_sha256": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43",
+      "tensor_count": 504,
+      "base_tokenizer_matches": true
+    },
+    "h100_s11": {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020",
+      "weights_sha256": "0024fb238328b1d2fe399a9591f48ea714a95bfcab5bf782c41008d1866deaae",
+      "config_sha256": "5040421dc8e1a55235513c53ee1970071392bdd22d54ed5b610c94eb407b6f0d",
+      "tensor_count": 504,
+      "base_tokenizer_matches": true
+    },
+    "h100_s12": {
+      "path": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020",
+      "weights_sha256": "4874b5d2c2f96bb1addd2ad97c4f9729915bd52150d519657b1d036ab4697793",
+      "config_sha256": "5286e49275161abbd64156c09faad1cd0bb967f0cf0de6e20aac090f23506be9",
+      "tensor_count": 504,
+      "base_tokenizer_matches": true
+    }
+  },
+  "base": "/data/fd/zhangrunzhe/models/qwen3-8b-b968826",
+  "base_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "base_metadata_sha256": {
+    "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+  },
+  "evaluated_sources_sha256": {
+    "eval/dose_eval.py": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+    "eval/phase2_manifest.py": "13416fe602113f09df2df47bea20a753317db5323670552316eeb3aed8aa51fa",
+    "train/grpo.py": "02caa3d919ef5269634c48dcc3a90ffb725c3f26f89c7466aff1b4bcf78d6846",
+    "splitorder/env.py": "5b81592faf484d910848c64cb04a3e79c69a88374f3366b86b14afc75717ebb5",
+    "splitorder/parse.py": "bbb762f15dbeb7de44c96f922638d0f0c2dd5f065715820e704915d64b71d5f3",
+    "splitorder/render.py": "9594c7018855a254823279f9b7924065cdf7a37bbddfe1e5127fe62d8d6f3923",
+    "splitorder/scripted.py": "535e83dc4bdc31b436e9316e367f4ff091de109f4c0ca6441d8108e3f0054e12",
+    "ops/h200/eval_dev.sh": "73073d288f40235433b625310c9fdcbb43e5078cbaa8d7f5f28f88b7469d13b6",
+    "ops/h200/env.sh": "865cf849a54783eedf75c6160c2c919f2d16a8d35e901cc7bd3c6164710c4273",
+    "ops/h200/lib.sh": "26534b595e23bc6a51cc888234bbf6946bc9bba112a8da9f56c099dacdd3d19a",
+    "ops/rl_window.py": "66e5cfb802ccdd049bc8a424c54df9f03cbe8faf0c49cbdf0eb195ba6612fb32"
+  },
+  "both_completed_20_iterations": true,
+  "initial_hashes_match_registered_values": true,
+  "contracts_match_h100_p0_except_seed": true,
+  "all_tensor_shapes_and_configs_match": true,
+  "all_adapter_tokenizers_fallback_or_match_base": true,
+  "original_dev_manifest_matches": true,
+  "stopclock_gpus": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "prior_source_audit": "h100-results 2eec7be: exact historical GPU5 sources reconstructed; active algorithm paths equivalent for this configuration"
+}

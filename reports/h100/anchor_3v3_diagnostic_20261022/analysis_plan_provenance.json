@@ -1,0 +1,9 @@
+{
+  "utc": "2026-10-22T13:14:55.661144+00:00",
+  "files": {
+    "/workspace/fudan/zhangrunzhe/anchor_diagnostic_s11_s12_20261022/analyze.py": "1aaf2d7a4f45dd93e19feceeb2778c02605ccf50fb97c27065c1003d211b373c",
+    "/workspace/fudan/zhangrunzhe/anchor_diagnostic_s11_s12_20261022/permutation.py": "ea9b3bcad7db9ccdcb7b32317974ff0fbed6e9cd92b599a6477f26ca0c2b9628",
+    "/workspace/fudan/zhangrunzhe/anchor_diagnostic_s11_s12_20261022/launch_eval_once.sh": "e525e4444cc155717ec883d85cd0046b6cfe6207be7b1c9fc1ed8ef5ad38a66f",
+    "/workspace/fudan/zhangrunzhe/anchor_diagnostic_s11_s12_20261022/preflight_eval.py": "b04d7fc257a8c17d4e3ed1057b86b61d02b89632025b795107e4a2a6f8ee1b16"
+  }
+}

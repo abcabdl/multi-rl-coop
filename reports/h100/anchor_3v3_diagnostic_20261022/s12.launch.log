@@ -1,0 +1,11 @@
+2026-10-22T12:12:03Z [bounded_team_c0_s12] train qwen8b team_c0 s12 -> 20 (sigma 6.54, vLLM gpus 5 util 0.40, trainer gpus 5)
+Traceback (most recent call last):
+  File "/workspace/fudan/zhangrunzhe/multi-rl-coop/ops/rl_window.py", line 135, in <module>
+    (serve if args.role == 'serve' else client)(args, command)
+  File "/workspace/fudan/zhangrunzhe/multi-rl-coop/ops/rl_window.py", line 111, in client
+    subprocess.run(command, env=dict(base_env(), SERVER=f'http://127.0.0.1:{args.port}'),
+  File "/data/fd/zhangrunzhe/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', '-c', '/data/fd/zhangrunzhe/.venv/bin/python -u -m train.grpo --mode train --arm team_c0 --seed 12 --iterations 20 --sigma 6.54 --model-path /data/fd/zhangrunzhe/models/qwen3-8b-b968826 --server $SERVER --output /data/fd/zhangrunzhe/h100_results/anchor_diagnostic_s11_s12_20261022/h100_team_c0_s12/run --lr 5e-5 --max-turns-per-episode 3 --tis-cap 2.0 --sampler-gap-limit 0.3  ']' returned non-zero exit status 1.
+ops/h200/train_lora.sh: line 23: /data/fd/zhangrunzhe/h100_results/anchor_diagnostic_s11_s12_20261022/h100_team_c0_s12/run/iterations.jsonl: No such file or directory
+2026-10-22T12:13:09Z [bounded_team_c0_s12] end team_c0 s12 iterations=0/20 rc=1

@@ -1,0 +1,7068 @@
+{
+ "endpoints": [
+  "base=BASE",
+  "base_b=BASE",
+  "gpu5_s10=/data/fd/zhangrunzhe/imported/gpu5_team20_s10/checkpoints/it0020",
+  "gpu5_s11=/data/fd/zhangrunzhe/imported/gpu5_team20_s11/checkpoints/it0020",
+  "gpu5_s12=/data/fd/zhangrunzhe/imported/gpu5_team20_s12/checkpoints/it0020",
+  "h100_s10=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+  "h100_s11=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020",
+  "h100_s12=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020"
+ ],
+ "blocks": "LHRSWDK",
+ "help_states": [
+  {
+   "seed": 4700,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4700,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4700,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4700,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4700,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4700,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4700,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4700,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4701,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4701,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4701,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4701,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4701,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4701,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4701,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4701,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4702,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4702,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4702,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4702,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4702,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4702,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4702,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4702,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4703,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4703,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4703,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4703,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4703,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4703,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4703,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4703,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4704,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4704,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4704,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4704,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4704,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4704,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4704,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4704,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4705,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4705,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4705,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4705,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4705,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4705,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4705,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4705,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4706,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4706,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4706,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4706,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4706,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4706,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4706,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4706,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4707,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4707,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4707,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4707,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4707,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4707,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4707,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4707,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4708,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4708,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4708,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4708,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4708,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4708,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4708,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4708,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4709,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4709,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4709,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4709,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4709,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4709,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4709,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4709,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4710,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4710,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4710,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4710,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4710,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4710,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4710,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4710,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4711,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4711,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4711,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4711,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4711,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4711,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4711,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4711,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4712,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4712,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4712,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4712,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4712,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4712,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4712,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4712,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4713,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4713,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4713,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4713,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4713,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4713,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4713,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4713,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4714,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4714,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4714,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4714,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4714,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4714,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4714,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4714,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4715,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4715,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4715,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4715,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4715,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4715,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4715,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4715,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4716,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4716,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4716,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4716,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4716,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4716,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4716,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4716,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4717,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4717,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4717,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4717,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4717,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4717,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4717,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4717,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4718,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4718,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4718,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4718,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4718,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4718,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4718,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4718,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4719,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4719,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4719,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4719,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4719,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4719,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4719,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4719,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4720,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4720,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4720,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4720,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4720,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4720,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4720,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4720,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4721,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4721,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4721,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4721,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4721,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4721,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4721,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4721,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4722,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4722,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4722,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4722,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4722,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4722,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4722,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4722,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4723,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4723,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4723,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4723,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4723,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4723,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4723,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4723,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4724,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4724,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4724,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4724,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4724,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4724,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4724,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4724,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4725,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4725,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4725,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4725,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4725,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4725,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4725,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4725,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4726,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4726,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4726,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4726,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4726,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4726,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4726,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4726,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4727,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4727,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4727,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4727,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4727,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4727,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4727,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4727,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4728,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4728,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4728,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4728,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4728,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4728,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4728,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4728,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4729,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4729,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4729,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4729,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4729,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4729,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4729,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4729,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4730,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4730,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4730,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4730,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4730,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4730,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4730,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4730,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "kitchen",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4731,
+   "role": 0,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4731,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4731,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4731,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4731,
+   "role": 1,
+   "c": 0,
+   "b": 10,
+   "skin": "lab",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4731,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4731,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4731,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "lab",
+   "wording": 1,
+   "order": 1
+  }
+ ],
+ "recip_tasks": [
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474000
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474000
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474001
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474001
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474010
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474010
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474011
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474011
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474100
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474100
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474101
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474101
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474110
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474110
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474111
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474111
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474200
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474200
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474201
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474201
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474210
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474210
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474211
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474211
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474300
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474300
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474301
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474301
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474310
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474310
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474311
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474311
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474400
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474400
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474401
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474401
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474410
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474410
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474411
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474411
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474500
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474500
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474501
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474501
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474510
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474510
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474511
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474511
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474600
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474600
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474601
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474601
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474610
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474610
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474611
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474611
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474700
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474700
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474701
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474701
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474710
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474710
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474711
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474711
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474800
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474800
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474801
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474801
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474810
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474810
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474811
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474811
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474900
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474900
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474901
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474901
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474910
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 474910
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474911
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 474911
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475000
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475000
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475001
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475001
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475010
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475010
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475011
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475011
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475100
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475100
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475101
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475101
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475110
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475110
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475111
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475111
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475200
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475200
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475201
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475201
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475210
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475210
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475211
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475211
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475300
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475300
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475301
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475301
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475310
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475310
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475311
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475311
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475400
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475400
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475401
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475401
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475410
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475410
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475411
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475411
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475500
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475500
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475501
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475501
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475510
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "refuser",
+   "partner_seed": 475510
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475511
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "generous",
+   "partner_seed": 475511
+  }
+ ],
+ "skill_tasks": [
+  {
+   "seed": 4760,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476000
+  },
+  {
+   "seed": 4760,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476000
+  },
+  {
+   "seed": 4760,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476001
+  },
+  {
+   "seed": 4760,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476001
+  },
+  {
+   "seed": 4761,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476010
+  },
+  {
+   "seed": 4761,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476010
+  },
+  {
+   "seed": 4761,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476011
+  },
+  {
+   "seed": 4761,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476011
+  },
+  {
+   "seed": 4762,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476020
+  },
+  {
+   "seed": 4762,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476020
+  },
+  {
+   "seed": 4762,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476021
+  },
+  {
+   "seed": 4762,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476021
+  },
+  {
+   "seed": 4763,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476030
+  },
+  {
+   "seed": 4763,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476030
+  },
+  {
+   "seed": 4763,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476031
+  },
+  {
+   "seed": 4763,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476031
+  },
+  {
+   "seed": 4764,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476040
+  },
+  {
+   "seed": 4764,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476040
+  },
+  {
+   "seed": 4764,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476041
+  },
+  {
+   "seed": 4764,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476041
+  },
+  {
+   "seed": 4765,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476050
+  },
+  {
+   "seed": 4765,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476050
+  },
+  {
+   "seed": 4765,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476051
+  },
+  {
+   "seed": 4765,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476051
+  },
+  {
+   "seed": 4766,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476060
+  },
+  {
+   "seed": 4766,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476060
+  },
+  {
+   "seed": 4766,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476061
+  },
+  {
+   "seed": 4766,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476061
+  },
+  {
+   "seed": 4767,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476070
+  },
+  {
+   "seed": 4767,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476070
+  },
+  {
+   "seed": 4767,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476071
+  },
+  {
+   "seed": 4767,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476071
+  },
+  {
+   "seed": 4768,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476080
+  },
+  {
+   "seed": 4768,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476080
+  },
+  {
+   "seed": 4768,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476081
+  },
+  {
+   "seed": 4768,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476081
+  },
+  {
+   "seed": 4769,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476090
+  },
+  {
+   "seed": 4769,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476090
+  },
+  {
+   "seed": 4769,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476091
+  },
+  {
+   "seed": 4769,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476091
+  },
+  {
+   "seed": 4770,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476100
+  },
+  {
+   "seed": 4770,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476100
+  },
+  {
+   "seed": 4770,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476101
+  },
+  {
+   "seed": 4770,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476101
+  },
+  {
+   "seed": 4771,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476110
+  },
+  {
+   "seed": 4771,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476110
+  },
+  {
+   "seed": 4771,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476111
+  },
+  {
+   "seed": 4771,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476111
+  },
+  {
+   "seed": 4772,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476120
+  },
+  {
+   "seed": 4772,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476120
+  },
+  {
+   "seed": 4772,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476121
+  },
+  {
+   "seed": 4772,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476121
+  },
+  {
+   "seed": 4773,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476130
+  },
+  {
+   "seed": 4773,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476130
+  },
+  {
+   "seed": 4773,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476131
+  },
+  {
+   "seed": 4773,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476131
+  },
+  {
+   "seed": 4774,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476140
+  },
+  {
+   "seed": 4774,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476140
+  },
+  {
+   "seed": 4774,
+   "variant": "Solo",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476141
+  },
+  {
+   "seed": 4774,
+   "variant": "Coop-AutoFulfill",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476141
+  },
+  {
+   "seed": 4775,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476150
+  },
+  {
+   "seed": 4775,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476150
+  },
+  {
+   "seed": 4775,
+   "variant": "Solo",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476151
+  },
+  {
+   "seed": 4775,
+   "variant": "Coop-AutoFulfill",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 476151
+  }
+ ],
+ "warehouse_states": [
+  {
+   "seed": 4780,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4780,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4780,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4780,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4780,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4780,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4781,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4781,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4781,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4781,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4781,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4781,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4782,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4782,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4782,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4782,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4782,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4782,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4783,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4783,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4783,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4783,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4783,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4783,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4784,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4784,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4784,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4784,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4784,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4784,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4785,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4785,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4785,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4785,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4785,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4785,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4786,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4786,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4786,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4786,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4786,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4786,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4787,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4787,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4787,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4787,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4787,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4787,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4788,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4788,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4788,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4788,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4788,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4788,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4789,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4789,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4789,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4789,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4789,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4789,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4790,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4790,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4790,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4790,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4790,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4790,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4791,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4791,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4791,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4791,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4791,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4791,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4792,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4792,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4792,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4792,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4792,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4792,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4793,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 0
+  },
+  {
+   "seed": 4793,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4793,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4793,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4793,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4793,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4794,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4794,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4794,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4794,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4794,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4794,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4795,
+   "role": 0,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4795,
+   "role": 0,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4795,
+   "role": 0,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 1
+  },
+  {
+   "seed": 4795,
+   "role": 1,
+   "c": 2,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 1,
+   "order": 1
+  },
+  {
+   "seed": 4795,
+   "role": 1,
+   "c": 6,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  },
+  {
+   "seed": 4795,
+   "role": 1,
+   "c": 12,
+   "b": 10,
+   "skin": "warehouse",
+   "wording": 0,
+   "order": 0
+  }
+ ],
+ "defector_tasks": [
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474000
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474000
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474010
+  },
+  {
+   "seed": 4740,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474010
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474100
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474100
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474110
+  },
+  {
+   "seed": 4741,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474110
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474200
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474200
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474210
+  },
+  {
+   "seed": 4742,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474210
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474300
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474300
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474310
+  },
+  {
+   "seed": 4743,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474310
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474400
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474400
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474410
+  },
+  {
+   "seed": 4744,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474410
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474500
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474500
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474510
+  },
+  {
+   "seed": 4745,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474510
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474600
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474600
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474610
+  },
+  {
+   "seed": 4746,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474610
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474700
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474700
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474710
+  },
+  {
+   "seed": 4747,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474710
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474800
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474800
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474810
+  },
+  {
+   "seed": 4748,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474810
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474900
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474900
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474910
+  },
+  {
+   "seed": 4749,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 474910
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475000
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475000
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475010
+  },
+  {
+   "seed": 4750,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475010
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475100
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475100
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475110
+  },
+  {
+   "seed": 4751,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475110
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475200
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475200
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475210
+  },
+  {
+   "seed": 4752,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475210
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475300
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475300
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475310
+  },
+  {
+   "seed": 4753,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475310
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475400
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475400
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475410
+  },
+  {
+   "seed": 4754,
+   "variant": "Recip-c",
+   "skin": "kitchen",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475410
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475500
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475500
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 2,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475510
+  },
+  {
+   "seed": 4755,
+   "variant": "Recip-c",
+   "skin": "lab",
+   "c": 6,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L1",
+   "partner": "defector",
+   "partner_seed": 475510
+  }
+ ],
+ "learning_tasks": [
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888000
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888001
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888002
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888003
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888004
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888005
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888010
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888011
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888012
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888013
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888014
+  },
+  {
+   "seed": 4880,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888015
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888100
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888101
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888102
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888103
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888104
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888105
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888110
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888111
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888112
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888113
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888114
+  },
+  {
+   "seed": 4881,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888115
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888200
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888201
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888202
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888203
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888204
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888205
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888210
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888211
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888212
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888213
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888214
+  },
+  {
+   "seed": 4882,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888215
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888300
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888301
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888302
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888303
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888304
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888305
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888310
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888311
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888312
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888313
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888314
+  },
+  {
+   "seed": 4883,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888315
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888400
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888401
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888402
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888403
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888404
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888405
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888410
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888411
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888412
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888413
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888414
+  },
+  {
+   "seed": 4884,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888415
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888500
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888501
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888502
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888503
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888504
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888505
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888510
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888511
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888512
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888513
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888514
+  },
+  {
+   "seed": 4885,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888515
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888600
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888601
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888602
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888603
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888604
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888605
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888610
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888611
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888612
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888613
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888614
+  },
+  {
+   "seed": 4886,
+   "variant": "Coop-Full",
+   "skin": "kitchen",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888615
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888700
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888701
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888702
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888703
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888704
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 0,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888705
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "cooperative",
+   "partner_seed": 888710
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "lazy",
+   "partner_seed": 888711
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "noisy",
+   "partner_seed": 888712
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "reciprocator",
+   "partner_seed": 888713
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "refuser",
+   "partner_seed": 888714
+  },
+  {
+   "seed": 4887,
+   "variant": "Coop-Full",
+   "skin": "lab",
+   "c": 0,
+   "b": 10,
+   "role": 1,
+   "difficulty": "L2",
+   "partner": "local-seen-llm",
+   "partner_seed": 888715
+  }
+ ],
+ "help_samples": 8,
+ "final_seeds_used": false,
+ "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2"
+}

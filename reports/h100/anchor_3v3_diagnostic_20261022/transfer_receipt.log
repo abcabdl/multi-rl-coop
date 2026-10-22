@@ -1,0 +1,30 @@
+Downloading original GPU5 seed 11 adapters (~200 MB)...
+Downloaded 32 MiB
+Downloaded 64 MiB
+Downloaded 96 MiB
+Downloaded 128 MiB
+Downloaded 160 MiB
+OK checkpoints/it0020/adapter_model.safetensors
+OK checkpoints/it0020/adapter_config.json
+OK run/adapters/it0000/adapter_model.safetensors
+OK run/adapters/it0000/adapter_config.json
+OK run/training_contract.json
+OK run/config_train_team_c0.json
+OK run/iterations.jsonl
+Verified seed 11 adapter: /data/fd/zhangrunzhe/imported/gpu5_team20_s11/checkpoints/it0020
+Transfer only. No training, inference service or evaluation was started.
+Downloading original GPU5 seed 12 adapters (~200 MB)...
+Downloaded 32 MiB
+Downloaded 64 MiB
+Downloaded 96 MiB
+Downloaded 128 MiB
+Downloaded 160 MiB
+OK checkpoints/it0020/adapter_model.safetensors
+OK checkpoints/it0020/adapter_config.json
+OK run/adapters/it0000/adapter_model.safetensors
+OK run/adapters/it0000/adapter_config.json
+OK run/training_contract.json
+OK run/config_train_team_c0.json
+OK run/iterations.jsonl
+Verified seed 12 adapter: /data/fd/zhangrunzhe/imported/gpu5_team20_s12/checkpoints/it0020
+Transfer only. No training, inference service or evaluation was started.

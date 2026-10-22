@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-10-22T12:12:02.517845+00:00",
+  "source_commit": "2a3123fa8125f7e0a9bbb832e61fc12c5fc38150",
+  "registered_plan": "reports/H100_ANCHOR_DIAGNOSTIC_20261022.md at main af88bc4",
+  "training_budget": {
+    "additional_runs": 2,
+    "seeds": [
+      11,
+      12
+    ],
+    "iterations": 20,
+    "arm": "team_c0",
+    "sigma": 6.54,
+    "layout": "one GPU per run; inference and trainer share the GPU",
+    "gpus": {
+      "11": 4,
+      "12": 5
+    },
+    "server_ports": {
+      "11": 21410,
+      "12": 21420
+    },
+    "expected_initial_adapter_sha256": {
+      "11": "9325952cb872645e9e47bf3bfee861ed244d95b3c9bddb69ca6ec61e57a660f7",
+      "12": "eafdc7b0ca1931376b3941f597b388212c933781cfe41068de30bdc3d76c01c0"
+    },
+    "source_sha256": {
+      "ops/h200/env.sh": "865cf849a54783eedf75c6160c2c919f2d16a8d35e901cc7bd3c6164710c4273",
+      "ops/h200/lib.sh": "26534b595e23bc6a51cc888234bbf6946bc9bba112a8da9f56c099dacdd3d19a",
+      "ops/h200/plan_jobs.py": "61229bed267c566ad3ae647817f61bb994394ca33fbbde32bc444e6c224cd1e1",
+      "ops/h200/setup_env.sh": "b77a425fb1232ec11356c57ecd6672d6035af38908358d8737a29828c586c07d",
+      "ops/rl_window.py": "66e5cfb802ccdd049bc8a424c54df9f03cbe8faf0c49cbdf0eb195ba6612fb32",
+      "train/grpo.py": "02caa3d919ef5269634c48dcc3a90ffb725c3f26f89c7466aff1b4bcf78d6846",
+      "train/grpo_full.py": "1d77a465512759d9174342f49beaf1b5acd2950fc9d0810b3885686880e9a4cc"
+    },
+    "retry_policy": "No extra training run, no outcome-driven extension or restart"
+  },
+  "evaluation": {
+    "attempts": 1,
+    "physical_gpu": 5,
+    "port": 21450,
+    "blocks": "LHRSWDK",
+    "endpoint_order": [
+      "base",
+      "base_b",
+      "gpu5_s10",
+      "gpu5_s11",
+      "gpu5_s12",
+      "h100_s10",
+      "h100_s11",
+      "h100_s12"
+    ],
+    "prerequisites": "Both new training runs finish 20/20; all transfer/adapter/init checks pass",
+    "sampling": "Original dose_eval, T=1, full-distribution, max_tokens=256, 8 Help samples; frozen Base partner"
+  },
+  "analysis": {
+    "primary": "H c>0 endpoint minus pooled Base, original per-state known-only estimator",
+    "bootstrap": "Paired task-seed clusters, 2000 draws, seed 0; report each endpoint and its interval",
+    "permutation": "Enumerate all C(6,3)=20 unpaired group label assignments; one-sided rank-sum (H100 lower). Report complete-separation indicator and exact p; complete separation without ties gives p=1/20.",
+    "interpretation": "Use registered separation/interleaving interpretation, while stating that interleaving does not prove equivalence or a purely random cause; three training seeds give limited precision. No task-seed CI interpreted as training-seed uncertainty.",
+    "secondary": "R own vs refuser, K conditionality, W help, L skill, unknown rates; descriptive"
+  },
+  "coordination": {
+    "stopclock_config": "/data/fd/zhangrunzhe/stopclock/results/h200/gpus.txt",
+    "stopclock_gpus": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "multi_rl_gpus": [
+      4,
+      5
+    ],
+    "eval_gpu": 5,
+    "status": "Disjoint allocation checked; no stopclock files or processes changed"
+  },
+  "restrictions": [
+    "P1-P3 remain paused",
+    "No sealed split",
+    "No selecting best endpoint",
+    "Preserve every file",
+    "No changes to thresholds, sampling or existing training parameters"
+  ]
+}
