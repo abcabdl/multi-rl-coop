@@ -1,0 +1,14 @@
+[
+  {
+    "name": "p0_llama_audit",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/audit.sh llama8b /data/fd/zhangrunzhe/h100_results/llama8b/audit c0 cost",
+    "after": []
+  },
+  {
+    "name": "p0_llama_base",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh llama8b /data/fd/zhangrunzhe/h100_results/llama8b/base_gate LHRSWDK base=BASE base_b=BASE && $PY -m analysis.h200_gates base /data/fd/zhangrunzhe/h100_results/llama8b/base_gate base base_b",
+    "after": []
+  }
+]

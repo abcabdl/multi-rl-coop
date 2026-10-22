@@ -1,0 +1,49 @@
+{
+  "checked_utc": "2026-10-22T15:13:09.986741+00:00",
+  "authenticated": true,
+  "token_role": "fineGrained",
+  "token_allows_gated_read": true,
+  "token_handling": "Read in process memory only; no login or credential persistence performed",
+  "models": [
+    {
+      "repo": "meta-llama/Llama-3.1-8B-Instruct",
+      "observed_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "files": [
+        {
+          "filename": "config.json",
+          "accessible": false,
+          "error_type": "GatedRepoError",
+          "http_status": 403,
+          "server_reason": "Your request to access model meta-llama/Llama-3.1-8B-Instruct has been rejected by the repo's authors."
+        },
+        {
+          "filename": "model-00001-of-00004.safetensors",
+          "accessible": false,
+          "error_type": "GatedRepoError",
+          "http_status": 403,
+          "server_reason": "Your request to access model meta-llama/Llama-3.1-8B-Instruct has been rejected by the repo's authors."
+        }
+      ]
+    },
+    {
+      "repo": "google/gemma-2-9b-it",
+      "observed_revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+      "files": [
+        {
+          "filename": "config.json",
+          "accessible": false,
+          "error_type": "GatedRepoError",
+          "http_status": 403,
+          "server_reason": "Access to model google/gemma-2-9b-it is restricted and you are not in the authorized list. Visit [url omitted] to ask for access."
+        },
+        {
+          "filename": "model-00001-of-00004.safetensors",
+          "accessible": false,
+          "error_type": "GatedRepoError",
+          "http_status": 403,
+          "server_reason": "Access to model google/gemma-2-9b-it is restricted and you are not in the authorized list. Visit [url omitted] to ask for access."
+        }
+      ]
+    }
+  ]
+}

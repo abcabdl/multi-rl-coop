@@ -1,0 +1,16 @@
+{
+  "LlamaForCausalLM": {
+    "source_path": "/data/fd/zhangrunzhe/.venv-vllm/lib/python3.11/site-packages/vllm/model_executor/models/llama.py",
+    "sha256": "62cf9d6f60d93725d744bff07ec9af18f822f241806754c99e357f3bbeae8ec0",
+    "class_declaration": "class LlamaForCausalLM(nn.Module, SupportsLoRA, SupportsPP):",
+    "static_supports_lora": true,
+    "gpu_validated": false
+  },
+  "Gemma2ForCausalLM": {
+    "source_path": "/data/fd/zhangrunzhe/.venv-vllm/lib/python3.11/site-packages/vllm/model_executor/models/gemma2.py",
+    "sha256": "474a639223592e0cc29f3b349cb092e71e937c7a4d09fa7323f97d0f66309ff7",
+    "class_declaration": "class Gemma2ForCausalLM(nn.Module, SupportsLoRA, SupportsPP):",
+    "static_supports_lora": true,
+    "gpu_validated": false
+  }
+}

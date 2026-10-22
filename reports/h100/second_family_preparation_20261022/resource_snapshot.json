@@ -1,0 +1,26 @@
+{
+  "checked_utc": "2026-10-22T15:13:09.986741+00:00",
+  "stopclock_gpus": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "gpu_snapshot": [
+    "0, 75148 MiB, 100 %",
+    "1, 75148 MiB, 98 %",
+    "2, 32798 MiB, 0 %",
+    "3, 34782 MiB, 0 %",
+    "4, 1 MiB, 0 %",
+    "5, 1 MiB, 0 %",
+    "6, 1 MiB, 0 %",
+    "7, 1 MiB, 0 %"
+  ],
+  "jobs_started_by_this_preparation": [],
+  "reserved_gpus": [],
+  "future_preference": [
+    4,
+    5
+  ],
+  "must_recheck_allocation_before_launch": true
+}

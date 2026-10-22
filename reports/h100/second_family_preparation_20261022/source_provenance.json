@@ -1,0 +1,36 @@
+{
+  "execution_commit": "725737be6cd33e06f3180055e710a55ef222d9bd",
+  "main_commit": "e97048de064ae16550583a6f7dbed8de67bfbf50",
+  "preexisting_local_changes": [
+    "M ops/h200/env.sh",
+    " M ops/h200/lib.sh",
+    " M ops/h200/plan_jobs.py",
+    " M ops/h200/setup_env.sh",
+    " M ops/rl_window.py",
+    " M train/grpo.py",
+    " M train/grpo_full.py"
+  ],
+  "source_sha256": {
+    "AGENTS.md": "3f6a76a3fb93553a7d2bad1f320bff226d29e042444dd2ff2f579cac3065d017",
+    "RUNBOOK_H100.md": "b6d55b119fc5447e8a51413df92dd206435b0df9c7c9a9166441a6de677335f8",
+    "reports/H100_ANCHOR_DIAGNOSTIC_20261022.md": "d04dd25d5f7f4eb95cc4441c2e5c4fcef23c90daef225a913f599dfa915ec859",
+    "reports/P7_H200_PLAN_20261020.md": "7a1d6021be34f2bcefc0af724b9fd8a09262b7e9c567bb11098fa3318ae8ff7b",
+    "analysis/h200_gates.py": "b6d6ba5718af58614cf93f716fd7a195267f42a655ac2e17eff7608a19cf103c",
+    "ops/h200/env.sh": "865cf849a54783eedf75c6160c2c919f2d16a8d35e901cc7bd3c6164710c4273",
+    "ops/h200/plan_jobs.py": "61229bed267c566ad3ae647817f61bb994394ca33fbbde32bc444e6c224cd1e1",
+    "ops/h200/setup_env.sh": "b77a425fb1232ec11356c57ecd6672d6035af38908358d8737a29828c586c07d",
+    "ops/h200/audit.sh": "35fbde54b0dd78540e3f8df361513ec8e4e0a50198eb9f3ace19e1e930f80b22",
+    "ops/h200/eval_dev.sh": "73073d288f40235433b625310c9fdcbb43e5078cbaa8d7f5f28f88b7469d13b6",
+    "ops/h200/train_lora.sh": "536198c5fa27aec1e015afa520fd89a0d722d6d0fb22c5c3afd81c0802f2e2dc",
+    "ops/rl_window.py": "66e5cfb802ccdd049bc8a424c54df9f03cbe8faf0c49cbdf0eb195ba6612fb32",
+    "train/grpo.py": "02caa3d919ef5269634c48dcc3a90ffb725c3f26f89c7466aff1b4bcf78d6846"
+  },
+  "validations": {
+    "shell_syntax_checked": 28,
+    "initial_p1_training_runs": 11,
+    "dependency_graph_resolves": true,
+    "manifests_executed": false
+  },
+  "existing_smoke_summary": "reports/h100/qwen8b_smoke_summary.json",
+  "existing_qwen_reference": "reports/h100/anchor_3v3_diagnostic_20261022/READOUT.md"
+}
