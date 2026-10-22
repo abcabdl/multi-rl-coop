@@ -18,9 +18,9 @@ VAULT=$DIR/vault.enc
 WORK=${ZRZ_CODEX_DIR:-$ROOT}
 MODEL=${ZRZ_CODEX_MODEL:-gpt-6-astra}
 SANDBOX=${ZRZ_CODEX_SANDBOX:-workspace-write}
-CODEX=$DIR/bin/codex
+CODEX=$DIR/pkg/bin/codex   # 完整包（含 codex-code-mode-host、rg、bwrap），单文件版执行命令会缺组件
 LOCK=$DIR/running.lock
-mkdir -p "$DIR/bin" && chmod 700 "$DIR"
+mkdir -p "$DIR" && chmod 700 "$DIR"
 
 if [ -z "${TMUX:-}" ]; then
   read -rp "当前不在 tmux 里，关掉网页终端 Codex 就没了（建议先 tmux new -s codex_zrz）。仍继续？[y/N] " a
@@ -32,11 +32,11 @@ if ! mkdir "$LOCK" 2>/dev/null; then
   exit 1
 fi
 
-if [ ! -x "$CODEX" ]; then  # 官方单文件版本，装在自己目录下
-  echo "安装 Codex CLI 到 $DIR/bin ..."
-  curl -fsSL https://github.com/openai/codex/releases/latest/download/codex-x86_64-unknown-linux-musl.tar.gz \
-    | tar xzf - -C "$DIR/bin"
-  mv "$DIR/bin/codex-x86_64-unknown-linux-musl" "$CODEX" && chmod 700 "$CODEX"
+if [ ! -x "$CODEX" ]; then  # 官方完整包，装在自己目录下
+  echo "安装 Codex CLI 完整包到 $DIR/pkg ..."
+  mkdir -p "$DIR/pkg"
+  curl -fsSL https://github.com/openai/codex/releases/latest/download/codex-package-x86_64-unknown-linux-musl.tar.gz \
+    | tar xzf - -C "$DIR/pkg"
 fi
 "$CODEX" --version
 
