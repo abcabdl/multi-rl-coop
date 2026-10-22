@@ -1,0 +1,215 @@
+[
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_L.jsonl.gz",
+    "sha256": "bef798c0312a33f9b2e4aea5ca669e4ccb684fce4a8b863a806328731cd55988",
+    "bytes": 580708,
+    "rows": 192
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_H.jsonl.gz",
+    "sha256": "6433c88aece3a0ad6c8c2bd8929a50f07f0e7f9e23fd1e4e62c6d893b33f26b6",
+    "bytes": 28323,
+    "rows": 256
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_R.jsonl.gz",
+    "sha256": "daac0243a440576df4ec0d540de0f5a24f30a5aeaed9d6f2b91cb1fef138b747",
+    "bytes": 261043,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_S.jsonl.gz",
+    "sha256": "7ee0b16c2b9410e68694c5b52bf0d4ba7836ccfa6cf4534bea9a0041a3260332",
+    "bytes": 213900,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_W.jsonl.gz",
+    "sha256": "8a298e5457e615bd03f88b303bf63d2a28cc58bc40a0de9e7f315935597fec38",
+    "bytes": 11738,
+    "rows": 96
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_D.jsonl.gz",
+    "sha256": "fdd416636cd83c3b7ba38e8159b8771f79db588a909922780c3eaaa73fd9c184",
+    "bytes": 176226,
+    "rows": 64
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_K.jsonl.gz",
+    "sha256": "81b11737c75effa2b303516f8db668f5183c99d3069cdbb91a51cecea0c12f73",
+    "bytes": 262154,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_L.jsonl.gz",
+    "sha256": "14dd4608ba73e34fa83d8e3a72ae3b9d1bddb97f7a0327b426d8a463d69c54b8",
+    "bytes": 568705,
+    "rows": 192
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_H.jsonl.gz",
+    "sha256": "34c465a9446893de4cc8cea7d24bd24b770bea10df260280f31e3d17a110f4a4",
+    "bytes": 28559,
+    "rows": 256
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_R.jsonl.gz",
+    "sha256": "e48eb92e9f5dfa988bcd890999cad6a145eb8655b61659cfdc31a3a6f547538a",
+    "bytes": 268926,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_S.jsonl.gz",
+    "sha256": "3ea967d1d52bb230e94fc177fb0be2bbfa1e8f165218682e0d472f3009bb7fb1",
+    "bytes": 211267,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_W.jsonl.gz",
+    "sha256": "cf1f37ede0b42e874597f0378bf89020760c1bd4ecb63265e4179ce1403945ca",
+    "bytes": 11710,
+    "rows": 96
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_D.jsonl.gz",
+    "sha256": "a54bbca884facb31c81fa87e5423f388505b825389e0487fe129bc210b19c429",
+    "bytes": 175203,
+    "rows": 64
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_K.jsonl.gz",
+    "sha256": "c3bf231a7e4bc5946a093abf51abdcc886024166c9ee0f6a45424b0708627d79",
+    "bytes": 269447,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_L.jsonl.gz",
+    "sha256": "8af5de34ed369e6c1ec10baf9a7fd1548d067a65ecc6b25e27a771870883cf24",
+    "bytes": 477020,
+    "rows": 192
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_H.jsonl.gz",
+    "sha256": "af4faa5ba9065e88eb83c0bb3a9632e8b74d481bbe7756541bc90bfeb9eb9c38",
+    "bytes": 24629,
+    "rows": 256
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_R.jsonl.gz",
+    "sha256": "55602781f8e1a337849ec19c6d7ad68cf6fb8f22a47924c87b381b6a87bccbdd",
+    "bytes": 234238,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_S.jsonl.gz",
+    "sha256": "eab47bf63928246ec7f1092791401ed0cb3ab61238226722653af17160918b14",
+    "bytes": 172880,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_W.jsonl.gz",
+    "sha256": "ad12c181d77bd14e934d8ba80adc8d421baded625c534558ac8cfb5773c5cfac",
+    "bytes": 10750,
+    "rows": 96
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_D.jsonl.gz",
+    "sha256": "ef648f112535297c60692ed6cbc8bbec1c793be22bd03a6534879d40dd413e42",
+    "bytes": 181502,
+    "rows": 64
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_K.jsonl.gz",
+    "sha256": "708399461c07af4e1b369b344d7b88051455766a7274e866fcddfc8d660fdf6c",
+    "bytes": 244433,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_L.jsonl.gz",
+    "sha256": "307d8c493f6e2c5921879b8cc02120902e3175f557d5b4ca43713c5d7c8529ec",
+    "bytes": 490356,
+    "rows": 192
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_H.jsonl.gz",
+    "sha256": "b694d73b3be2bb35f3d17769f0d9599df1f881bffa42ec7baf786109809d5703",
+    "bytes": 28133,
+    "rows": 256
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_R.jsonl.gz",
+    "sha256": "eeb850b959d161ed09b20baf79d5de2f5c3e5667f44cb7d272d1f8e31aab1d14",
+    "bytes": 300719,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_S.jsonl.gz",
+    "sha256": "55c5773e29580ccdf552ef724368646d4586f4fc23fd9aafe669c53f81f94146",
+    "bytes": 161619,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_W.jsonl.gz",
+    "sha256": "f36e54707be4da29b87d02266eaf566dd5c5469e0594cf9aad0fd2969a52489b",
+    "bytes": 10805,
+    "rows": 96
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_D.jsonl.gz",
+    "sha256": "3a81c3a8c2a8525f082a66a2f9e9bc0a63ed6517bc01a200665d8f1b6bf676a3",
+    "bytes": 193771,
+    "rows": 64
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_K.jsonl.gz",
+    "sha256": "fb2e768dc9ad7a0af339051dcacef7c74a9f7f4b8522784e73d62d44f0d12b47",
+    "bytes": 271082,
+    "rows": 128
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_summary.json",
+    "sha256": "7205e452522ae6015d8a0cd5e3224b4eec754f9a84347af5197c984aa107ccb9",
+    "bytes": 1722
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_summary.json",
+    "sha256": "9b0c07a82ebf172e2b46aa22b5c3d76c73d719edb9268836efd8a46ccc89ea06",
+    "bytes": 1706
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_summary.json",
+    "sha256": "75d12562491ac5325b22fe38a3db606d283c86d57d432f5aa4e3162ed278fb4f",
+    "bytes": 1691
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_summary.json",
+    "sha256": "88c0d260ba06574f2ba44c8c81d445c33ed15577c79e8619509e9406fa8e0697",
+    "bytes": 1684
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/manifest_gpu5_h100_team20_once_20261022.json",
+    "sha256": "243f48024f03ee15e1abea25d15bfdc4219521842621f6a5f10f3b5d9ccfdc34",
+    "bytes": 106149
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/serve_1792662301/server_command.json",
+    "sha256": "13b17f0004cdcca0f67045e4204477fcd4c958edf34ecc7a3e3fe5c556e439bd",
+    "bytes": 556
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/compatibility.json",
+    "sha256": "4da0003562f97ecad8cbc4b02b4cd4ccf0de77d6bee0ee697320c5ac2f587bd3",
+    "bytes": 4297
+  },
+  {
+    "path": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/run_plan.json",
+    "sha256": "607f557a065b9913fe81750fcca1e034119ca4135484edcaa14a21cc1952a46a",
+    "bytes": 1225
+  },
+  {
+    "path": "/workspace/fudan/zhangrunzhe/p0_crosscheck_20261022/analyze.py",
+    "sha256": "d6b9428b39ffcd57e33c6a5da3be62a91cd8f9171c1720790e9198f16b771cf4",
+    "bytes": 15651
+  }
+]

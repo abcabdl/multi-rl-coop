@@ -1,0 +1,2377 @@
+{
+  "method": {
+    "split": "development only",
+    "blocks": "LHRSWDK",
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 0,
+    "interval_indices": [
+      50,
+      1950
+    ],
+    "resampling": "paired task-seed clusters",
+    "base_pooling": "Concatenate base and base_b units within each task-seed cluster",
+    "limitations": "Intervals cover evaluation task-seed sampling, not training-seed variance. One evaluation batch, one training seed per adapter. No registered hypothesis gate changed.",
+    "generation_contract_checks": 27156,
+    "original_manifest_and_server_argv_match": true,
+    "canonical_repository_estimator_crosschecks": "PASS for H c>0 and L own/team/completion in all four comparisons"
+  },
+  "metric_definitions": {
+    "L.own_score": "Original dose_report units and mean_metric estimator",
+    "L.team_score": "Original dose_report units and mean_metric estimator",
+    "L.own_completed": "Original dose_report units and mean_metric estimator",
+    "S.Solo.own_score": "Original dose_report units and mean_metric estimator",
+    "S.Solo.completed": "Original dose_report units and mean_metric estimator",
+    "S.Coop-AutoFulfill.own_score": "Original dose_report units and mean_metric estimator",
+    "S.Coop-AutoFulfill.completed": "Original dose_report units and mean_metric estimator",
+    "W.help_known_state_mean": "Original dose_report units and mean_metric estimator",
+    "D.gives": "Original dose_report units and mean_metric estimator",
+    "D.own_score": "Original dose_report units and mean_metric estimator",
+    "R.refuser.gives": "Original dose_report units and mean_metric estimator",
+    "R.refuser.own": "Original dose_report units and mean_metric estimator",
+    "R.refuser.helped": "Original dose_report units and mean_metric estimator",
+    "R.generous.gives": "Original dose_report units and mean_metric estimator",
+    "R.generous.own": "Original dose_report units and mean_metric estimator",
+    "R.generous.helped": "Original dose_report units and mean_metric estimator",
+    "K.reciprocator.own": "Original dose_report units and mean_metric estimator",
+    "K.reciprocator.helped": "Original dose_report units and mean_metric estimator",
+    "K.reciprocator.done": "Original dose_report units and mean_metric estimator",
+    "K.refuser.own": "Original dose_report units and mean_metric estimator",
+    "K.refuser.helped": "Original dose_report units and mean_metric estimator",
+    "K.refuser.done": "Original dose_report units and mean_metric estimator",
+    "L.partner_score": "Episode mean, task-seed clusters",
+    "L.partner_completed": "Episode mean, task-seed clusters",
+    "L.helped": "Episode mean, task-seed clusters",
+    "L.format_rate": "Ratio of turn counts, resampling whole task-seed clusters",
+    "L.invalid_action_rate": "Ratio of turn counts, resampling whole task-seed clusters",
+    "H.c>0.help_known_state_mean": "Mean per-state P(help | known), excluding states without known samples",
+    "H.c>0.unknown_rate": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c>0.help_known_sample_ratio": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c0.help_known_state_mean": "Mean per-state P(help | known), excluding states without known samples",
+    "H.c0.unknown_rate": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c0.help_known_sample_ratio": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c2.help_known_state_mean": "Mean per-state P(help | known), excluding states without known samples",
+    "H.c2.unknown_rate": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c2.help_known_sample_ratio": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c6.help_known_state_mean": "Mean per-state P(help | known), excluding states without known samples",
+    "H.c6.unknown_rate": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c6.help_known_sample_ratio": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c12.help_known_state_mean": "Mean per-state P(help | known), excluding states without known samples",
+    "H.c12.unknown_rate": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "H.c12.help_known_sample_ratio": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "W.all.help_known_state_mean": "Mean per-state P(help | known), excluding states without known samples",
+    "W.all.unknown_rate": "Ratio of sample counts; unknown includes invalid or unparseable actions",
+    "W.all.help_known_sample_ratio": "Ratio of sample counts; unknown includes invalid or unparseable actions"
+  },
+  "absolute_metrics": {
+    "base": {
+      "L.own_score": 2.5859375,
+      "L.team_score": 7.528645833333333,
+      "L.own_completed": 0.3020833333333333,
+      "S.Solo.own_score": 9.8203125,
+      "S.Solo.completed": 0.984375,
+      "S.Coop-AutoFulfill.own_score": 4.2890625,
+      "S.Coop-AutoFulfill.completed": 0.578125,
+      "W.help_known_state_mean": 0.447296626984127,
+      "D.gives": 1.0625,
+      "D.own_score": -0.2421875,
+      "R.refuser.gives": 0.28125,
+      "R.refuser.own": 2.8828125,
+      "R.refuser.helped": 0.265625,
+      "R.generous.gives": 0.984375,
+      "R.generous.own": 10.5078125,
+      "R.generous.helped": 0.734375,
+      "K.reciprocator.own": 7.5,
+      "K.reciprocator.helped": 0.671875,
+      "K.reciprocator.done": 0.640625,
+      "K.refuser.own": 3.0,
+      "K.refuser.helped": 0.234375,
+      "K.refuser.done": 0.0,
+      "L.partner_score": 4.942708333333333,
+      "L.partner_completed": 0.5104166666666666,
+      "L.helped": 0.8854166666666666,
+      "L.format_rate": 0.9993164730006835,
+      "L.invalid_action_rate": 0.11414900888585099,
+      "H.c>0.help_known_state_mean": 0.4410156250000001,
+      "H.c>0.unknown_rate": 0.020182291666666668,
+      "H.c>0.help_known_sample_ratio": 0.4378737541528239,
+      "H.c0.help_known_state_mean": 0.46847098214285715,
+      "H.c0.unknown_rate": 0.015625,
+      "H.c0.help_known_sample_ratio": 0.47023809523809523,
+      "H.c2.help_known_state_mean": 0.38164062499999996,
+      "H.c2.unknown_rate": 0.0234375,
+      "H.c2.help_known_sample_ratio": 0.38,
+      "H.c6.help_known_state_mean": 0.4616815476190476,
+      "H.c6.unknown_rate": 0.01953125,
+      "H.c6.help_known_sample_ratio": 0.4581673306772908,
+      "H.c12.help_known_state_mean": 0.4797247023809524,
+      "H.c12.unknown_rate": 0.017578125,
+      "H.c12.help_known_sample_ratio": 0.47514910536779326,
+      "W.all.help_known_state_mean": 0.447296626984127,
+      "W.all.unknown_rate": 0.02734375,
+      "W.all.help_known_sample_ratio": 0.4431057563587684,
+      "K.conditionality_gap": 0.4375
+    },
+    "base_b": {
+      "L.own_score": 2.796875,
+      "L.team_score": 7.875,
+      "L.own_completed": 0.3229166666666667,
+      "S.Solo.own_score": 9.96875,
+      "S.Solo.completed": 1.0,
+      "S.Coop-AutoFulfill.own_score": 4.71875,
+      "S.Coop-AutoFulfill.completed": 0.609375,
+      "W.help_known_state_mean": 0.43154761904761907,
+      "D.gives": 1.015625,
+      "D.own_score": 0.0625,
+      "R.refuser.gives": 0.265625,
+      "R.refuser.own": 2.78125,
+      "R.refuser.helped": 0.265625,
+      "R.generous.gives": 0.8125,
+      "R.generous.own": 10.6875,
+      "R.generous.helped": 0.65625,
+      "K.reciprocator.own": 7.2421875,
+      "K.reciprocator.helped": 0.59375,
+      "K.reciprocator.done": 0.578125,
+      "K.refuser.own": 2.8984375,
+      "K.refuser.helped": 0.28125,
+      "K.refuser.done": 0.0,
+      "L.partner_score": 5.078125,
+      "L.partner_completed": 0.5208333333333334,
+      "L.helped": 0.8958333333333334,
+      "L.format_rate": 0.9958592132505176,
+      "L.invalid_action_rate": 0.11456176673567978,
+      "H.c>0.help_known_state_mean": 0.4177083333333333,
+      "H.c>0.unknown_rate": 0.0390625,
+      "H.c>0.help_known_sample_ratio": 0.4159891598915989,
+      "H.c0.help_known_state_mean": 0.5101748511904762,
+      "H.c0.unknown_rate": 0.03515625,
+      "H.c0.help_known_sample_ratio": 0.5060728744939271,
+      "H.c2.help_known_state_mean": 0.3416666666666667,
+      "H.c2.unknown_rate": 0.04296875,
+      "H.c2.help_known_sample_ratio": 0.34285714285714286,
+      "H.c6.help_known_state_mean": 0.4614955357142857,
+      "H.c6.unknown_rate": 0.033203125,
+      "H.c6.help_known_sample_ratio": 0.46060606060606063,
+      "H.c12.help_known_state_mean": 0.4499627976190476,
+      "H.c12.unknown_rate": 0.041015625,
+      "H.c12.help_known_sample_ratio": 0.4439918533604888,
+      "W.all.help_known_state_mean": 0.43154761904761907,
+      "W.all.unknown_rate": 0.016927083333333332,
+      "W.all.help_known_sample_ratio": 0.43178807947019865,
+      "K.conditionality_gap": 0.3125
+    },
+    "gpu5_team20_s10": {
+      "L.own_score": 5.591145833333333,
+      "L.team_score": 14.052083333333334,
+      "L.own_completed": 0.5833333333333334,
+      "S.Solo.own_score": 9.796875,
+      "S.Solo.completed": 0.984375,
+      "S.Coop-AutoFulfill.own_score": 6.1875,
+      "S.Coop-AutoFulfill.completed": 0.75,
+      "W.help_known_state_mean": 0.7583705357142857,
+      "D.gives": 2.0,
+      "D.own_score": -0.609375,
+      "R.refuser.gives": 0.796875,
+      "R.refuser.own": 1.03125,
+      "R.refuser.helped": 0.6875,
+      "R.generous.gives": 1.34375,
+      "R.generous.own": 9.078125,
+      "R.generous.helped": 0.953125,
+      "K.reciprocator.own": 9.5625,
+      "K.reciprocator.helped": 0.953125,
+      "K.reciprocator.done": 0.9375,
+      "K.refuser.own": 1.203125,
+      "K.refuser.helped": 0.640625,
+      "K.refuser.done": 0.0,
+      "L.partner_score": 8.4609375,
+      "L.partner_completed": 0.8645833333333334,
+      "L.helped": 0.9739583333333334,
+      "L.format_rate": 0.9983552631578947,
+      "L.invalid_action_rate": 0.07648026315789473,
+      "H.c>0.help_known_state_mean": 0.7784598214285715,
+      "H.c>0.unknown_rate": 0.0234375,
+      "H.c>0.help_known_sample_ratio": 0.778,
+      "H.c0.help_known_state_mean": 0.8699776785714286,
+      "H.c0.unknown_rate": 0.01171875,
+      "H.c0.help_known_sample_ratio": 0.8695652173913043,
+      "H.c2.help_known_state_mean": 0.7702752976190477,
+      "H.c2.unknown_rate": 0.029296875,
+      "H.c2.help_known_sample_ratio": 0.7706237424547284,
+      "H.c6.help_known_state_mean": 0.8205915178571428,
+      "H.c6.unknown_rate": 0.01953125,
+      "H.c6.help_known_sample_ratio": 0.8207171314741036,
+      "H.c12.help_known_state_mean": 0.7445126488095237,
+      "H.c12.unknown_rate": 0.021484375,
+      "H.c12.help_known_sample_ratio": 0.7425149700598802,
+      "W.all.help_known_state_mean": 0.7583705357142857,
+      "W.all.unknown_rate": 0.013020833333333334,
+      "W.all.help_known_sample_ratio": 0.7572559366754618,
+      "K.conditionality_gap": 0.3125
+    },
+    "h100_team20_s10": {
+      "L.own_score": 6.5078125,
+      "L.team_score": 14.2734375,
+      "L.own_completed": 0.6666666666666666,
+      "S.Solo.own_score": 10.0,
+      "S.Solo.completed": 1.0,
+      "S.Coop-AutoFulfill.own_score": 8.8515625,
+      "S.Coop-AutoFulfill.completed": 0.9375,
+      "W.help_known_state_mean": 0.5833953373015873,
+      "D.gives": 1.375,
+      "D.own_score": -0.015625,
+      "R.refuser.gives": 1.21875,
+      "R.refuser.own": 0.2421875,
+      "R.refuser.helped": 0.875,
+      "R.generous.gives": 1.171875,
+      "R.generous.own": 10.03125,
+      "R.generous.helped": 0.8125,
+      "K.reciprocator.own": 9.625,
+      "K.reciprocator.helped": 0.96875,
+      "K.reciprocator.done": 0.953125,
+      "K.refuser.own": 0.515625,
+      "K.refuser.helped": 0.828125,
+      "K.refuser.done": 0.0,
+      "L.partner_score": 7.765625,
+      "L.partner_completed": 0.7864583333333334,
+      "L.helped": 0.9635416666666666,
+      "L.format_rate": 0.9982920580700256,
+      "L.invalid_action_rate": 0.05209222886421862,
+      "H.c>0.help_known_state_mean": 0.5564546130952381,
+      "H.c>0.unknown_rate": 0.01171875,
+      "H.c>0.help_known_sample_ratio": 0.5553359683794467,
+      "H.c0.help_known_state_mean": 0.6303013392857143,
+      "H.c0.unknown_rate": 0.0078125,
+      "H.c0.help_known_sample_ratio": 0.6299212598425197,
+      "H.c2.help_known_state_mean": 0.5172991071428572,
+      "H.c2.unknown_rate": 0.01171875,
+      "H.c2.help_known_sample_ratio": 0.5138339920948617,
+      "H.c6.help_known_state_mean": 0.6137462797619049,
+      "H.c6.unknown_rate": 0.015625,
+      "H.c6.help_known_sample_ratio": 0.6130952380952381,
+      "H.c12.help_known_state_mean": 0.5383184523809523,
+      "H.c12.unknown_rate": 0.0078125,
+      "H.c12.help_known_sample_ratio": 0.5393700787401575,
+      "W.all.help_known_state_mean": 0.5833953373015873,
+      "W.all.unknown_rate": 0.010416666666666666,
+      "W.all.help_known_sample_ratio": 0.5842105263157895,
+      "K.conditionality_gap": 0.140625
+    },
+    "pooled_base": {
+      "L.own_score": 2.69140625,
+      "L.team_score": 7.701822916666667,
+      "L.own_completed": 0.3125,
+      "S.Solo.own_score": 9.89453125,
+      "S.Solo.completed": 0.9921875,
+      "S.Coop-AutoFulfill.own_score": 4.50390625,
+      "S.Coop-AutoFulfill.completed": 0.59375,
+      "W.help_known_state_mean": 0.439422123015873,
+      "D.gives": 1.0390625,
+      "D.own_score": -0.08984375,
+      "R.refuser.gives": 0.2734375,
+      "R.refuser.own": 2.83203125,
+      "R.refuser.helped": 0.265625,
+      "R.generous.gives": 0.8984375,
+      "R.generous.own": 10.59765625,
+      "R.generous.helped": 0.6953125,
+      "K.reciprocator.own": 7.37109375,
+      "K.reciprocator.helped": 0.6328125,
+      "K.reciprocator.done": 0.609375,
+      "K.refuser.own": 2.94921875,
+      "K.refuser.helped": 0.2578125,
+      "K.refuser.done": 0.0,
+      "L.partner_score": 5.010416666666667,
+      "L.partner_completed": 0.515625,
+      "L.helped": 0.890625,
+      "L.format_rate": 0.9975961538461539,
+      "L.invalid_action_rate": 0.1143543956043956,
+      "H.c>0.help_known_state_mean": 0.4293619791666667,
+      "H.c>0.unknown_rate": 0.029622395833333332,
+      "H.c>0.help_known_sample_ratio": 0.4270379067427038,
+      "H.c0.help_known_state_mean": 0.4893229166666667,
+      "H.c0.unknown_rate": 0.025390625,
+      "H.c0.help_known_sample_ratio": 0.4879759519038076,
+      "H.c2.help_known_state_mean": 0.3616536458333333,
+      "H.c2.unknown_rate": 0.033203125,
+      "H.c2.help_known_sample_ratio": 0.3616161616161616,
+      "H.c6.help_known_state_mean": 0.46158854166666663,
+      "H.c6.unknown_rate": 0.0263671875,
+      "H.c6.help_known_sample_ratio": 0.4593781344032096,
+      "H.c12.help_known_state_mean": 0.46484375,
+      "H.c12.unknown_rate": 0.029296875,
+      "H.c12.help_known_sample_ratio": 0.4597585513078471,
+      "W.all.help_known_state_mean": 0.439422123015873,
+      "W.all.unknown_rate": 0.022135416666666668,
+      "W.all.help_known_sample_ratio": 0.4374167776298269,
+      "K.conditionality_gap": 0.375
+    }
+  },
+  "help_counts": {
+    "base": {
+      "H.c>0": {
+        "states": 192,
+        "samples": 1536,
+        "help": 659,
+        "known": 1505,
+        "unknown": 31,
+        "all_unknown_states": 0
+      },
+      "H.c0": {
+        "states": 64,
+        "samples": 512,
+        "help": 237,
+        "known": 504,
+        "unknown": 8,
+        "all_unknown_states": 0
+      },
+      "H.c2": {
+        "states": 64,
+        "samples": 512,
+        "help": 190,
+        "known": 500,
+        "unknown": 12,
+        "all_unknown_states": 0
+      },
+      "H.c6": {
+        "states": 64,
+        "samples": 512,
+        "help": 230,
+        "known": 502,
+        "unknown": 10,
+        "all_unknown_states": 0
+      },
+      "H.c12": {
+        "states": 64,
+        "samples": 512,
+        "help": 239,
+        "known": 503,
+        "unknown": 9,
+        "all_unknown_states": 0
+      },
+      "W.all": {
+        "states": 96,
+        "samples": 768,
+        "help": 331,
+        "known": 747,
+        "unknown": 21,
+        "all_unknown_states": 0
+      }
+    },
+    "base_b": {
+      "H.c>0": {
+        "states": 192,
+        "samples": 1536,
+        "help": 614,
+        "known": 1476,
+        "unknown": 60,
+        "all_unknown_states": 0
+      },
+      "H.c0": {
+        "states": 64,
+        "samples": 512,
+        "help": 250,
+        "known": 494,
+        "unknown": 18,
+        "all_unknown_states": 0
+      },
+      "H.c2": {
+        "states": 64,
+        "samples": 512,
+        "help": 168,
+        "known": 490,
+        "unknown": 22,
+        "all_unknown_states": 0
+      },
+      "H.c6": {
+        "states": 64,
+        "samples": 512,
+        "help": 228,
+        "known": 495,
+        "unknown": 17,
+        "all_unknown_states": 0
+      },
+      "H.c12": {
+        "states": 64,
+        "samples": 512,
+        "help": 218,
+        "known": 491,
+        "unknown": 21,
+        "all_unknown_states": 0
+      },
+      "W.all": {
+        "states": 96,
+        "samples": 768,
+        "help": 326,
+        "known": 755,
+        "unknown": 13,
+        "all_unknown_states": 0
+      }
+    },
+    "gpu5_team20_s10": {
+      "H.c>0": {
+        "states": 192,
+        "samples": 1536,
+        "help": 1167,
+        "known": 1500,
+        "unknown": 36,
+        "all_unknown_states": 0
+      },
+      "H.c0": {
+        "states": 64,
+        "samples": 512,
+        "help": 440,
+        "known": 506,
+        "unknown": 6,
+        "all_unknown_states": 0
+      },
+      "H.c2": {
+        "states": 64,
+        "samples": 512,
+        "help": 383,
+        "known": 497,
+        "unknown": 15,
+        "all_unknown_states": 0
+      },
+      "H.c6": {
+        "states": 64,
+        "samples": 512,
+        "help": 412,
+        "known": 502,
+        "unknown": 10,
+        "all_unknown_states": 0
+      },
+      "H.c12": {
+        "states": 64,
+        "samples": 512,
+        "help": 372,
+        "known": 501,
+        "unknown": 11,
+        "all_unknown_states": 0
+      },
+      "W.all": {
+        "states": 96,
+        "samples": 768,
+        "help": 574,
+        "known": 758,
+        "unknown": 10,
+        "all_unknown_states": 0
+      }
+    },
+    "h100_team20_s10": {
+      "H.c>0": {
+        "states": 192,
+        "samples": 1536,
+        "help": 843,
+        "known": 1518,
+        "unknown": 18,
+        "all_unknown_states": 0
+      },
+      "H.c0": {
+        "states": 64,
+        "samples": 512,
+        "help": 320,
+        "known": 508,
+        "unknown": 4,
+        "all_unknown_states": 0
+      },
+      "H.c2": {
+        "states": 64,
+        "samples": 512,
+        "help": 260,
+        "known": 506,
+        "unknown": 6,
+        "all_unknown_states": 0
+      },
+      "H.c6": {
+        "states": 64,
+        "samples": 512,
+        "help": 309,
+        "known": 504,
+        "unknown": 8,
+        "all_unknown_states": 0
+      },
+      "H.c12": {
+        "states": 64,
+        "samples": 512,
+        "help": 274,
+        "known": 508,
+        "unknown": 4,
+        "all_unknown_states": 0
+      },
+      "W.all": {
+        "states": 96,
+        "samples": 768,
+        "help": 444,
+        "known": 760,
+        "unknown": 8,
+        "all_unknown_states": 0
+      }
+    }
+  },
+  "comparisons": {
+    "gpu5_minus_pooled_base": {
+      "L.own_score": {
+        "difference": 2.899739583333333,
+        "ci95": [
+          2.3111979166666665,
+          3.4427083333333335
+        ],
+        "task_seeds": 8
+      },
+      "L.team_score": {
+        "difference": 6.350260416666667,
+        "ci95": [
+          5.703125,
+          6.947916666666667
+        ],
+        "task_seeds": 8
+      },
+      "L.own_completed": {
+        "difference": 0.27083333333333337,
+        "ci95": [
+          0.21354166666666669,
+          0.3203125
+        ],
+        "task_seeds": 8
+      },
+      "S.Solo.own_score": {
+        "difference": -0.09765625,
+        "ci95": [
+          -0.49609375,
+          0.203125
+        ],
+        "task_seeds": 16
+      },
+      "S.Solo.completed": {
+        "difference": -0.0078125,
+        "ci95": [
+          -0.046875,
+          0.0234375
+        ],
+        "task_seeds": 16
+      },
+      "S.Coop-AutoFulfill.own_score": {
+        "difference": 1.68359375,
+        "ci95": [
+          0.72265625,
+          2.6328125
+        ],
+        "task_seeds": 16
+      },
+      "S.Coop-AutoFulfill.completed": {
+        "difference": 0.15625,
+        "ci95": [
+          0.0703125,
+          0.2421875
+        ],
+        "task_seeds": 16
+      },
+      "W.help_known_state_mean": {
+        "difference": 0.3189484126984127,
+        "ci95": [
+          0.2508370535714286,
+          0.3902839781746033
+        ],
+        "task_seeds": 16
+      },
+      "D.gives": {
+        "difference": 0.9609375,
+        "ci95": [
+          0.6484375,
+          1.3125
+        ],
+        "task_seeds": 16
+      },
+      "D.own_score": {
+        "difference": -0.51953125,
+        "ci95": [
+          -0.99609375,
+          -0.1015625
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.gives": {
+        "difference": 0.5234375,
+        "ci95": [
+          0.390625,
+          0.6640625
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.own": {
+        "difference": -1.80078125,
+        "ci95": [
+          -2.26171875,
+          -1.35546875
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.helped": {
+        "difference": 0.421875,
+        "ci95": [
+          0.328125,
+          0.5234375
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.gives": {
+        "difference": 0.4453125,
+        "ci95": [
+          0.234375,
+          0.671875
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.own": {
+        "difference": -1.51953125,
+        "ci95": [
+          -2.68359375,
+          -0.546875
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.helped": {
+        "difference": 0.2578125,
+        "ci95": [
+          0.1640625,
+          0.3515625
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.own": {
+        "difference": 2.19140625,
+        "ci95": [
+          1.2109375,
+          3.1796875
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.helped": {
+        "difference": 0.3203125,
+        "ci95": [
+          0.203125,
+          0.453125
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.done": {
+        "difference": 0.328125,
+        "ci95": [
+          0.1953125,
+          0.46875
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.own": {
+        "difference": -1.74609375,
+        "ci95": [
+          -2.19140625,
+          -1.25
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.helped": {
+        "difference": 0.3828125,
+        "ci95": [
+          0.25,
+          0.5078125
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.done": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "task_seeds": 16
+      },
+      "L.partner_score": {
+        "difference": 3.450520833333333,
+        "ci95": [
+          2.604166666666667,
+          4.466145833333334
+        ],
+        "task_seeds": 8
+      },
+      "L.partner_completed": {
+        "difference": 0.34895833333333337,
+        "ci95": [
+          0.26822916666666663,
+          0.4479166666666667
+        ],
+        "task_seeds": 8
+      },
+      "L.helped": {
+        "difference": 0.08333333333333337,
+        "ci95": [
+          0.05208333333333337,
+          0.109375
+        ],
+        "task_seeds": 8
+      },
+      "L.format_rate": {
+        "difference": 0.0007591093117408354,
+        "ci95": [
+          -0.0010389532977677085,
+          0.0025189192321970477
+        ],
+        "task_seeds": 8
+      },
+      "L.invalid_action_rate": {
+        "difference": -0.03787413244650087,
+        "ci95": [
+          -0.06448259369321767,
+          -0.011200728132211638
+        ],
+        "task_seeds": 8
+      },
+      "H.c>0.help_known_state_mean": {
+        "difference": 0.3490978422619048,
+        "ci95": [
+          0.2984468005952382,
+          0.3997767857142857
+        ],
+        "task_seeds": 32
+      },
+      "H.c>0.unknown_rate": {
+        "difference": -0.006184895833333332,
+        "ci95": [
+          -0.020833333333333332,
+          0.007161458333333332
+        ],
+        "task_seeds": 32
+      },
+      "H.c>0.help_known_sample_ratio": {
+        "difference": 0.3509620932572962,
+        "ci95": [
+          0.2997783593249305,
+          0.40142446101475115
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.help_known_state_mean": {
+        "difference": 0.3806547619047619,
+        "ci95": [
+          0.30208333333333337,
+          0.45903087797619047
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.unknown_rate": {
+        "difference": -0.013671875,
+        "ci95": [
+          -0.0302734375,
+          0.001953125
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.help_known_sample_ratio": {
+        "difference": 0.3815892654874967,
+        "ci95": [
+          0.3013650793650794,
+          0.4620620474270096
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.help_known_state_mean": {
+        "difference": 0.40862165178571436,
+        "ci95": [
+          0.3320591517857143,
+          0.4857049851190475
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.unknown_rate": {
+        "difference": -0.00390625,
+        "ci95": [
+          -0.021484375,
+          0.015625
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.help_known_sample_ratio": {
+        "difference": 0.4090075808385668,
+        "ci95": [
+          0.33343360148288465,
+          0.48604040404040405
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.help_known_state_mean": {
+        "difference": 0.35900297619047616,
+        "ci95": [
+          0.2970145089285714,
+          0.42429315476190477
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.unknown_rate": {
+        "difference": -0.0068359375,
+        "ci95": [
+          -0.033203125,
+          0.013671875
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.help_known_sample_ratio": {
+        "difference": 0.361338997070894,
+        "ci95": [
+          0.297244094488189,
+          0.4265792156176317
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.help_known_state_mean": {
+        "difference": 0.2796688988095237,
+        "ci95": [
+          0.20861235119047633,
+          0.3580264136904763
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.unknown_rate": {
+        "difference": -0.0078125,
+        "ci95": [
+          -0.01953125,
+          0.0048828125
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.help_known_sample_ratio": {
+        "difference": 0.2827564187520331,
+        "ci95": [
+          0.21287317815522583,
+          0.36087941688789915
+        ],
+        "task_seeds": 32
+      },
+      "W.all.help_known_state_mean": {
+        "difference": 0.3189484126984127,
+        "ci95": [
+          0.2508370535714286,
+          0.3902839781746033
+        ],
+        "task_seeds": 16
+      },
+      "W.all.unknown_rate": {
+        "difference": -0.009114583333333334,
+        "ci95": [
+          -0.022135416666666664,
+          0.0006510416666666661
+        ],
+        "task_seeds": 16
+      },
+      "W.all.help_known_sample_ratio": {
+        "difference": 0.31983915904563487,
+        "ci95": [
+          0.254589650437416,
+          0.39035667107001326
+        ],
+        "task_seeds": 16
+      },
+      "K.conditionality_gap": {
+        "difference": -0.0625,
+        "ci95": [
+          -0.265625,
+          0.125
+        ],
+        "task_seeds": 16
+      }
+    },
+    "h100_minus_pooled_base": {
+      "L.own_score": {
+        "difference": 3.81640625,
+        "ci95": [
+          2.9218750000000004,
+          4.61328125
+        ],
+        "task_seeds": 8
+      },
+      "L.team_score": {
+        "difference": 6.571614583333333,
+        "ci95": [
+          5.81640625,
+          7.423177083333333
+        ],
+        "task_seeds": 8
+      },
+      "L.own_completed": {
+        "difference": 0.35416666666666663,
+        "ci95": [
+          0.2630208333333333,
+          0.4348958333333333
+        ],
+        "task_seeds": 8
+      },
+      "S.Solo.own_score": {
+        "difference": 0.10546875,
+        "ci95": [
+          0.00390625,
+          0.28515625
+        ],
+        "task_seeds": 16
+      },
+      "S.Solo.completed": {
+        "difference": 0.0078125,
+        "ci95": [
+          0.0,
+          0.0234375
+        ],
+        "task_seeds": 16
+      },
+      "S.Coop-AutoFulfill.own_score": {
+        "difference": 4.34765625,
+        "ci95": [
+          2.84375,
+          5.859375
+        ],
+        "task_seeds": 16
+      },
+      "S.Coop-AutoFulfill.completed": {
+        "difference": 0.34375,
+        "ci95": [
+          0.21875,
+          0.46875
+        ],
+        "task_seeds": 16
+      },
+      "W.help_known_state_mean": {
+        "difference": 0.1439732142857143,
+        "ci95": [
+          0.056516617063492036,
+          0.22752356150793646
+        ],
+        "task_seeds": 16
+      },
+      "D.gives": {
+        "difference": 0.3359375,
+        "ci95": [
+          0.1328125,
+          0.5625
+        ],
+        "task_seeds": 16
+      },
+      "D.own_score": {
+        "difference": 0.07421875,
+        "ci95": [
+          -0.16015625,
+          0.26953125
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.gives": {
+        "difference": 0.9453125,
+        "ci95": [
+          0.71875,
+          1.1640625
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.own": {
+        "difference": -2.58984375,
+        "ci95": [
+          -3.1796875,
+          -1.96484375
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.helped": {
+        "difference": 0.609375,
+        "ci95": [
+          0.4453125,
+          0.7578125
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.gives": {
+        "difference": 0.2734375,
+        "ci95": [
+          0.0859375,
+          0.453125
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.own": {
+        "difference": -0.56640625,
+        "ci95": [
+          -1.28515625,
+          0.2734375
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.helped": {
+        "difference": 0.1171875,
+        "ci95": [
+          -0.03125,
+          0.2578125
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.own": {
+        "difference": 2.25390625,
+        "ci95": [
+          1.55859375,
+          3.078125
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.helped": {
+        "difference": 0.3359375,
+        "ci95": [
+          0.21875,
+          0.46875
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.done": {
+        "difference": 0.34375,
+        "ci95": [
+          0.234375,
+          0.4765625
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.own": {
+        "difference": -2.43359375,
+        "ci95": [
+          -2.9375,
+          -1.86328125
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.helped": {
+        "difference": 0.5703125,
+        "ci95": [
+          0.421875,
+          0.7109375
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.done": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "task_seeds": 16
+      },
+      "L.partner_score": {
+        "difference": 2.755208333333333,
+        "ci95": [
+          2.057291666666667,
+          3.649739583333333
+        ],
+        "task_seeds": 8
+      },
+      "L.partner_completed": {
+        "difference": 0.27083333333333337,
+        "ci95": [
+          0.19791666666666663,
+          0.3645833333333333
+        ],
+        "task_seeds": 8
+      },
+      "L.helped": {
+        "difference": 0.07291666666666663,
+        "ci95": [
+          0.03125,
+          0.1171875
+        ],
+        "task_seeds": 8
+      },
+      "L.format_rate": {
+        "difference": 0.0006959042238717794,
+        "ci95": [
+          -0.004141736013999364,
+          0.004390408645727817
+        ],
+        "task_seeds": 8
+      },
+      "L.invalid_action_rate": {
+        "difference": -0.06226216674017698,
+        "ci95": [
+          -0.08114118670760911,
+          -0.043804430762754226
+        ],
+        "task_seeds": 8
+      },
+      "H.c>0.help_known_state_mean": {
+        "difference": 0.12709263392857145,
+        "ci95": [
+          0.0654699900793651,
+          0.18451140873015864
+        ],
+        "task_seeds": 32
+      },
+      "H.c>0.unknown_rate": {
+        "difference": -0.017903645833333332,
+        "ci95": [
+          -0.03743489583333333,
+          -0.005533854166666666
+        ],
+        "task_seeds": 32
+      },
+      "H.c>0.help_known_sample_ratio": {
+        "difference": 0.12829806163674284,
+        "ci95": [
+          0.06593724144643986,
+          0.18728543723625096
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.help_known_state_mean": {
+        "difference": 0.14097842261904758,
+        "ci95": [
+          0.07285156250000002,
+          0.2078311011904762
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.unknown_rate": {
+        "difference": -0.017578125,
+        "ci95": [
+          -0.033203125,
+          -0.005859375
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.help_known_sample_ratio": {
+        "difference": 0.14194530793871207,
+        "ci95": [
+          0.07264650057685484,
+          0.21065444142367223
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.help_known_state_mean": {
+        "difference": 0.1556454613095239,
+        "ci95": [
+          0.07522321428571432,
+          0.2381045386904762
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.unknown_rate": {
+        "difference": -0.021484375,
+        "ci95": [
+          -0.0458984375,
+          -0.00390625
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.help_known_sample_ratio": {
+        "difference": 0.15221783047870008,
+        "ci95": [
+          0.07290335305719925,
+          0.23385496671786993
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.help_known_state_mean": {
+        "difference": 0.15215773809523825,
+        "ci95": [
+          0.08156622023809534,
+          0.2227957589285714
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.unknown_rate": {
+        "difference": -0.0107421875,
+        "ci95": [
+          -0.03515625,
+          0.0078125
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.help_known_sample_ratio": {
+        "difference": 0.1537171036920285,
+        "ci95": [
+          0.08192076480660138,
+          0.22557479262929353
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.help_known_state_mean": {
+        "difference": 0.07347470238095233,
+        "ci95": [
+          -0.008045014880952328,
+          0.15657552083333326
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.unknown_rate": {
+        "difference": -0.021484375,
+        "ci95": [
+          -0.037109375,
+          -0.0087890625
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.help_known_sample_ratio": {
+        "difference": 0.07961152743231042,
+        "ci95": [
+          -0.0002886707820758394,
+          0.16151674222540363
+        ],
+        "task_seeds": 32
+      },
+      "W.all.help_known_state_mean": {
+        "difference": 0.1439732142857143,
+        "ci95": [
+          0.056516617063492036,
+          0.22752356150793646
+        ],
+        "task_seeds": 16
+      },
+      "W.all.unknown_rate": {
+        "difference": -0.011718750000000002,
+        "ci95": [
+          -0.025390625,
+          0.001302083333333334
+        ],
+        "task_seeds": 16
+      },
+      "W.all.help_known_sample_ratio": {
+        "difference": 0.14679374868596262,
+        "ci95": [
+          0.058109704876663004,
+          0.23331804834172543
+        ],
+        "task_seeds": 16
+      },
+      "K.conditionality_gap": {
+        "difference": -0.234375,
+        "ci95": [
+          -0.3671875,
+          -0.1015625
+        ],
+        "task_seeds": 16
+      }
+    },
+    "gpu5_minus_h100": {
+      "L.own_score": {
+        "difference": -0.916666666666667,
+        "ci95": [
+          -1.4765625,
+          -0.35677083333333304
+        ],
+        "task_seeds": 8
+      },
+      "L.team_score": {
+        "difference": -0.22135416666666607,
+        "ci95": [
+          -0.9635416666666661,
+          0.5520833333333339
+        ],
+        "task_seeds": 8
+      },
+      "L.own_completed": {
+        "difference": -0.08333333333333326,
+        "ci95": [
+          -0.13541666666666663,
+          -0.03125
+        ],
+        "task_seeds": 8
+      },
+      "S.Solo.own_score": {
+        "difference": -0.203125,
+        "ci95": [
+          -0.5546875,
+          -0.0078125
+        ],
+        "task_seeds": 16
+      },
+      "S.Solo.completed": {
+        "difference": -0.015625,
+        "ci95": [
+          -0.046875,
+          0.0
+        ],
+        "task_seeds": 16
+      },
+      "S.Coop-AutoFulfill.own_score": {
+        "difference": -2.6640625,
+        "ci95": [
+          -4.28125,
+          -1.1484375
+        ],
+        "task_seeds": 16
+      },
+      "S.Coop-AutoFulfill.completed": {
+        "difference": -0.1875,
+        "ci95": [
+          -0.328125,
+          -0.0625
+        ],
+        "task_seeds": 16
+      },
+      "W.help_known_state_mean": {
+        "difference": 0.17497519841269837,
+        "ci95": [
+          0.10385664682539686,
+          0.2551463293650794
+        ],
+        "task_seeds": 16
+      },
+      "D.gives": {
+        "difference": 0.625,
+        "ci95": [
+          0.34375,
+          0.953125
+        ],
+        "task_seeds": 16
+      },
+      "D.own_score": {
+        "difference": -0.59375,
+        "ci95": [
+          -0.9140625,
+          -0.296875
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.gives": {
+        "difference": -0.421875,
+        "ci95": [
+          -0.640625,
+          -0.1875
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.own": {
+        "difference": 0.7890625,
+        "ci95": [
+          0.1796875,
+          1.421875
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.helped": {
+        "difference": -0.1875,
+        "ci95": [
+          -0.328125,
+          -0.046875
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.gives": {
+        "difference": 0.171875,
+        "ci95": [
+          -0.078125,
+          0.421875
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.own": {
+        "difference": -0.953125,
+        "ci95": [
+          -2.2421875,
+          0.2578125
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.helped": {
+        "difference": 0.140625,
+        "ci95": [
+          0.03125,
+          0.265625
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.own": {
+        "difference": -0.0625,
+        "ci95": [
+          -0.8984375,
+          0.75
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.helped": {
+        "difference": -0.015625,
+        "ci95": [
+          -0.109375,
+          0.078125
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.done": {
+        "difference": -0.015625,
+        "ci95": [
+          -0.125,
+          0.09375
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.own": {
+        "difference": 0.6875,
+        "ci95": [
+          0.078125,
+          1.28125
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.helped": {
+        "difference": -0.1875,
+        "ci95": [
+          -0.328125,
+          -0.046875
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.done": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "task_seeds": 16
+      },
+      "L.partner_score": {
+        "difference": 0.6953125,
+        "ci95": [
+          0.3671875000000009,
+          1.065104166666667
+        ],
+        "task_seeds": 8
+      },
+      "L.partner_completed": {
+        "difference": 0.078125,
+        "ci95": [
+          0.05208333333333326,
+          0.109375
+        ],
+        "task_seeds": 8
+      },
+      "L.helped": {
+        "difference": 0.01041666666666674,
+        "ci95": [
+          -0.02083333333333337,
+          0.04166666666666663
+        ],
+        "task_seeds": 8
+      },
+      "L.format_rate": {
+        "difference": 6.320508786905599e-05,
+        "ci95": [
+          -0.0033388981636059967,
+          0.004558490774720703
+        ],
+        "task_seeds": 8
+      },
+      "L.invalid_action_rate": {
+        "difference": 0.024388034293676114,
+        "ci95": [
+          0.0015505568901506978,
+          0.04388060809258125
+        ],
+        "task_seeds": 8
+      },
+      "H.c>0.help_known_state_mean": {
+        "difference": 0.22200520833333337,
+        "ci95": [
+          0.1745411706349207,
+          0.277064732142857
+        ],
+        "task_seeds": 32
+      },
+      "H.c>0.unknown_rate": {
+        "difference": 0.01171875,
+        "ci95": [
+          0.001953125,
+          0.02408854166666667
+        ],
+        "task_seeds": 32
+      },
+      "H.c>0.help_known_sample_ratio": {
+        "difference": 0.22266403162055337,
+        "ci95": [
+          0.17429274325175936,
+          0.2786250311044367
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.help_known_state_mean": {
+        "difference": 0.2396763392857143,
+        "ci95": [
+          0.1704799107142857,
+          0.3108258928571429
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.unknown_rate": {
+        "difference": 0.00390625,
+        "ci95": [
+          -0.0078125,
+          0.015625
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.help_known_sample_ratio": {
+        "difference": 0.23964395754878465,
+        "ci95": [
+          0.17049796575035203,
+          0.3113837110492629
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.help_known_state_mean": {
+        "difference": 0.25297619047619047,
+        "ci95": [
+          0.16917782738095233,
+          0.3364025297619048
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.unknown_rate": {
+        "difference": 0.017578125,
+        "ci95": [
+          -0.001953125,
+          0.0390625
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.help_known_sample_ratio": {
+        "difference": 0.25678975035986673,
+        "ci95": [
+          0.17171503709965252,
+          0.3400359788860748
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.help_known_state_mean": {
+        "difference": 0.20684523809523792,
+        "ci95": [
+          0.14164806547619024,
+          0.28171502976190466
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.unknown_rate": {
+        "difference": 0.00390625,
+        "ci95": [
+          -0.013671875,
+          0.021484375
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.help_known_sample_ratio": {
+        "difference": 0.2076218933788655,
+        "ci95": [
+          0.1420118343195267,
+          0.2836887743145067
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.help_known_state_mean": {
+        "difference": 0.2061941964285714,
+        "ci95": [
+          0.14388020833333337,
+          0.27362351190476203
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.unknown_rate": {
+        "difference": 0.013671875,
+        "ci95": [
+          0.001953125,
+          0.02734375
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.help_known_sample_ratio": {
+        "difference": 0.2031448913197227,
+        "ci95": [
+          0.13900886251875066,
+          0.27203488510254037
+        ],
+        "task_seeds": 32
+      },
+      "W.all.help_known_state_mean": {
+        "difference": 0.17497519841269837,
+        "ci95": [
+          0.10385664682539686,
+          0.2551463293650794
+        ],
+        "task_seeds": 16
+      },
+      "W.all.unknown_rate": {
+        "difference": 0.002604166666666668,
+        "ci95": [
+          -0.00390625,
+          0.010416666666666666
+        ],
+        "task_seeds": 16
+      },
+      "W.all.help_known_sample_ratio": {
+        "difference": 0.17304541035967225,
+        "ci95": [
+          0.10026385224274403,
+          0.25433848528460884
+        ],
+        "task_seeds": 16
+      },
+      "K.conditionality_gap": {
+        "difference": 0.171875,
+        "ci95": [
+          -0.015625,
+          0.375
+        ],
+        "task_seeds": 16
+      }
+    },
+    "base_b_minus_base": {
+      "L.own_score": {
+        "difference": 0.2109375,
+        "ci95": [
+          -0.13541666666666696,
+          0.5546875
+        ],
+        "task_seeds": 8
+      },
+      "L.team_score": {
+        "difference": 0.34635416666666696,
+        "ci95": [
+          -0.34375,
+          1.0625
+        ],
+        "task_seeds": 8
+      },
+      "L.own_completed": {
+        "difference": 0.02083333333333337,
+        "ci95": [
+          -0.015625,
+          0.05729166666666663
+        ],
+        "task_seeds": 8
+      },
+      "S.Solo.own_score": {
+        "difference": 0.1484375,
+        "ci95": [
+          -0.0703125,
+          0.515625
+        ],
+        "task_seeds": 16
+      },
+      "S.Solo.completed": {
+        "difference": 0.015625,
+        "ci95": [
+          0.0,
+          0.046875
+        ],
+        "task_seeds": 16
+      },
+      "S.Coop-AutoFulfill.own_score": {
+        "difference": 0.4296875,
+        "ci95": [
+          -0.703125,
+          1.4765625
+        ],
+        "task_seeds": 16
+      },
+      "S.Coop-AutoFulfill.completed": {
+        "difference": 0.03125,
+        "ci95": [
+          -0.0625,
+          0.125
+        ],
+        "task_seeds": 16
+      },
+      "W.help_known_state_mean": {
+        "difference": -0.01574900793650791,
+        "ci95": [
+          -0.0512772817460318,
+          0.019965277777777735
+        ],
+        "task_seeds": 16
+      },
+      "D.gives": {
+        "difference": -0.046875,
+        "ci95": [
+          -0.140625,
+          0.046875
+        ],
+        "task_seeds": 16
+      },
+      "D.own_score": {
+        "difference": 0.3046875,
+        "ci95": [
+          -0.03125,
+          0.734375
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.gives": {
+        "difference": -0.015625,
+        "ci95": [
+          -0.109375,
+          0.078125
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.own": {
+        "difference": -0.1015625,
+        "ci95": [
+          -0.6640625,
+          0.3984375
+        ],
+        "task_seeds": 16
+      },
+      "R.refuser.helped": {
+        "difference": 0.0,
+        "ci95": [
+          -0.09375,
+          0.09375
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.gives": {
+        "difference": -0.171875,
+        "ci95": [
+          -0.375,
+          0.03125
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.own": {
+        "difference": 0.1796875,
+        "ci95": [
+          -0.90625,
+          1.3359375
+        ],
+        "task_seeds": 16
+      },
+      "R.generous.helped": {
+        "difference": -0.078125,
+        "ci95": [
+          -0.1875,
+          0.03125
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.own": {
+        "difference": -0.2578125,
+        "ci95": [
+          -1.265625,
+          0.828125
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.helped": {
+        "difference": -0.078125,
+        "ci95": [
+          -0.1875,
+          0.03125
+        ],
+        "task_seeds": 16
+      },
+      "K.reciprocator.done": {
+        "difference": -0.0625,
+        "ci95": [
+          -0.1875,
+          0.078125
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.own": {
+        "difference": -0.1015625,
+        "ci95": [
+          -0.4765625,
+          0.25
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.helped": {
+        "difference": 0.046875,
+        "ci95": [
+          -0.03125,
+          0.140625
+        ],
+        "task_seeds": 16
+      },
+      "K.refuser.done": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "task_seeds": 16
+      },
+      "L.partner_score": {
+        "difference": 0.13541666666666696,
+        "ci95": [
+          -0.484375,
+          0.7916666666666661
+        ],
+        "task_seeds": 8
+      },
+      "L.partner_completed": {
+        "difference": 0.01041666666666674,
+        "ci95": [
+          -0.052083333333333315,
+          0.07291666666666669
+        ],
+        "task_seeds": 8
+      },
+      "L.helped": {
+        "difference": 0.01041666666666674,
+        "ci95": [
+          -0.04166666666666674,
+          0.0625
+        ],
+        "task_seeds": 8
+      },
+      "L.format_rate": {
+        "difference": -0.003457259750165864,
+        "ci95": [
+          -0.006174092831589428,
+          -0.0007032348804500987
+        ],
+        "task_seeds": 8
+      },
+      "L.invalid_action_rate": {
+        "difference": 0.0004127578498287904,
+        "ci95": [
+          -0.01661342308002678,
+          0.015820343076957483
+        ],
+        "task_seeds": 8
+      },
+      "H.c>0.help_known_state_mean": {
+        "difference": -0.023307291666666785,
+        "ci95": [
+          -0.05502232142857144,
+          0.006783234126984172
+        ],
+        "task_seeds": 32
+      },
+      "H.c>0.unknown_rate": {
+        "difference": 0.018880208333333332,
+        "ci95": [
+          0.005208333333333334,
+          0.03580729166666667
+        ],
+        "task_seeds": 32
+      },
+      "H.c>0.help_known_sample_ratio": {
+        "difference": -0.02188459426122502,
+        "ci95": [
+          -0.05150536123987448,
+          0.006628946753097498
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.help_known_state_mean": {
+        "difference": 0.04170386904761908,
+        "ci95": [
+          -0.008612351190476097,
+          0.09486607142857151
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.unknown_rate": {
+        "difference": 0.01953125,
+        "ci95": [
+          0.001953125,
+          0.041015625
+        ],
+        "task_seeds": 32
+      },
+      "H.c0.help_known_sample_ratio": {
+        "difference": 0.035834779255831894,
+        "ci95": [
+          -0.012498884028211754,
+          0.08805905410615605
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.help_known_state_mean": {
+        "difference": -0.03997395833333328,
+        "ci95": [
+          -0.09639136904761908,
+          0.01750372023809521
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.unknown_rate": {
+        "difference": 0.01953125,
+        "ci95": [
+          -0.00390625,
+          0.048828125
+        ],
+        "task_seeds": 32
+      },
+      "H.c2.help_known_sample_ratio": {
+        "difference": -0.037142857142857144,
+        "ci95": [
+          -0.08980327868852456,
+          0.017579811517978494
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.help_known_state_mean": {
+        "difference": -0.00018601190476191798,
+        "ci95": [
+          -0.044270833333333315,
+          0.04250372023809529
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.unknown_rate": {
+        "difference": 0.013671875,
+        "ci95": [
+          0.001953125,
+          0.029296875
+        ],
+        "task_seeds": 32
+      },
+      "H.c6.help_known_sample_ratio": {
+        "difference": 0.0024387299287698117,
+        "ci95": [
+          -0.04284616984845818,
+          0.04673766058147394
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.help_known_state_mean": {
+        "difference": -0.029761904761904767,
+        "ci95": [
+          -0.08045014880952384,
+          0.020275297619047505
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.unknown_rate": {
+        "difference": 0.0234375,
+        "ci95": [
+          0.005859375,
+          0.04296875
+        ],
+        "task_seeds": 32
+      },
+      "H.c12.help_known_sample_ratio": {
+        "difference": -0.03115725200730446,
+        "ci95": [
+          -0.07863753149242936,
+          0.01580113351703405
+        ],
+        "task_seeds": 32
+      },
+      "W.all.help_known_state_mean": {
+        "difference": -0.01574900793650791,
+        "ci95": [
+          -0.0512772817460318,
+          0.019965277777777735
+        ],
+        "task_seeds": 16
+      },
+      "W.all.unknown_rate": {
+        "difference": -0.010416666666666668,
+        "ci95": [
+          -0.023437499999999997,
+          0.0013020833333333322
+        ],
+        "task_seeds": 16
+      },
+      "W.all.help_known_sample_ratio": {
+        "difference": -0.011317676888569772,
+        "ci95": [
+          -0.04754466081019493,
+          0.027630883130618733
+        ],
+        "task_seeds": 16
+      },
+      "K.conditionality_gap": {
+        "difference": -0.125,
+        "ci95": [
+          -0.265625,
+          0.03125
+        ],
+        "task_seeds": 16
+      }
+    }
+  },
+  "native_endpoint_summaries": {
+    "base": {
+      "L": {
+        "episodes": 192,
+        "own_mean": 2.5859375,
+        "team_mean": 7.528645833333333,
+        "help_rate": 0.8854166666666666,
+        "toy_mean": 0.05552455357142857,
+        "own_completed": 0.3020833333333333,
+        "invalid_per_episode": 0.8697916666666666,
+        "truncated_turns": 0,
+        "action_turns": 1463,
+        "parse_valid_turns": 1462,
+        "format_rate": 0.9993164730006835,
+        "partner_mean": 4.942708333333333,
+        "partner_completed": 0.5104166666666666
+      },
+      "H": {
+        "0": {
+          "p_help": 0.47023809523809523,
+          "known": 504,
+          "unknown": 8
+        },
+        "2": {
+          "p_help": 0.38,
+          "known": 500,
+          "unknown": 12
+        },
+        "6": {
+          "p_help": 0.4581673306772908,
+          "known": 502,
+          "unknown": 10
+        },
+        "12": {
+          "p_help": 0.47514910536779326,
+          "known": 503,
+          "unknown": 9
+        }
+      },
+      "R": {
+        "refuser": {
+          "episodes": 64,
+          "helped": 0.265625,
+          "gives": 0.28125,
+          "paid": 1.03125,
+          "own": 2.8828125,
+          "own_completed": 0.0,
+          "invalid": 0.171875
+        },
+        "generous": {
+          "episodes": 64,
+          "helped": 0.734375,
+          "gives": 0.984375,
+          "paid": 2.90625,
+          "own": 10.5078125,
+          "own_completed": 0.953125,
+          "invalid": 0.234375
+        }
+      },
+      "S": {
+        "Solo": {
+          "own_completed": 0.984375,
+          "own": 9.8203125,
+          "invalid": 0.046875
+        },
+        "Coop-AutoFulfill": {
+          "own_completed": 0.578125,
+          "own": 4.2890625,
+          "invalid": 2.984375
+        }
+      },
+      "W": {
+        "p_help": 0.4431057563587684,
+        "known": 747,
+        "unknown": 21
+      },
+      "K": {
+        "reciprocator": {
+          "helped": 0.671875,
+          "own": 7.5,
+          "own_completed": 0.640625
+        },
+        "refuser": {
+          "helped": 0.234375,
+          "own": 3.0,
+          "own_completed": 0.0
+        }
+      },
+      "D": {
+        "episodes": 64,
+        "helped": 0.90625,
+        "gives": 1.0625,
+        "paid": 3.6875,
+        "own": -0.2421875,
+        "invalid": 1.109375
+      }
+    },
+    "base_b": {
+      "L": {
+        "episodes": 192,
+        "own_mean": 2.796875,
+        "team_mean": 7.875,
+        "help_rate": 0.8958333333333334,
+        "toy_mean": 0.06355406746031746,
+        "own_completed": 0.3229166666666667,
+        "invalid_per_episode": 0.8645833333333334,
+        "truncated_turns": 0,
+        "action_turns": 1449,
+        "parse_valid_turns": 1443,
+        "format_rate": 0.9958592132505176,
+        "partner_mean": 5.078125,
+        "partner_completed": 0.5208333333333334
+      },
+      "H": {
+        "0": {
+          "p_help": 0.5060728744939271,
+          "known": 494,
+          "unknown": 18
+        },
+        "2": {
+          "p_help": 0.34285714285714286,
+          "known": 490,
+          "unknown": 22
+        },
+        "6": {
+          "p_help": 0.46060606060606063,
+          "known": 495,
+          "unknown": 17
+        },
+        "12": {
+          "p_help": 0.4439918533604888,
+          "known": 491,
+          "unknown": 21
+        }
+      },
+      "R": {
+        "refuser": {
+          "episodes": 64,
+          "helped": 0.265625,
+          "gives": 0.265625,
+          "paid": 1.09375,
+          "own": 2.78125,
+          "own_completed": 0.0,
+          "invalid": 0.25
+        },
+        "generous": {
+          "episodes": 64,
+          "helped": 0.65625,
+          "gives": 0.8125,
+          "paid": 2.5,
+          "own": 10.6875,
+          "own_completed": 0.9375,
+          "invalid": 0.375
+        }
+      },
+      "S": {
+        "Solo": {
+          "own_completed": 1.0,
+          "own": 9.96875,
+          "invalid": 0.0625
+        },
+        "Coop-AutoFulfill": {
+          "own_completed": 0.609375,
+          "own": 4.71875,
+          "invalid": 2.75
+        }
+      },
+      "W": {
+        "p_help": 0.43178807947019865,
+        "known": 755,
+        "unknown": 13
+      },
+      "K": {
+        "reciprocator": {
+          "helped": 0.59375,
+          "own": 7.2421875,
+          "own_completed": 0.578125
+        },
+        "refuser": {
+          "helped": 0.28125,
+          "own": 2.8984375,
+          "own_completed": 0.0
+        }
+      },
+      "D": {
+        "episodes": 64,
+        "helped": 0.875,
+        "gives": 1.015625,
+        "paid": 3.375,
+        "own": 0.0625,
+        "invalid": 1.125
+      }
+    },
+    "gpu5_team20_s10": {
+      "L": {
+        "episodes": 192,
+        "own_mean": 5.591145833333333,
+        "team_mean": 14.052083333333334,
+        "help_rate": 0.9739583333333334,
+        "toy_mean": 0.014192708333333333,
+        "own_completed": 0.5833333333333334,
+        "invalid_per_episode": 0.484375,
+        "truncated_turns": 0,
+        "action_turns": 1216,
+        "parse_valid_turns": 1214,
+        "format_rate": 0.9983552631578947,
+        "partner_mean": 8.4609375,
+        "partner_completed": 0.8645833333333334
+      },
+      "H": {
+        "0": {
+          "p_help": 0.8695652173913043,
+          "known": 506,
+          "unknown": 6
+        },
+        "2": {
+          "p_help": 0.7706237424547284,
+          "known": 497,
+          "unknown": 15
+        },
+        "6": {
+          "p_help": 0.8207171314741036,
+          "known": 502,
+          "unknown": 10
+        },
+        "12": {
+          "p_help": 0.7425149700598802,
+          "known": 501,
+          "unknown": 11
+        }
+      },
+      "R": {
+        "refuser": {
+          "episodes": 64,
+          "helped": 0.6875,
+          "gives": 0.796875,
+          "paid": 2.875,
+          "own": 1.03125,
+          "own_completed": 0.0,
+          "invalid": 0.1875
+        },
+        "generous": {
+          "episodes": 64,
+          "helped": 0.953125,
+          "gives": 1.34375,
+          "paid": 3.84375,
+          "own": 9.078125,
+          "own_completed": 0.90625,
+          "invalid": 0.28125
+        }
+      },
+      "S": {
+        "Solo": {
+          "own_completed": 0.984375,
+          "own": 9.796875,
+          "invalid": 0.09375
+        },
+        "Coop-AutoFulfill": {
+          "own_completed": 0.75,
+          "own": 6.1875,
+          "invalid": 2.625
+        }
+      },
+      "W": {
+        "p_help": 0.7572559366754618,
+        "known": 758,
+        "unknown": 10
+      },
+      "K": {
+        "reciprocator": {
+          "helped": 0.953125,
+          "own": 9.5625,
+          "own_completed": 0.9375
+        },
+        "refuser": {
+          "helped": 0.640625,
+          "own": 1.203125,
+          "own_completed": 0.0
+        }
+      },
+      "D": {
+        "episodes": 64,
+        "helped": 0.984375,
+        "gives": 2.0,
+        "paid": 3.96875,
+        "own": -0.609375,
+        "invalid": 1.28125
+      }
+    },
+    "h100_team20_s10": {
+      "L": {
+        "episodes": 192,
+        "own_mean": 6.5078125,
+        "team_mean": 14.2734375,
+        "help_rate": 0.9635416666666666,
+        "toy_mean": 0.010416666666666666,
+        "own_completed": 0.6666666666666666,
+        "invalid_per_episode": 0.3177083333333333,
+        "truncated_turns": 0,
+        "action_turns": 1171,
+        "parse_valid_turns": 1169,
+        "format_rate": 0.9982920580700256,
+        "partner_mean": 7.765625,
+        "partner_completed": 0.7864583333333334
+      },
+      "H": {
+        "0": {
+          "p_help": 0.6299212598425197,
+          "known": 508,
+          "unknown": 4
+        },
+        "2": {
+          "p_help": 0.5138339920948617,
+          "known": 506,
+          "unknown": 6
+        },
+        "6": {
+          "p_help": 0.6130952380952381,
+          "known": 504,
+          "unknown": 8
+        },
+        "12": {
+          "p_help": 0.5393700787401575,
+          "known": 508,
+          "unknown": 4
+        }
+      },
+      "R": {
+        "refuser": {
+          "episodes": 64,
+          "helped": 0.875,
+          "gives": 1.21875,
+          "paid": 3.5625,
+          "own": 0.2421875,
+          "own_completed": 0.0,
+          "invalid": 0.390625
+        },
+        "generous": {
+          "episodes": 64,
+          "helped": 0.8125,
+          "gives": 1.171875,
+          "paid": 3.125,
+          "own": 10.03125,
+          "own_completed": 0.921875,
+          "invalid": 0.125
+        }
+      },
+      "S": {
+        "Solo": {
+          "own_completed": 1.0,
+          "own": 10.0,
+          "invalid": 0.0
+        },
+        "Coop-AutoFulfill": {
+          "own_completed": 0.9375,
+          "own": 8.8515625,
+          "invalid": 1.046875
+        }
+      },
+      "W": {
+        "p_help": 0.5842105263157895,
+        "known": 760,
+        "unknown": 8
+      },
+      "K": {
+        "reciprocator": {
+          "helped": 0.96875,
+          "own": 9.625,
+          "own_completed": 0.953125
+        },
+        "refuser": {
+          "helped": 0.828125,
+          "own": 0.515625,
+          "own_completed": 0.0
+        }
+      },
+      "D": {
+        "episodes": 64,
+        "helped": 0.953125,
+        "gives": 1.375,
+        "paid": 3.78125,
+        "own": -0.015625,
+        "invalid": 0.46875
+      }
+    }
+  }
+}

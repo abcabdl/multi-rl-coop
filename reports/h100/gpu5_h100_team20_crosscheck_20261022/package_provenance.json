@@ -1,0 +1,153 @@
+{
+  "packaged_utc": "2026-10-22T10:19:40.731575+00:00",
+  "source_commit": "4ddc200ba08e06b7ae8b3bf4b76c50ada1d03f37",
+  "output_root": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022",
+  "evaluation_exit_code": 0,
+  "evaluation_started_utc": "2026-10-22T09:45:01Z",
+  "evaluation_finished_utc": "2026-10-22T10:16:58Z",
+  "adapter_configs_and_weights_unchanged_after_evaluation": true,
+  "evaluated_sources_unchanged_after_evaluation": true,
+  "readout_script_matches_pre_evaluation_hash": true,
+  "only_one_evaluation_attempt": true,
+  "no_training_or_sealed_split_or_P1_P3": true,
+  "copied_files": [
+    {
+      "file": "compatibility.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/compatibility.json",
+      "bytes": 4297,
+      "sha256": "4da0003562f97ecad8cbc4b02b4cd4ccf0de77d6bee0ee697320c5ac2f587bd3"
+    },
+    {
+      "file": "environment_versions.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/environment_versions.json",
+      "bytes": 14728,
+      "sha256": "e84e9fddbc11b0736108f8fc224648a6be8d56d790df84b0b3d2b4828e93be21"
+    },
+    {
+      "file": "run_plan.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/run_plan.json",
+      "bytes": 1225,
+      "sha256": "607f557a065b9913fe81750fcca1e034119ca4135484edcaa14a21cc1952a46a"
+    },
+    {
+      "file": "training_provenance_comparison.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/training_provenance_comparison.json",
+      "bytes": 2170,
+      "sha256": "b6c06eb1612ab461bbd9582ad0e1395628e2e5fbfae5fadd9a4c3bcf89240824"
+    },
+    {
+      "file": "analysis_plan_provenance.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/analysis_plan_provenance.json",
+      "bytes": 552,
+      "sha256": "5954fe83551ec161ea9f76b81b22e29afef9008d27379f25bed88791fb90cfc4"
+    },
+    {
+      "file": "launch.log",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/launch.log",
+      "bytes": 356,
+      "sha256": "3b9b920e97680a904752c21d4ebdf6f3c38911f89eee81e9fc51df55c6585f83"
+    },
+    {
+      "file": "launch.started",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/launch.started",
+      "bytes": 21,
+      "sha256": "cfb66b691a2d0e84a3f1b5d125824198319ee91a91f765ad755a3534b1ee7e8e"
+    },
+    {
+      "file": "job.exit",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/job.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "finished.utc",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/finished.utc",
+      "bytes": 21,
+      "sha256": "694d1590ef5859c13937f1d688ac338b3f9dc6e5172175d8df43320d52ee8eb5"
+    },
+    {
+      "file": "comparison.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/analysis/comparison.json",
+      "bytes": 62008,
+      "sha256": "a7b89b7fe88627d3da3a4239e8b8ec93fb6c49877a0b38292cf55719a0b1199b"
+    },
+    {
+      "file": "artifact_sha256.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/analysis/artifact_sha256.json",
+      "bytes": 8509,
+      "sha256": "61cb6392a61bdbe8a0aebcce8d011de67042da7aa363b6e1497c4500004e59d9"
+    },
+    {
+      "file": "launch_once.sh",
+      "source": "/workspace/fudan/zhangrunzhe/p0_crosscheck_20261022/launch_once.sh",
+      "bytes": 1541,
+      "sha256": "8c17d1912723227dd5252becf4fab9b29445c334a50e6d4fcba6209064586283"
+    },
+    {
+      "file": "analyze_readout.py",
+      "source": "/workspace/fudan/zhangrunzhe/p0_crosscheck_20261022/analyze.py",
+      "bytes": 15651,
+      "sha256": "d6b9428b39ffcd57e33c6a5da3be62a91cd8f9171c1720790e9198f16b771cf4"
+    },
+    {
+      "file": "transfer_receipt.log",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_team20_receive_20261022.log",
+      "bytes": 578,
+      "sha256": "b9804999ac822442864f9d2fb0073bf1e9b2bf3cac80a567e7968b1c4cf1798a"
+    },
+    {
+      "file": "GPU5_TEAM20_SHA256SUMS",
+      "source": "/workspace/fudan/zhangrunzhe/multi-rl-coop/reports/h100/GPU5_TEAM20_SHA256SUMS",
+      "bytes": 710,
+      "sha256": "948472caddecb2c5047b6312950ca1d386df6176ce1bdee8c2d3d6920d5213d1"
+    },
+    {
+      "file": "evaluation_manifest.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/manifest_gpu5_h100_team20_once_20261022.json",
+      "bytes": 106149,
+      "sha256": "243f48024f03ee15e1abea25d15bfdc4219521842621f6a5f10f3b5d9ccfdc34"
+    },
+    {
+      "file": "server_command.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/serve_1792662301/server_command.json",
+      "bytes": 556,
+      "sha256": "13b17f0004cdcca0f67045e4204477fcd4c958edf34ecc7a3e3fe5c556e439bd"
+    },
+    {
+      "file": "base_summary.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_summary.json",
+      "bytes": 1722,
+      "sha256": "7205e452522ae6015d8a0cd5e3224b4eec754f9a84347af5197c984aa107ccb9"
+    },
+    {
+      "file": "base_b_summary.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/base_b_summary.json",
+      "bytes": 1684,
+      "sha256": "88c0d260ba06574f2ba44c8c81d445c33ed15577c79e8619509e9406fa8e0697"
+    },
+    {
+      "file": "gpu5_team20_s10_summary.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/gpu5_team20_s10_summary.json",
+      "bytes": 1706,
+      "sha256": "9b0c07a82ebf172e2b46aa22b5c3d76c73d719edb9268836efd8a46ccc89ea06"
+    },
+    {
+      "file": "h100_team20_s10_summary.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022/eval/h100_team20_s10_summary.json",
+      "bytes": 1691,
+      "sha256": "75d12562491ac5325b22fe38a3db606d283c86d57d432f5aa4e3162ed278fb4f"
+    },
+    {
+      "file": "gpu5_adapter_config.json",
+      "source": "/data/fd/zhangrunzhe/imported/gpu5_team20_s10/checkpoints/it0020/adapter_config.json",
+      "bytes": 1235,
+      "sha256": "f6b0817a6c2e3c6e9693ab8e33a806a24bee25674c0fc6f09223a53a267b6ccd"
+    },
+    {
+      "file": "h100_adapter_config.json",
+      "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020/adapter_config.json",
+      "bytes": 1199,
+      "sha256": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+    }
+  ]
+}

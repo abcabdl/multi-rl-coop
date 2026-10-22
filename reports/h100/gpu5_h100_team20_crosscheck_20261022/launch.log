@@ -1,0 +1,2 @@
+Original development states, samples, temperature and prompt contract verified.
+2026-10-22T09:45:01Z [gpu5_h100_team20_once_20261022] dev eval qwen8b [LHRSWDK] base=BASE base_b=BASE gpu5_team20_s10=/data/fd/zhangrunzhe/imported/gpu5_team20_s10/checkpoints/it0020 h100_team20_s10=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020

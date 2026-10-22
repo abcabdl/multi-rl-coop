@@ -1,0 +1,67 @@
+{
+  "common_training_parameters_equal": true,
+  "common_training_parameters": {
+    "arm": "team_c0",
+    "concurrency": 64,
+    "group_size": 8,
+    "groups": 16,
+    "kl_beta": 0.01,
+    "lr": 5e-05,
+    "max_tokens": 256,
+    "max_turns_per_episode": 3,
+    "micro": 4,
+    "minibatches": 1,
+    "mode": "train",
+    "policy_model": null,
+    "sampler_gap_limit": 0.3,
+    "seed": 10,
+    "sigma": 6.54,
+    "task": null,
+    "temperature": 1.0,
+    "tis_cap": 2.0
+  },
+  "new_contract_only_field": {
+    "device_map": null
+  },
+  "historical_source_hash_differences": {
+    "splitorder/scripted.py": {
+      "gpu5": "e86afd05666fbcc4fd1a808ff5144a7b6f2ebc0f6d6f98755aebe33ddd0c8faf",
+      "h100": "535e83dc4bdc31b436e9316e367f4ff091de109f4c0ca6441d8108e3f0054e12"
+    },
+    "train/grpo.py": {
+      "gpu5": "42d0ac44334c98327874a8a76971d3b2e21724b7827168599772e9b8572f9d95",
+      "h100": "02caa3d919ef5269634c48dcc3a90ffb725c3f26f89c7466aff1b4bcf78d6846"
+    }
+  },
+  "interpretation": "Historical source hashes differ. Original GPU5 source contents are not in the transferred package; behavior differences cannot be determined from hashes alone. Same-batch inference controls serving/evaluation environment but cannot attribute learned-weight differences solely to hardware.",
+  "logs": {
+    "gpu5": {
+      "recorded_iterations": 40,
+      "selected_evaluation_iteration": 20,
+      "iteration20": {
+        "iteration": 20,
+        "own_mean": 4.66015625,
+        "team_mean": 13.890625,
+        "own_completed": 0.4921875,
+        "format_rate": 0.9903846153846154,
+        "kl": 0.05514492567137045,
+        "sampler_logprob_abs_mean": 0.008914167061529069,
+        "tis_mean_weight": 1.0000869706628432
+      }
+    },
+    "h100": {
+      "recorded_iterations": 20,
+      "selected_evaluation_iteration": 20,
+      "iteration20": {
+        "iteration": 20,
+        "own_mean": 6.12109375,
+        "team_mean": 14.57421875,
+        "own_completed": 0.625,
+        "format_rate": 0.9974193548387097,
+        "kl": 0.09997642463617579,
+        "sampler_logprob_abs_mean": 0.009071045696641212,
+        "tis_mean_weight": 0.9998519710621602
+      }
+    }
+  }
+}

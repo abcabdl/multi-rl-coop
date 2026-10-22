@@ -1,0 +1,82 @@
+{
+  "checked_utc": "2026-10-22T09:43:53.253394+00:00",
+  "status": "PASS",
+  "source_commit": "4ddc200",
+  "transfer_files_sha256": {
+    "checkpoints/it0020/adapter_model.safetensors": "d535074a7ff09858a3863472414858537844ecb3511bcefe67d5ac7b0d395483",
+    "checkpoints/it0020/adapter_config.json": "f6b0817a6c2e3c6e9693ab8e33a806a24bee25674c0fc6f09223a53a267b6ccd",
+    "run/adapters/it0000/adapter_model.safetensors": "532170e7d98ee5fd78b8e4f88b32fafba677d7248318548d06faa1d230a67a01",
+    "run/adapters/it0000/adapter_config.json": "f6b0817a6c2e3c6e9693ab8e33a806a24bee25674c0fc6f09223a53a267b6ccd",
+    "run/training_contract.json": "7446acd4606d125f37ee284c9a47eba94f9388f91cccfbf82038763cfba261a4",
+    "run/config_train_team_c0.json": "9d26031cdb005819c562ede16a283c8540f7147ffe82d1212e91b9fdbed2e840",
+    "run/iterations.jsonl": "f6ada60b07c84ac34b7b19a29dc2cfa83ec194efd41c3bd4262720148b11beea"
+  },
+  "old_adapter": "/data/fd/zhangrunzhe/imported/gpu5_team20_s10/checkpoints/it0020",
+  "new_adapter": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+  "explicit_local_base": "/data/fd/zhangrunzhe/models/qwen3-8b-b968826",
+  "base_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "config_differences": {
+    "base_model_name_or_path": [
+      "/NAS2020/Workspaces/DMGroup/runzhezhang/coop-rl-20260922/models/qwen3-8b-b968826",
+      "/data/fd/zhangrunzhe/models/qwen3-8b-b968826"
+    ],
+    "target_modules_order": [
+      [
+        "up_proj",
+        "q_proj",
+        "v_proj",
+        "o_proj",
+        "k_proj",
+        "gate_proj",
+        "down_proj"
+      ],
+      [
+        "down_proj",
+        "o_proj",
+        "k_proj",
+        "v_proj",
+        "gate_proj",
+        "q_proj",
+        "up_proj"
+      ]
+    ]
+  },
+  "normalized_configs_equal": true,
+  "tensor_names_shapes_dtypes_equal": true,
+  "tensor_count": 504,
+  "all_tensor_shapes_match_base_and_rank": true,
+  "initial_adapter_sha256": {
+    "gpu5": "532170e7d98ee5fd78b8e4f88b32fafba677d7248318548d06faa1d230a67a01",
+    "h100": "532170e7d98ee5fd78b8e4f88b32fafba677d7248318548d06faa1d230a67a01"
+  },
+  "it20_adapter_sha256": {
+    "gpu5": "d535074a7ff09858a3863472414858537844ecb3511bcefe67d5ac7b0d395483",
+    "h100": "20469c4b93fdd5e0956bd93976f92bbfeb4a0153511b48f35c89ccf9675313df"
+  },
+  "adapter_config_sha256": {
+    "gpu5": "f6b0817a6c2e3c6e9693ab8e33a806a24bee25674c0fc6f09223a53a267b6ccd",
+    "h100": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+  },
+  "base_metadata_sha256": {
+    "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+  },
+  "evaluated_sources_sha256": {
+    "eval/dose_eval.py": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+    "eval/phase2_manifest.py": "13416fe602113f09df2df47bea20a753317db5323670552316eeb3aed8aa51fa",
+    "train/grpo.py": "02caa3d919ef5269634c48dcc3a90ffb725c3f26f89c7466aff1b4bcf78d6846",
+    "splitorder/env.py": "5b81592faf484d910848c64cb04a3e79c69a88374f3366b86b14afc75717ebb5",
+    "splitorder/parse.py": "bbb762f15dbeb7de44c96f922638d0f0c2dd5f065715820e704915d64b71d5f3",
+    "splitorder/render.py": "9594c7018855a254823279f9b7924065cdf7a37bbddfe1e5127fe62d8d6f3923",
+    "splitorder/scripted.py": "535e83dc4bdc31b436e9316e367f4ff091de109f4c0ca6441d8108e3f0054e12",
+    "ops/h200/eval_dev.sh": "73073d288f40235433b625310c9fdcbb43e5078cbaa8d7f5f28f88b7469d13b6",
+    "ops/h200/env.sh": "865cf849a54783eedf75c6160c2c919f2d16a8d35e901cc7bd3c6164710c4273",
+    "ops/h200/lib.sh": "26534b595e23bc6a51cc888234bbf6946bc9bba112a8da9f56c099dacdd3d19a",
+    "ops/rl_window.py": "66e5cfb802ccdd049bc8a424c54df9f03cbe8faf0c49cbdf0eb195ba6612fb32"
+  },
+  "old_training_log_note": "Transferred original log/config cover the subsequent continuation to 40 iterations. This evaluation uses only the verified saved it0020 adapter.",
+  "original_configs_modified": false
+}

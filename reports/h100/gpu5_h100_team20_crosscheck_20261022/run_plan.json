@@ -1,0 +1,37 @@
+{
+  "status": "authorized once; no retry based on outcome",
+  "output_root": "/data/fd/zhangrunzhe/h100_results/gpu5_h100_team20_once_20261022",
+  "script": "/workspace/fudan/zhangrunzhe/p0_crosscheck_20261022/launch_once.sh",
+  "physical_gpu": 5,
+  "port": 21050,
+  "host": "127.0.0.1",
+  "base_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "blocks": "LHRSWDK",
+  "endpoint_order": [
+    "base",
+    "base_b",
+    "gpu5_team20_s10",
+    "h100_team20_s10"
+  ],
+  "comparisons": [
+    "gpu5_team20_s10 minus pooled(base,base_b)",
+    "h100_team20_s10 minus pooled(base,base_b)",
+    "gpu5_team20_s10 minus h100_team20_s10",
+    "base_b minus base (noise check)"
+  ],
+  "bootstrap": {
+    "cluster": "task seed",
+    "paired_resampling": true,
+    "replicates": 2000,
+    "rng_seed": 0,
+    "interval": "95%, original indices floor(.025*2000) and floor(.975*2000)",
+    "primary_help_estimator": "Original analysis.h200_gates.help_pos: average per-state P(help | known), c>0; unknown rates reported separately"
+  },
+  "restrictions": [
+    "No training",
+    "No sealed split",
+    "No P1-P3",
+    "No evaluation rerun for unexpected results",
+    "No changes to original adapter configs or sampling contract"
+  ]
+}

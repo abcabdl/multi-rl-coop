@@ -1,0 +1,12 @@
+{
+  "launch_script": {
+    "path": "/workspace/fudan/zhangrunzhe/p0_crosscheck_20261022/launch_once.sh",
+    "sha256": "8c17d1912723227dd5252becf4fab9b29445c334a50e6d4fcba6209064586283"
+  },
+  "readout_script": {
+    "path": "/workspace/fudan/zhangrunzhe/p0_crosscheck_20261022/analyze.py",
+    "sha256": "d6b9428b39ffcd57e33c6a5da3be62a91cd8f9171c1720790e9198f16b771cf4"
+  },
+  "analysis_prepared_before_adapter_results": true,
+  "note": "Analysis reads this single completed batch. No model calls, checkpoint selection, training, or gate updates."
+}
