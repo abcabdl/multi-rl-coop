@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # zrz_codex.sh: 在 yixin H100 容器里用 Codex CLI，模型走你自己的 CPA（经 Cloudflare 隧道地址）。
 # 可保存多个 CPA（如 dev = 实验室服务器上的、win = 你 Windows 本地的），每次启动选一个；设 ZRZ_CPA=win 可跳过询问。
+# 可同时开多个实例（各开一个 tmux 窗口，可选不同 CPA）：它们共用解密后的数据，最后一个退出的实例负责加密保存。
 #
 # 凭证保护（容器多人共用、都是 root）：CPA key、GitHub token、隧道地址和 Codex 会话记录加密存在 GPFS 的 codex/vault.enc
 # （openssl AES-256 + 你的密码），运行时才解密到容器本地临时目录，退出时加密写回并清掉明文。不碰 /root/.codex。
@@ -20,17 +21,11 @@ WORK=${ZRZ_CODEX_DIR:-$ROOT}
 MODEL=${ZRZ_CODEX_MODEL:-gpt-6-astra}
 SANDBOX=${ZRZ_CODEX_SANDBOX:-workspace-write}
 CODEX=$DIR/pkg/bin/codex   # 完整包（含 codex-code-mode-host、rg、bwrap），单文件版执行命令会缺组件
-LOCK=$DIR/running.lock
 mkdir -p "$DIR" && chmod 700 "$DIR"
 
 if [ -z "${TMUX:-}" ]; then
   read -rp "当前不在 tmux 里，关掉网页终端 Codex 就没了（建议先 tmux new -s codex_zrz）。仍继续？[y/N] " a
   [ "$a" = y ] || exit 1
-fi
-if ! mkdir "$LOCK" 2>/dev/null; then
-  echo "已有一个实例在运行（$LOCK）。先 tmux attach -t codex_zrz 退出它；" >&2
-  echo "若确认没在运行（比如容器重启后的残留），执行 rmdir $LOCK 后重试。" >&2
-  exit 1
 fi
 
 if [ ! -x "$CODEX" ]; then  # 官方完整包，装在自己目录下
@@ -44,26 +39,60 @@ fi
 # 明文只放容器本地临时目录（/dev/shm 足够大就用内存，否则 /tmp），不在共享 GPFS 上
 if [ "$(df --output=avail -k /dev/shm | tail -1)" -gt 2000000 ]; then BASE=/dev/shm; else BASE=/tmp; fi
 # 固定路径：Codex 的会话索引记录绝对路径，路径每次变化会导致 resume 找不到会话。
-# 能拿到锁说明没有别的实例在用；残留的是上次异常退出留下的旧明文，先清掉。
 RUN=$BASE/zrz_codex_run
-[ -e "$RUN" ] && rm -rf -- "$RUN"
-mkdir -m 700 "$RUN"
+exec 9>"$BASE/zrz_codex.lock"   # 同一容器里各实例之间的互斥（启动、退出时短暂持有）
+flock 9
 
-read -rsp "vault 密码: " PW; echo
-if [ ! -f "$VAULT" ]; then
-  read -rsp "首次使用，再输一遍确认: " PW2; echo
-  [ "$PW" = "$PW2" ] || { echo "两次不一致" >&2; rmdir "$RUN" "$LOCK"; exit 1; }
-else
-  openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in "$VAULT" -pass fd:3 3<<<"$PW" | tar xzf - -C "$RUN" \
-    || { echo "解密失败（密码不对？）" >&2; rm -rf -- "$RUN"; rmdir "$LOCK"; exit 1; }
+alive() {  # 仍在运行的实例数；顺手清掉已结束实例留下的 pid 标记
+  local n=0 f
+  for f in "$RUN"/.instances/*; do
+    [ -e "$f" ] || continue
+    if kill -0 "${f##*/}" 2>/dev/null; then n=$((n + 1)); else rm -f -- "$f"; fi
+  done
+  echo $n
+}
+encrypt() {
+  tar czf - --exclude=./.instances -C "$RUN" . \
+    | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -out "$VAULT.new" -pass fd:3 3<<<"$PW" \
+    && mv -f "$VAULT.new" "$VAULT" && chmod 600 "$VAULT"
+}
+
+if [ -d "$DIR/running.lock" ] && [ -d "$RUN" ] && [ ! -d "$RUN/.instances" ]; then
+  echo "旧版脚本的实例还在运行（它不支持多开）。先 tmux attach -t codex_zrz，在 Codex 里 /quit 退出它，再重新运行。" >&2
+  exit 1
 fi
+read -rsp "vault 密码: " PW; echo
+if [ -d "$RUN/.instances" ] && [ "$(alive)" -gt 0 ]; then
+  # 已有实例在运行：共用已解密的数据，只核对密码
+  openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in "$VAULT" -pass fd:3 3<<<"$PW" | tar tzf - >/dev/null 2>&1 \
+    || { echo "密码不对" >&2; exit 1; }
+  echo "已有 $(alive) 个实例在运行，共用同一份数据。"
+else
+  [ -e "$RUN" ] && rm -rf -- "$RUN"   # 没有实例在用：残留的是上次异常退出留下的旧明文
+  mkdir -m 700 "$RUN"
+  if [ ! -f "$VAULT" ]; then
+    read -rsp "首次使用，再输一遍确认: " PW2; echo
+    [ "$PW" = "$PW2" ] || { echo "两次不一致" >&2; rmdir "$RUN"; exit 1; }
+    encrypt   # 先存一个空 vault，后开的实例才能核对密码
+  else
+    openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in "$VAULT" -pass fd:3 3<<<"$PW" | tar xzf - -C "$RUN" \
+      || { echo "解密失败（密码不对？）" >&2; rm -rf -- "$RUN"; exit 1; }
+  fi
+fi
+mkdir -p "$RUN/.instances" && : > "$RUN/.instances/$$"
+flock -u 9
 
-save() {  # 退出时加密写回 vault，并清掉明文副本和锁
+save() {  # 退出：最后一个实例加密写回 vault 并清掉明文；其余实例只注销自己
   set +e
-  tar czf - -C "$RUN" . | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -out "$VAULT.new" -pass fd:3 3<<<"$PW" \
-    && mv -f "$VAULT.new" "$VAULT" && chmod 600 "$VAULT" && echo "已加密保存到 $VAULT"
-  rm -rf -- "$RUN"   # 只清本脚本建的临时明文目录
-  rmdir "$LOCK"
+  flock 9
+  rm -f -- "$RUN/.instances/$$"
+  if [ "$(alive)" -eq 0 ]; then
+    encrypt && echo "已加密保存到 $VAULT"
+    rm -rf -- "$RUN"   # 只清本脚本建的临时明文目录
+  else
+    echo "还有其他实例在运行，由最后退出的实例加密保存。"
+  fi
+  flock -u 9
 }
 trap save EXIT
 
@@ -139,4 +168,5 @@ EOF
 
 cd "$WORK"
 echo "启动 Codex：CPA $CPA，模型 $MODEL，工作目录 $WORK，沙箱 $SANDBOX。"
-CODEX_HOME=$RUN/home CODEX_API_KEY=$KEY "$CODEX" --no-daemon "$@"
+# base_url 用命令行覆盖：多个实例共用 config.toml，各自连不同的 CPA
+CODEX_HOME=$RUN/home CODEX_API_KEY=$KEY "$CODEX" --no-daemon -c "model_providers.cpa.base_url=\"$API\"" "$@"
