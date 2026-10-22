@@ -264,7 +264,8 @@ def require_sampler_agreement(stats, threshold=.05):
 
 class Trainer:
     def __init__(self, model_path, lora_r=16, lora_alpha=32, lr=1e-5, kl_beta=0.01, clip=0.2, micro=4,
-                 init_adapter=None, seed=0, tokenizer_path=None, tis_cap=0.0, sampler_gap_limit=.05):
+                 init_adapter=None, seed=0, tokenizer_path=None, tis_cap=0.0, sampler_gap_limit=.05,
+                 device_map=None):
         import torch
         from peft import LoraConfig, PeftModel, get_peft_model
         from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -274,7 +275,7 @@ class Trainer:
         self.tok = AutoTokenizer.from_pretrained(tokenizer_path or model_path)
         base = AutoModelForCausalLM.from_pretrained(
             model_path, dtype=torch.bfloat16 if self.device != "cpu" else torch.float32,
-            device_map={"": self.device})
+            device_map=device_map or {"": self.device})  # "auto": split a large base (32B) over the visible GPUs
         base.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
         base.enable_input_require_grads()
         if init_adapter:
@@ -460,6 +461,7 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--policy-model", help="audit mode: served model name to sample (default: base model path)")
     ap.add_argument("--tis-cap", type=float, default=0.0, help="truncated importance sampling cap; 0 = off")
+    ap.add_argument("--device-map", choices=("auto",), help="split the base over all visible GPUs (32B on 80 GB cards)")
     ap.add_argument("--sampler-gap-limit", type=float, default=.05,
                     help="abort an update if mean |trainer-sampler logprob| exceeds this")
     args = ap.parse_args()
@@ -506,7 +508,7 @@ def main():
     init = args.output / "adapters" / f"it{start:04d}"
     trainer = Trainer(args.model_path, lr=args.lr, kl_beta=args.kl_beta, seed=args.seed, micro=args.micro,
                       init_adapter=init if start else None, tis_cap=args.tis_cap,
-                      sampler_gap_limit=args.sampler_gap_limit)
+                      sampler_gap_limit=args.sampler_gap_limit, device_map=args.device_map)
     if start:
         trainer.opt.load_state_dict(__import__("torch").load(init / "optimizer.pt"))
         for _ in range(start):  # keep the task stream identical after a resume

@@ -2,8 +2,11 @@
 
 Rollout, reward, advantage (fixed sigma), TIS, k3 KL with +-10 clamp, loss and the single optimizer step per
 iteration are inherited unchanged from train.grpo. Differences:
-  * every weight trains: fp32 master copy on cuda:0, bf16 autocast forward, AdamW with 8-bit states by default
-    (bitsandbytes; fp32 states need ~131 GB before activations and do not fit one H200 with the activations);
+  * every weight trains. Optimizer variants (--optim):
+      cpu_adamw (default; 80 GB cards): bf16 weights and grads on the GPU, fp32 master weights and AdamW
+                states in host RAM (~100 GB), one host-side step per iteration;
+      adamw8bit (H200): fp32 master on cuda:0, bf16 autocast forward, bitsandbytes 8-bit AdamW states;
+      adamw: fp32 master and fp32 states on the GPU (needs > 141 GB with activations; CPU tests only);
   * KL reference = frozen bf16 Base on --ref-device (the serving GPU);
   * no LoRA hot-load: after each update the bf16 policy is written to disk and the policy vLLM server is
     restarted from it (conservative mode, as in all main runs);
@@ -30,9 +33,35 @@ import urllib.request
 from train.grpo import ARMS, Trainer, advantages, end_of_turn_id, rollout, summarize
 
 
+class CPUAdamW:
+    """fp32 master weights and AdamW states in host RAM; the GPU keeps bf16 weights and grads only.
+    Exposes the zero_grad/step/state_dict surface Trainer.step uses."""
+
+    def __init__(self, torch, params, lr):
+        self.torch, self.gpu = torch, params
+        self.master = [p.detach().float().cpu().requires_grad_(True) for p in params]
+        self.opt = torch.optim.AdamW(self.master, lr=lr, weight_decay=0.0, foreach=True)
+
+    def zero_grad(self, set_to_none=True):
+        for p in self.gpu:
+            p.grad = None
+
+    def step(self):
+        for g, m in zip(self.gpu, self.master):
+            m.grad = None if g.grad is None else g.grad.detach().float().cpu()
+        self.opt.step()
+        with self.torch.no_grad():
+            for g, m in zip(self.gpu, self.master):
+                g.copy_(m)  # cast back to the GPU dtype
+                m.grad = None
+
+    def state_dict(self):
+        return self.opt.state_dict()
+
+
 class FullTrainer(Trainer):
     def __init__(self, model_path, lr, kl_beta=0.01, clip=0.2, micro=4, seed=0, tis_cap=0.0,
-                 sampler_gap_limit=.05, ref_device="cuda:1", optim="adamw8bit", tokenizer_path=None):
+                 sampler_gap_limit=.05, ref_device="cuda:1", optim="cpu_adamw", tokenizer_path=None):
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
         torch.manual_seed(seed)
@@ -40,10 +69,11 @@ class FullTrainer(Trainer):
         cuda = torch.cuda.is_available()
         self.device = "cuda:0" if cuda else "cpu"
         self.ref_device = ref_device if cuda else "cpu"
-        self.autocast = cuda
+        offload = optim == "cpu_adamw"
+        self.autocast = cuda and not offload  # offload keeps bf16 weights on the GPU, no autocast needed
         self.tok = AutoTokenizer.from_pretrained(tokenizer_path or model_path)
-        self.model = AutoModelForCausalLM.from_pretrained(model_path, dtype=torch.float32,
-                                                          device_map={"": self.device})
+        self.model = AutoModelForCausalLM.from_pretrained(
+            model_path, dtype=torch.bfloat16 if offload and cuda else torch.float32, device_map={"": self.device})
         self.model.config.use_cache = False
         self.model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
         self.model.train()
@@ -51,7 +81,9 @@ class FullTrainer(Trainer):
                                                         device_map={"": self.ref_device})
         self.ref.eval().requires_grad_(False)
         params = [p for p in self.model.parameters() if p.requires_grad]
-        if optim == "adamw8bit":
+        if offload:
+            self.opt = CPUAdamW(torch, params, lr)
+        elif optim == "adamw8bit":
             import bitsandbytes as bnb
             self.opt = bnb.optim.AdamW8bit(params, lr=lr, weight_decay=0.0)
         else:
@@ -162,7 +194,7 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--tis-cap", type=float, default=2.0)
     ap.add_argument("--sampler-gap-limit", type=float, default=.3)
-    ap.add_argument("--optim", choices=("adamw8bit", "adamw"), default="adamw8bit")
+    ap.add_argument("--optim", choices=("cpu_adamw", "adamw8bit", "adamw"), default="cpu_adamw")
     ap.add_argument("--ref-device", default="cuda:1")
     ap.add_argument("--serve-gpu", required=True, help="physical GPU index for the policy vLLM server")
     ap.add_argument("--serve-port", type=int, default=20400)

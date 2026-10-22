@@ -16,6 +16,8 @@ import urllib.request
 
 # GPU5 default; other hosts (ops/h200/env.sh) set COOP_WORKSPACE and COOP_VLLM_PY.
 WORKSPACE = Path(os.environ.get('COOP_WORKSPACE', '/NAS2020/Workspaces/DMGroup/runzhezhang/coop-rl-20260922'))
+V2 = Path(os.environ.get('COOP_V2', WORKSPACE / 'v2'))              # code checkout (cwd of jobs)
+CACHE = Path(os.environ.get('COOP_CACHE', V2 / 'cache'))            # tmp / HF / vLLM / compiler caches
 
 
 def healthy(port):
@@ -27,14 +29,14 @@ def healthy(port):
 
 
 def base_env():
-    compiler = WORKSPACE / 'v2/tools/compiler/bin'  # GPU5 only; elsewhere the system compiler is used
+    compiler = V2 / 'tools/compiler/bin'  # GPU5 only; elsewhere the system compiler is used
     tools = dict(CC=str(compiler / 'x86_64-conda-linux-gnu-cc'),
                  CXX=str(compiler / 'x86_64-conda-linux-gnu-c++')) if compiler.exists() else {}
     return dict(os.environ, **tools, HF_HUB_OFFLINE='1', HF_DATASETS_OFFLINE='1', TOKENIZERS_PARALLELISM='false',
-                TMPDIR=str(WORKSPACE / 'v2/cache/tmp'), HF_HOME=str(WORKSPACE / 'v2/cache/huggingface'),
-                VLLM_CACHE_ROOT=str(WORKSPACE / 'v2/cache/vllm'),
-                TORCHINDUCTOR_CACHE_DIR=str(WORKSPACE / 'v2/cache/inductor'),
-                TRITON_CACHE_DIR=str(WORKSPACE / 'v2/cache/triton'),
+                TMPDIR=str(CACHE / 'tmp'), HF_HOME=str(CACHE / 'huggingface'),
+                VLLM_CACHE_ROOT=str(CACHE / 'vllm'),
+                TORCHINDUCTOR_CACHE_DIR=str(CACHE / 'inductor'),
+                TRITON_CACHE_DIR=str(CACHE / 'triton'),
                 VLLM_NO_USAGE_STATS='1', DO_NOT_TRACK='1', VLLM_ALLOW_RUNTIME_LORA_UPDATING='True',
                 LOCAL_SERVER_API_KEY='local-only-no-auth',
                 SPLITORDER_DISPLAY='v3')
@@ -50,6 +52,8 @@ def serve(args, command):
                   '--port', str(args.port), '--gpu-memory-utilization', str(args.gpu_util),
                   '--max-model-len', str(args.max_model_len), '--max-num-seqs', '64', '--dtype', 'bfloat16',
                   '--seed', '0']
+    if args.tp > 1:
+        server_cmd += ['--tensor-parallel-size', str(args.tp)]
     if args.lora:
         server_cmd += ['--enable-lora', '--max-lora-rank', '16', '--max-loras', '4']
     if args.conservative:
@@ -74,7 +78,7 @@ def serve(args, command):
         else:
             run_env = dict(env, SERVER=f'http://127.0.0.1:{args.port}')
             with (output / 'job.log').open('x') as log:
-                subprocess.run(command, env=run_env, cwd=WORKSPACE / 'v2', stdout=log, stderr=subprocess.STDOUT,
+                subprocess.run(command, env=run_env, cwd=V2, stdout=log, stderr=subprocess.STDOUT,
                                check=True)
     finally:
         if server and server.poll() is None:
@@ -97,7 +101,7 @@ def client(args, command):
             time.sleep(5)
         with (output / 'job.log').open('x') as log:
             subprocess.run(command, env=dict(base_env(), SERVER=f'http://127.0.0.1:{args.port}'),
-                           cwd=WORKSPACE / 'v2', stdout=log, stderr=subprocess.STDOUT, check=True)
+                           cwd=V2, stdout=log, stderr=subprocess.STDOUT, check=True)
     finally:
         if args.done:
             Path(args.done).write_text(str(time.time()))
@@ -112,6 +116,7 @@ if __name__ == '__main__':
     parser.add_argument('--lora', action='store_true')
     parser.add_argument('--conservative', action='store_true', help='disable prefix caching and CUDA graphs')
     parser.add_argument('--gpu-util', type=float, default=0.85)
+    parser.add_argument('--tp', type=int, default=1, help='vLLM tensor parallel size (32B on 80 GB cards: 2)')
     parser.add_argument('--served-name', help='served model name (default: --model); used for full-weight endpoints')
     parser.add_argument('--max-model-len', type=int, default=4096)
     parser.add_argument('--until')

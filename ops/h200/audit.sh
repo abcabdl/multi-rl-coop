@@ -8,7 +8,7 @@ mkdir -p $out
 for task in "$@"; do
   [ -f $out/audit_$task.json ] && continue
   say "audit $model $task"
-  serve_run $GPU_A $PORT $BASE $SOLO_UTIL $out/serve_${task}_$(date +%s) -- \
+  serve_run $(serve_cards $model) $PORT $BASE $SOLO_UTIL $out/serve_${task}_$(date +%s) -- \
     bash -c "$PY -u -m train.grpo --mode audit --task $task --model-path $BASE --server \$SERVER --output $out" || exit 1
 done
 $PY -m analysis.h200_gates sigma $out

@@ -13,6 +13,9 @@ import sys
 ROOT = os.environ.get("H200_ROOT", "results/h200_20261020")
 H = "ops/h200"
 SEEDS = (10, 11, 12)
+# cards per job kind; must match JOB_CARDS in env.sh
+CARDS = {"h100": dict(lora8b=1, lora32b=4, eval8b=1, eval32b=2, full=2),
+         "h200": dict(lora8b=1, lora32b=2, eval8b=1, eval32b=1, full=2)}[os.environ.get("HOST_PROFILE", "h100")]
 
 
 def job(name, gpus, cmd, after=()):
@@ -31,12 +34,12 @@ def p0():
         job("p0_llama_audit", 1, f"{H}/audit.sh llama8b {l}/audit c0 cost"),
         job("p0_llama_base", 1, f"{H}/eval_dev.sh llama8b {l}/base_gate LHRSWDK base=BASE base_b=BASE && "
                                 f"$PY -m analysis.h200_gates base {l}/base_gate base base_b"),
-        job("p0_q32_audit", 1, f"{H}/audit.sh qwen32b {b}/audit c0 cost"),
+        job("p0_q32_audit", CARDS["eval32b"], f"{H}/audit.sh qwen32b {b}/audit c0 cost"),
         # hardware/layout anchor: GPU5 team_c0 seed 10 contract re-run on H200 (descriptive, plan §1)
         job("p0_anchor", 1, f"{H}/train_lora.sh qwen8b team_c0 10 20 6.54 {q}/runs/team_c0_s10", ["p0_smoke"]),
         job("p0_anchor_dev", 1, f"{H}/eval_dev.sh qwen8b {q}/dev LHRSWDK base=BASE base_b=BASE "
                                 f"team20_s10={q}/runs/team_c0_s10/checkpoints/it0020", ["p0_anchor"]),
-        job("p0_full_smoke", 2, f"{H}/train_full.sh qwen8b team_c0 99 2 5e-6 6.54 {ROOT}/fullft/smoke", ["p0_smoke"]),
+        job("p0_full_smoke", CARDS["full"], f"{H}/train_full.sh qwen8b team_c0 99 2 5e-6 6.54 {ROOT}/fullft/smoke", ["p0_smoke"]),
     ]
 
 
@@ -82,16 +85,16 @@ def p1():
 def p2():
     b = f"{ROOT}/qwen32b"
     arms = ("own_c0", "team_c0", "own_recip")
-    jobs = [job(f"p2_{a}", 2, f"{H}/train_lora.sh qwen32b {a} 10 20 {b}/audit/sigma.json {b}/runs/{a}_s10",
+    jobs = [job(f"p2_{a}", CARDS["lora32b"], f"{H}/train_lora.sh qwen32b {a} 10 20 {b}/audit/sigma.json {b}/runs/{a}_s10",
                 ["p0_q32_audit"]) for a in arms]
     it20 = lambda a: f"{b}/runs/{a}_s10/checkpoints/it0020"  # noqa: E731
-    jobs += [job("p2_dev_A", 1, f"{H}/eval_dev.sh qwen32b {b}/dev LHRSWDK base=BASE own_s10={it20('own_c0')} "
+    jobs += [job("p2_dev_A", CARDS["eval32b"], f"{H}/eval_dev.sh qwen32b {b}/dev LHRSWDK base=BASE own_s10={it20('own_c0')} "
                                 f"bal_s10={it20('own_recip')}", ["p2_own_c0", "p2_own_recip"]),
-             job("p2_dev_B", 1, f"{H}/eval_dev.sh qwen32b {b}/dev LHRSWDK base_b=BASE team_s10={it20('team_c0')}",
+             job("p2_dev_B", CARDS["eval32b"], f"{H}/eval_dev.sh qwen32b {b}/dev LHRSWDK base_b=BASE team_s10={it20('team_c0')}",
                  ["p2_team_c0"]),
-             job("p2_confirm_A", 1, f"{H}/eval_confirm.sh qwen32b {b}/confirm_A base=BASE own_s10={it20('own_c0')} "
+             job("p2_confirm_A", CARDS["eval32b"], f"{H}/eval_confirm.sh qwen32b {b}/confirm_A base=BASE own_s10={it20('own_c0')} "
                                     f"bal_s10={it20('own_recip')}", ["p2_dev_A"]),
-             job("p2_confirm_B", 1, f"{H}/eval_confirm.sh qwen32b {b}/confirm_B base_b=BASE team_s10={it20('team_c0')}",
+             job("p2_confirm_B", CARDS["eval32b"], f"{H}/eval_confirm.sh qwen32b {b}/confirm_B base_b=BASE team_s10={it20('team_c0')}",
                  ["p2_dev_B"]),
              job("p2_readout", 0, f"$PY -m analysis.h200_gates positive {b}/dev own_c0 20 base base_b own_s10; "
                                   f"$PY -m analysis.h200_gates positive {b}/dev team_c0 20 base base_b team_s10; "
@@ -106,12 +109,12 @@ def p3():
     lora = f"lora20_s10={q}/runs/team_c0_s10/checkpoints/it0020"  # H200 anchor, same batch
     retry = f"$($PY -c \"import json; print(json.load(open('{f}/ladder.json'))['retry_lr'])\")"
     return [
-        job("p3_full", 2, f"{H}/train_full.sh qwen8b team_c0 10 20 5e-6 6.54 {first}", ["p0_full_smoke"]),
+        job("p3_full", CARDS["full"], f"{H}/train_full.sh qwen8b team_c0 10 20 5e-6 6.54 {first}", ["p0_full_smoke"]),
         job("p3_full_dev", 1, f"{H}/eval_full.sh qwen8b dev {f}/dev LHRSWDK base=BASE base_b=BASE {lora} "
                               f"full20={first}/checkpoints/it0020", ["p3_full", "p0_anchor"]),
         job("p3_ladder", 0, f"$PY -m analysis.h200_gates positive {f}/dev team_c0 20 base base_b full20; "
                             f"$PY {H}/full_ladder.py {f} {first} {f}/dev/positive_team_c0.json", ["p3_full_dev"]),
-        job("p3_retry", 2, f"lr={retry}; if [ \"$lr\" != None ]; then {H}/train_full.sh qwen8b team_c0 10 20 $lr 6.54 "
+        job("p3_retry", CARDS["full"], f"lr={retry}; if [ \"$lr\" != None ]; then {H}/train_full.sh qwen8b team_c0 10 20 $lr 6.54 "
                            f"{f}/team_c0_s10_lr$lr && {H}/eval_full.sh qwen8b dev {f}/dev_retry LHRSWDK "
                            f"fullR20={f}/team_c0_s10_lr$lr/checkpoints/it0020; fi", ["p3_ladder"]),
         job("p3_confirm", 1, f"lr={retry}; extra=; [ \"$lr\" != None ] && extra=fullR20={f}/team_c0_s10_lr$lr/checkpoints/it0020; "

@@ -135,6 +135,17 @@ class Full(unittest.TestCase):
                 self.assertTrue(torch.equal(m.state_dict()[k].to(torch.bfloat16), v.to(torch.bfloat16)), k)
             self.assertTrue(os.path.exists(os.path.join(d, "tokenizer_config.json")))
 
+    def test_cpu_offload_optimizer_matches_plain_adamw(self):
+        from train.grpo_full import FullTrainer
+        path = tiny(TOKENIZER, "qwen")
+        a = FullTrainer(path, lr=5e-3, micro=2, optim="adamw", ref_device="cpu")
+        b = FullTrainer(path, lr=5e-3, micro=2, optim="cpu_adamw", ref_device="cpu")
+        s = samples(a, [1.0, -1.0])
+        a.step(s)
+        b.step(s)
+        for (k, x), y in zip(a.model.state_dict().items(), b.model.state_dict().values()):
+            self.assertLess(float((x - y).abs().max()), 1e-5, k)
+
     def test_softcap_applied(self):
         t = self.make("qwen_softcap", final_logit_softcapping=0.5)
         self.assertEqual(t.softcap, 0.5)

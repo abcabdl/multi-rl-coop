@@ -5,5 +5,5 @@ source ops/h200/env.sh; source ops/h200/lib.sh
 model=$1 out=$2 blocks=$3; shift 3
 BASE=${MODEL[$model]}
 say "dev eval $model [$blocks] $*"
-serve_run $GPU_A $PORT $BASE $SOLO_UTIL $out/serve_$(date +%s) --lora -- \
+serve_run $(serve_cards $model) $PORT $BASE $SOLO_UTIL $out/serve_$(date +%s) --lora -- \
   $PY -u -m eval.dose_eval --base $BASE --blocks $blocks --output $out "$@"
