@@ -1,0 +1,31 @@
+{
+  "execution_commit": "725737be6cd33e06f3180055e710a55ef222d9bd",
+  "main_commit": "e97048de064ae16550583a6f7dbed8de67bfbf50",
+  "source_sha256": {
+    "RUNBOOK_H100.md": "b6d55b119fc5447e8a51413df92dd206435b0df9c7c9a9166441a6de677335f8",
+    "reports/P7_H200_PLAN_20261020.md": "7a1d6021be34f2bcefc0af724b9fd8a09262b7e9c567bb11098fa3318ae8ff7b",
+    "reports/H100_ANCHOR_DIAGNOSTIC_20261022.md": "d04dd25d5f7f4eb95cc4441c2e5c4fcef23c90daef225a913f599dfa915ec859",
+    "analysis/h200_gates.py": "b6d6ba5718af58614cf93f716fd7a195267f42a655ac2e17eff7608a19cf103c",
+    "train/grpo.py": "02caa3d919ef5269634c48dcc3a90ffb725c3f26f89c7466aff1b4bcf78d6846",
+    "ops/h200/env.sh": "865cf849a54783eedf75c6160c2c919f2d16a8d35e901cc7bd3c6164710c4273",
+    "ops/h200/audit.sh": "35fbde54b0dd78540e3f8df361513ec8e4e0a50198eb9f3ace19e1e930f80b22",
+    "ops/h200/eval_dev.sh": "73073d288f40235433b625310c9fdcbb43e5078cbaa8d7f5f28f88b7469d13b6",
+    "ops/rl_window.py": "66e5cfb802ccdd049bc8a424c54df9f03cbe8faf0c49cbdf0eb195ba6612fb32",
+    "ops/h200/plan_jobs.py": "61229bed267c566ad3ae647817f61bb994394ca33fbbde32bc444e6c224cd1e1",
+    "eval/dose_eval.py": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2"
+  },
+  "preexisting_local_changes": [
+    "M ops/h200/env.sh",
+    " M ops/h200/lib.sh",
+    " M ops/h200/plan_jobs.py",
+    " M ops/h200/setup_env.sh",
+    " M ops/rl_window.py",
+    " M train/grpo.py",
+    " M train/grpo_full.py"
+  ],
+  "operational_scripts": {
+    "package_readout.py": "227f446d8f75ab415985d2a0c9899ee86465b0b56522732bc318ec167d6334fa",
+    "download_model.py": "e4872bb7873fd19b327d7dbe50981530996382f80caedf6a2b3957741de93ab8",
+    "run_p0.py": "abed5b5ea99a304da3ad42f29a2411b50cc53e57a08b7b94db34a1e862c6bb2f"
+  }
+}

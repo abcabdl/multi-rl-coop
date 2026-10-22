@@ -1,0 +1,50 @@
+{
+  "started_utc": "2026-10-22T15:22:22.542449+00:00",
+  "model_revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+  "fallback_reason": "Llama account access rejected by model authors; user enabled registered Gemma fallback access",
+  "second_family": "gemma9b",
+  "jobs": [
+    {
+      "name": "p0_gemma9b_audit",
+      "gpu": 4,
+      "port": 21540,
+      "command": [
+        "bash",
+        "ops/h200/audit.sh",
+        "gemma9b",
+        "/data/fd/zhangrunzhe/h100_results/gemma9b/audit",
+        "c0",
+        "cost"
+      ]
+    },
+    {
+      "name": "p0_gemma9b_base",
+      "gpu": 5,
+      "port": 21550,
+      "command": [
+        "bash",
+        "-c",
+        "set -e; source ops/h200/env.sh; bash ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/base_gate LHRSWDK base=BASE base_b=BASE; \"$PY\" -m analysis.h200_gates base /data/fd/zhangrunzhe/h100_results/gemma9b/base_gate base base_b"
+      ]
+    }
+  ],
+  "stopclock_observed_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "gpu_memory_snapshot": [
+    "0, 75148",
+    "1, 75148",
+    "2, 32798",
+    "3, 34782",
+    "4, 1",
+    "5, 1",
+    "6, 1",
+    "7, 1"
+  ],
+  "training_started": false,
+  "sealed_evaluation_started": false,
+  "sampling_contract_changed": false
+}

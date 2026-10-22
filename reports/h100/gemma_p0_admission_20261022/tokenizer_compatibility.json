@@ -1,0 +1,13 @@
+{
+  "architecture": [
+    "Gemma2ForCausalLM"
+  ],
+  "tokenizer_class": "GemmaTokenizerFast",
+  "eos_token": "<eos>",
+  "eos_token_id": 1,
+  "trainer_end_of_turn_token_id": 107,
+  "final_logit_softcapping": 30.0,
+  "chat_template_sha256": "ecd6ae513fe103f0eb62e8ab5bfa8d0fe45c1074fa398b089c93a7e70c15cfd6",
+  "actual_lora_adapter_load_tested": false,
+  "training_tested": false
+}

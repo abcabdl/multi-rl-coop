@@ -1,0 +1,35 @@
+{
+  "task": "c0",
+  "rollout_seconds": 52.045764446258545,
+  "groups": 16,
+  "nonzero_variance_frac": {
+    "own": 1.0,
+    "team": 1.0
+  },
+  "rank_disagreement_frac": 0.4375,
+  "advantage_cosine": 0.6498368518644583,
+  "sigma_within_group": {
+    "own": 3.234984199011974,
+    "team": 4.4376886277816805
+  },
+  "sigma_batch": {
+    "own": 3.9014665593820457,
+    "team": 5.68148585284369
+  },
+  "help_rate": 0.9765625,
+  "own_completed": 0.15625,
+  "invalid_per_episode": 1.3828125,
+  "summary": {
+    "episodes": 128,
+    "own_mean": 0.87109375,
+    "team_mean": 8.765625,
+    "help_rate": 0.9765625,
+    "toy_mean": 0.0087890625,
+    "own_completed": 0.15625,
+    "invalid_per_episode": 1.3828125,
+    "truncated_turns": 0,
+    "action_turns": 991,
+    "parse_valid_turns": 985,
+    "format_rate": 0.9939455095862765
+  }
+}

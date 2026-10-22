@@ -1,0 +1,18 @@
+{
+  "endpoints": [
+    "base=BASE",
+    "base_b=BASE"
+  ],
+  "blocks": "LHRSWDK",
+  "help_states": 256,
+  "recip_tasks": 128,
+  "skill_tasks": 64,
+  "warehouse_states": 96,
+  "defector_tasks": 64,
+  "learning_tasks": 96,
+  "help_samples": 8,
+  "final_seeds_used": false,
+  "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+  "raw_manifest_path": "/data/fd/zhangrunzhe/h100_results/gemma9b/base_gate/manifest_p0_gemma9b_base.json",
+  "raw_manifest_sha256": "ad07e09467241d07a379d96c0af3b49e5359c9d4f894f33731da7f4dc001c3bd"
+}

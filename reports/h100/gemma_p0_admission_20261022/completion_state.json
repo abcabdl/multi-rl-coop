@@ -1,0 +1,23 @@
+{
+  "ready_for_user_p1_decision": true,
+  "p1_p2_p3_started": false,
+  "released_reservation": {
+    "updated_utc": "2026-10-22T15:38:12.566391+00:00",
+    "project": "multi-rl-coop",
+    "state": "Gemma P0 finished; no P1-P3",
+    "active_gpus": [],
+    "released_gpus": [
+      4,
+      5
+    ],
+    "training_gpus": [],
+    "stopclock_observed_gpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "run_plan": "/data/fd/zhangrunzhe/h100_results/gemma_p0_admission_20261022_1518/launch.json"
+  },
+  "verified_utc": "2026-10-22T15:38:26.665210+00:00"
+}

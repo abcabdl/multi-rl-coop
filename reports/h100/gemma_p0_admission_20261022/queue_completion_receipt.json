@@ -1,0 +1,16 @@
+[
+  {
+    "job": "p0_gemma9b_audit",
+    "exit_code": 0,
+    "marker": "/data/fd/zhangrunzhe/h100_results/queue/p0_gemma9b_audit.done",
+    "sha256": "42c8d2ff66173fdcaa0e2467403fa9b99538c12470c8c34a25d26fab10fe4079",
+    "basis": "Actual completed direct P0 invocation; see launch.json and job_results.json"
+  },
+  {
+    "job": "p0_gemma9b_base",
+    "exit_code": 0,
+    "marker": "/data/fd/zhangrunzhe/h100_results/queue/p0_gemma9b_base.done",
+    "sha256": "0a59fef76c216e0f19ee281cdb10ff73c6f6ce7b3b8408216dc7cafc5c47ad22",
+    "basis": "Actual completed direct P0 invocation; see launch.json and job_results.json"
+  }
+]
