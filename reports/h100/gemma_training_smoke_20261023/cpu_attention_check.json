@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "gemma_trainer_backend": "eager",
+  "gemma_eager_logprob_max_abs_error": 0.0,
+  "gemma_sdpa_logprob_max_abs_difference": 0.15860986709594727,
+  "qwen_default_backend": "sdpa",
+  "qwen_logprob_max_abs_error": 0.0,
+  "gpu_used": false,
+  "tiny_weights_preserved": "/data/fd/zhangrunzhe/h100_results/gemma_p1_20261023/cpu_checks"
+}

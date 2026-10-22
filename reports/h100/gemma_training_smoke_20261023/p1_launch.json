@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-10-22T16:25:20.323974+00:00",
+  "gpus": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "stopclock_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "second_family": "gemma9b",
+  "smoke_gate_sha256": "f653ba716f8dddc0f23ebfe21954258601b3c9d905c61fc226d4b5dfc6da745c",
+  "source_patch_sha256": "5d2ce9a554f5c490ca6c3f52df8cc837859e23063c609559af135ca19cfe2693",
+  "initial_training_runs": 11,
+  "original_p1_jobs": 26,
+  "descriptive_qwen_reference_jobs": 2,
+  "qwen_reference_adapters": {
+    "10": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+    "11": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020",
+    "12": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020"
+  },
+  "qwen_reference_panel": "same sealed offset=2000, separate same-family Base/Base_b, descriptive only",
+  "p2_p3_started": false,
+  "H3": "not testable",
+  "masked": "descriptive only",
+  "unknown_rates": "Report H known-help and unknown rates for every endpoint plus endpoint-minus-pooled-Base unknown changes"
+}
