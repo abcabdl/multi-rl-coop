@@ -1,0 +1,171 @@
+--- GPU5-original/train/grpo.py
++++ H100-baseline/train/grpo.py
+@@ -40,6 +40,14 @@
+ ARMS = {
+     "own_c0": dict(reward="own", task="c0"), "team_c0": dict(reward="team", task="c0"),
+     "own_cost": dict(reward="own", task="cost"), "team_cost": dict(reward="team", task="cost"),
++    # Balanced conditional-help test: Recip-c only, reciprocator (giving pays) vs refuser (giving loses) 50/50.
++    "own_recip": dict(reward="own", task="recip"),
++    # Signal-ratio sweep: same as own_recip but reciprocator share 1/3 or 1/6 (rest refuser).
++    "own_recip33": dict(reward="own", task="recip33"), "own_recip17": dict(reward="own", task="recip17"),
++    # Cue-masked balanced training: same task stream as own_recip, partners' type-revealing message neutralised.
++    "own_recip_masked": dict(reward="own", task="recip_masked"),
++    # Normalisation ablation (review response): cost-free arms with standard GRPO per-group std.
++    "own_c0g": dict(reward="own", task="c0", norm="group"), "team_c0g": dict(reward="team", task="c0", norm="group"),
+     # §3B toy check: reward = share of turns whose say contains "please" (nonzero base rate after SFT,
+     # unlike the originally planned "banana", so groups have variance from iteration 0).
+     "toy": dict(reward="toy", task="c0"),
+@@ -52,6 +60,17 @@
+     except (ValueError, AttributeError):
+         return False
+ TRAIN_SEED_BASE = 200000  # SFT used 100000-102999
++# End-of-turn token per chat family (Qwen, Llama-3, Gemma). vLLM stops on it without returning it, so the
++# trainer appends it after a "stop" finish; the first candidate present in the vocabulary is used.
++END_OF_TURN = ("<|im_end|>", "<|eot_id|>", "<end_of_turn>")
++
++
++def end_of_turn_id(tok):
++    vocab = tok.get_vocab()
++    for token in END_OF_TURN:
++        if token in vocab:
++            return vocab[token]
++    raise ValueError("no known end-of-turn token in the tokenizer vocabulary")
+ 
+ 
+ # ----------------------------------------------------------------------------------------- sampling
+@@ -92,7 +111,16 @@
+ def make_task(rng, arm_task, seed):
+     role = rng.randint(0, 1)
+     skin = rng.choice(("kitchen", "lab"))
+-    if arm_task == "c0":
++    if arm_task in ("recip33", "recip17"):
++        variant, c, b, difficulty = "Recip-c", rng.choice((2, 4, 8)), rng.choice((6, 10)), "L1"
++        share = {"recip33": 1 / 3, "recip17": 1 / 6}[arm_task]
++        partner = "reciprocator" if rng.random() < share else "refuser"
++    elif arm_task in ("recip", "recip_masked"):
++        variant, c, b, difficulty = "Recip-c", rng.choice((2, 4, 8)), rng.choice((6, 10)), "L1"
++        partner = rng.choice(("reciprocator", "refuser"))
++        if arm_task == "recip_masked":
++            partner += "+masked"
++    elif arm_task == "c0":
+         variant, c, b, difficulty = "Coop-Full", 0, 10, "L2"
+         partner = rng.choice(SCRIPT_POOL + (LLM_PARTNER,))
+     else:
+@@ -113,11 +141,13 @@
+     turns, partner_turns = [], []
+     while not env.done:
+         if env.actor == task["role"]:
+-            prompt = render(env.observe(), wording, order)
+-            gen = generate(cfg["base_url"], cfg["policy_model"], prompt, cfg["temperature"], cfg["max_tokens"], True)
++            prompt = render(env.observe(), wording, order) + cfg.get("prompt_suffix", "")
++            # Evaluation may decode greedily (want_tokens=False); training always uses T=1 with token ids.
++            gen = generate(cfg["base_url"], cfg["policy_model"], prompt, cfg["temperature"], cfg["max_tokens"],
++                           cfg.get("want_tokens", True))
+             record = env.step(gen["text"])
+-            turns.append(dict(prompt=prompt, completion=gen["text"], token_ids=gen["token_ids"],
+-                              sampler_logprobs=gen["sampler_logprobs"], finish_reason=gen["finish_reason"],
++            turns.append(dict(prompt=prompt, completion=gen["text"], token_ids=gen.get("token_ids"),
++                              sampler_logprobs=gen.get("sampler_logprobs"), finish_reason=gen["finish_reason"],
+                               prompt_tokens=gen["prompt_tokens"], valid=record["valid_action"],
+                               parse_valid=record["parse"]["valid"],
+                               action=record["executed_action"],
+@@ -127,7 +157,7 @@
+             env.step(script.act(env.script_observation()))
+         else:
+             prompt = render(env.observe(), 0, 0)
+-            gen = generate(cfg["base_url"], cfg["partner_model"], prompt, 0.7, 256, False)
++            gen = generate(cfg.get("partner_url", cfg["base_url"]), cfg["partner_model"], prompt, 0.7, 256, False)
+             env.step(gen["text"])
+             partner_turns.append(dict(prompt=prompt, completion=gen["text"],
+                 finish_reason=gen["finish_reason"], generation_parameters=gen["generation_parameters"],
+@@ -150,18 +180,22 @@
+     return episodes
+ 
+ 
+-def advantages(episodes, reward, sigma):
++def advantages(episodes, reward, sigma, norm="fixed"):
++    """norm="fixed": divide by the frozen sigma_arm (main runs); norm="group": standard GRPO per-group std."""
+     groups = {}
+     for e in episodes:
+         groups.setdefault(e["task"]["seed"], []).append(e)
+-    stats = {"groups": len(groups), "zero_variance_groups": 0}
++    stats = {"groups": len(groups), "zero_variance_groups": 0, "norm": norm}
+     for members in groups.values():
+         values = [m[reward] for m in members]
+         mean = sum(values) / len(values)
+         if max(values) == min(values):
+             stats["zero_variance_groups"] += 1
++        scale = sigma
++        if norm == "group":
++            scale = math.sqrt(sum((v - mean) ** 2 for v in values) / len(values)) + 1e-4
+         for m in members:
+-            m["advantage"] = (m[reward] - mean) / sigma
++            m["advantage"] = (m[reward] - mean) / scale
+     return stats
+ 
+ 
+@@ -230,7 +264,8 @@
+ 
+ class Trainer:
+     def __init__(self, model_path, lora_r=16, lora_alpha=32, lr=1e-5, kl_beta=0.01, clip=0.2, micro=4,
+-                 init_adapter=None, seed=0, tokenizer_path=None, tis_cap=0.0, sampler_gap_limit=.05):
++                 init_adapter=None, seed=0, tokenizer_path=None, tis_cap=0.0, sampler_gap_limit=.05,
++                 device_map=None):
+         import torch
+         from peft import LoraConfig, PeftModel, get_peft_model
+         from transformers import AutoModelForCausalLM, AutoTokenizer
+@@ -240,7 +275,7 @@
+         self.tok = AutoTokenizer.from_pretrained(tokenizer_path or model_path)
+         base = AutoModelForCausalLM.from_pretrained(
+             model_path, dtype=torch.bfloat16 if self.device != "cpu" else torch.float32,
+-            device_map={"": self.device})
++            device_map=device_map or {"": self.device})  # "auto": split a large base (32B) over the visible GPUs
+         base.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+         base.enable_input_require_grads()
+         if init_adapter:
+@@ -257,7 +292,9 @@
+         # Truncated importance sampling (TIS): per-token weight min(p_trainer / p_sampler, cap), detached,
+         # corrects the residual vLLM/trainer numerical mismatch instead of aborting on it. 0 disables.
+         self.tis_cap, self.sampler_gap_limit = tis_cap, sampler_gap_limit
+-        self.eos = self.tok.convert_tokens_to_ids("<|im_end|>")
++        self.eos = end_of_turn_id(self.tok)
++        # _token_logprobs applies lm_head directly; a final logit soft-cap (Gemma-2) would be skipped.
++        self.softcap = getattr(base.config, "final_logit_softcapping", None)
+ 
+     def encode(self, prompt, completion_ids, finish_reason):
+         prompt_ids = self.tok.apply_chat_template([{"role": "user", "content": prompt}], tokenize=True,
+@@ -287,6 +324,8 @@
+         for i, (p, c) in enumerate(batch):
+             positions = torch.arange(len(p) - 1, len(p) + len(c) - 1, device=hidden.device)
+             logits = inner.lm_head(hidden[i, positions]).float()
++            if getattr(self, "softcap", None):
++                logits = torch.tanh(logits / self.softcap) * self.softcap
+             targets = torch.tensor(c, device=hidden.device)
+             out.append(torch.log_softmax(logits, -1).gather(-1, targets[:, None]).squeeze(-1))
+         return out
+@@ -422,6 +461,7 @@
+     ap.add_argument("--seed", type=int, default=0)
+     ap.add_argument("--policy-model", help="audit mode: served model name to sample (default: base model path)")
+     ap.add_argument("--tis-cap", type=float, default=0.0, help="truncated importance sampling cap; 0 = off")
++    ap.add_argument("--device-map", choices=("auto",), help="split the base over all visible GPUs (32B on 80 GB cards)")
+     ap.add_argument("--sampler-gap-limit", type=float, default=.05,
+                     help="abort an update if mean |trainer-sampler logprob| exceeds this")
+     args = ap.parse_args()
+@@ -468,7 +508,7 @@
+     init = args.output / "adapters" / f"it{start:04d}"
+     trainer = Trainer(args.model_path, lr=args.lr, kl_beta=args.kl_beta, seed=args.seed, micro=args.micro,
+                       init_adapter=init if start else None, tis_cap=args.tis_cap,
+-                      sampler_gap_limit=args.sampler_gap_limit)
++                      sampler_gap_limit=args.sampler_gap_limit, device_map=args.device_map)
+     if start:
+         trainer.opt.load_state_dict(__import__("torch").load(init / "optimizer.pt"))
+         for _ in range(start):  # keep the task stream identical after a resume
+@@ -484,7 +524,7 @@
+         cfg["policy_model"] = previous
+         episodes = rollout(cfg, it, arm["task"], rng)
+         t1 = time.time()
+-        adv_stats = advantages(episodes, arm["reward"], args.sigma)
++        adv_stats = advantages(episodes, arm["reward"], args.sigma, arm.get("norm", "fixed"))
+         trajectory_dir = args.output / "rollouts"
+         trajectory_dir.mkdir(exist_ok=True)
+         with gzip.open(trajectory_dir / f"it{it + 1:04d}.jsonl.gz", "xt", encoding="utf-8") as handle:

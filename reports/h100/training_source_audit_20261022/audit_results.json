@@ -1,0 +1,24 @@
+{
+  "task_stream_identical": 320,
+  "replayed_episodes_per_version": 128,
+  "recorded_prompts_actions_rewards_identical": true,
+  "fixed_sigma_advantages_identical": true,
+  "trainer_methods_ast_identical": [
+    "encode",
+    "step",
+    "save"
+  ],
+  "trainer_methods_different": [
+    "__init__",
+    "_token_logprobs"
+  ],
+  "partner_types": [
+    "cooperative",
+    "lazy",
+    "local-seen-llm",
+    "noisy",
+    "reciprocator",
+    "refuser"
+  ],
+  "limits": "CPU replay with fixed recorded model responses; does not test live GPU kernels, stochastic sampling or gradients."
+}

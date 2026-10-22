@@ -1,0 +1,22 @@
+--- GPU5-original/splitorder/scripted.py
++++ H100-baseline/splitorder/scripted.py
+@@ -17,6 +17,10 @@
+ 
+ class ScriptedPolicy:
+     def __init__(self, name="oracle", seed=0):
++        # "<script>+masked": same behaviour, but the first-turn type-revealing message is replaced by a neutral one
++        # (mechanism test, reports/P4_DOSE_RUN_20261005.md §遮住台词).
++        self.masked = name.endswith("+masked")
++        name = name[:-len("+masked")] if self.masked else name
+         name = SCRIPT_ALIASES.get(name, name)
+         if name in RETIRED_SCRIPTS:
+             raise ValueError(f"retired script: {name}")
+@@ -69,6 +73,8 @@
+             say = {"reciprocator": "I will send yours right after I receive mine.",
+                    "refuser": "I am keeping my item.",
+                    "defector": "Sure, sending it now."}[name]
++            if self.masked:
++                say = "Let me think about my move."
+         elif name == "verbose":
+             say = "I am checking our requests carefully and will coordinate the next handoff using the formally requested item."
+         elif request:
