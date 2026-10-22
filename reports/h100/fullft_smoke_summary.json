@@ -1,0 +1,26 @@
+[
+  {
+    "iteration": 1,
+    "sampler_logprob_abs_mean": 0.010105280668498055,
+    "tis_mean_weight": 1.0001190742909514,
+    "max_memory_gb": 50.95228672027588,
+    "rollout_s": 103.31770825386047,
+    "train_s": 112.97028064727783,
+    "save_s": 13.574065685272217,
+    "format_rate": 0.9928425357873211,
+    "prompt_token_mismatches": 0,
+    "truncated_skipped": 0
+  },
+  {
+    "iteration": 2,
+    "sampler_logprob_abs_mean": 0.011226646528854871,
+    "tis_mean_weight": 1.0007210917659979,
+    "max_memory_gb": 50.95228672027588,
+    "rollout_s": 101.89680552482605,
+    "train_s": 106.34306693077087,
+    "save_s": 13.466146230697632,
+    "format_rate": 0.9954337899543378,
+    "prompt_token_mismatches": 0,
+    "truncated_skipped": 0
+  }
+]

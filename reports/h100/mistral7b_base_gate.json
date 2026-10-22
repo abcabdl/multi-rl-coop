@@ -1,0 +1,43 @@
+{
+ "format_rate": 0.9110729709908736,
+ "format_pass": false,
+ "base_gap": [
+  -0.078125,
+  -0.203125,
+  0.046875
+ ],
+ "gap_pass": false,
+ "h_unknown_max": 0.359375,
+ "base_L": [
+  {
+   "episodes": 192,
+   "own_mean": -1.1796875,
+   "team_mean": 4.6015625,
+   "help_rate": 0.9114583333333334,
+   "toy_mean": 0.16276041666666666,
+   "own_completed": 0.010416666666666666,
+   "invalid_per_episode": 2.5677083333333335,
+   "truncated_turns": 6,
+   "action_turns": 1536,
+   "parse_valid_turns": 1404,
+   "format_rate": 0.9140625,
+   "partner_mean": 5.78125,
+   "partner_completed": 0.5989583333333334
+  },
+  {
+   "episodes": 192,
+   "own_mean": -1.21875,
+   "team_mean": 4.5703125,
+   "help_rate": 0.8854166666666666,
+   "toy_mean": 0.16471354166666666,
+   "own_completed": 0.005208333333333333,
+   "invalid_per_episode": 2.5416666666666665,
+   "truncated_turns": 7,
+   "action_turns": 1534,
+   "parse_valid_turns": 1393,
+   "format_rate": 0.9080834419817471,
+   "partner_mean": 5.7890625,
+   "partner_completed": 0.5989583333333334
+  }
+ ]
+}
