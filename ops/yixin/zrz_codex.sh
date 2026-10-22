@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # zrz_codex.sh: 在 yixin H100 容器里用 Codex CLI，模型走你自己的 CPA（经你在 dev 上开的 Cloudflare 隧道地址）。
 #
-# 凭证保护（容器多人共用、都是 root）：CPA key、隧道地址和 Codex 会话记录加密存在 GPFS 的 codex/vault.enc
+# 凭证保护（容器多人共用、都是 root）：CPA key、GitHub token、隧道地址和 Codex 会话记录加密存在 GPFS 的 codex/vault.enc
 # （openssl AES-256 + 你的密码），运行时才解密到容器本地临时目录，退出时加密写回并清掉明文。不碰 /root/.codex。
 #
 # 用法：  tmux new -s codex_zrz
@@ -72,6 +72,23 @@ URL=${URL:-$LAST}; URL=${URL%/}
 [ -n "$URL" ] || { echo "需要隧道地址" >&2; exit 1; }
 printf '%s' "$URL" > "$RUN/cpa_url"
 KEY=$(cat "$RUN/cpa_key")
+
+# GitHub token（只对 multi-rl-coop 有效的细粒度令牌）：同样存在 vault 里，只通过环境变量交给 git，不写进 /root
+if [ ! -s "$RUN/gh_token" ]; then
+  read -rsp "粘贴 GitHub token（只对 multi-rl-coop 的那个；直接回车跳过）: " GHT; echo
+  if [ -n "$GHT" ]; then printf '%s' "$GHT" > "$RUN/gh_token" && chmod 600 "$RUN/gh_token"; fi
+fi
+GHT=$(cat "$RUN/gh_token" 2>/dev/null || true)
+if [ -n "$GHT" ]; then
+  export GITHUB_TOKEN=$GHT GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.https://github.com.helper
+  export GIT_CONFIG_VALUE_0='!f() { echo username=x-access-token; echo "password=$GITHUB_TOKEN"; }; f'
+  REPO=$ROOT/multi-rl-coop
+  if [ ! -d "$REPO/.git" ]; then
+    git clone -q https://github.com/abcabdl/multi-rl-coop.git "$REPO" && echo "已克隆到 $REPO" || echo "克隆失败（token 权限？），继续启动" >&2
+  else
+    git -C "$REPO" pull -q --ff-only && echo "已更新 $REPO" || echo "pull 失败（本地有改动或 token 失效），继续启动" >&2
+  fi
+fi
 
 code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 -H "Authorization: Bearer $KEY" "$URL/cpa/v1/models" || true)
 echo "连通性检查 $URL/cpa/v1/models -> HTTP $code"
