@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# zrz_codex.sh: 在 yixin H100 容器里用 Codex CLI，模型走你自己的 CPA（经你在 dev 上开的 Cloudflare 隧道地址）。
+# zrz_codex.sh: 在 yixin H100 容器里用 Codex CLI，模型走你自己的 CPA（经 Cloudflare 隧道地址）。
+# 可保存多个 CPA（如 dev = 实验室服务器上的、win = 你 Windows 本地的），每次启动选一个；设 ZRZ_CPA=win 可跳过询问。
 #
 # 凭证保护（容器多人共用、都是 root）：CPA key、GitHub token、隧道地址和 Codex 会话记录加密存在 GPFS 的 codex/vault.enc
 # （openssl AES-256 + 你的密码），运行时才解密到容器本地临时目录，退出时加密写回并清掉明文。不碰 /root/.codex。
@@ -12,7 +13,7 @@
 #               ZRZ_CODEX_SANDBOX（默认 workspace-write；容器里沙箱起不来时改 danger-full-access）
 set -euo pipefail
 
-ROOT=/workspace/fudan/zhangrunzhe
+ROOT=${ZRZ_ROOT:-/workspace/fudan/zhangrunzhe}
 DIR=$ROOT/codex
 VAULT=$DIR/vault.enc
 WORK=${ZRZ_CODEX_DIR:-$ROOT}
@@ -52,9 +53,6 @@ read -rsp "vault 密码: " PW; echo
 if [ ! -f "$VAULT" ]; then
   read -rsp "首次使用，再输一遍确认: " PW2; echo
   [ "$PW" = "$PW2" ] || { echo "两次不一致" >&2; rmdir "$RUN" "$LOCK"; exit 1; }
-  read -rsp "粘贴 CPA key（不显示）: " KEY; echo
-  printf '%s' "$KEY" > "$RUN/cpa_key" && chmod 600 "$RUN/cpa_key"
-  : > "$RUN/cpa_url"
 else
   openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in "$VAULT" -pass fd:3 3<<<"$PW" | tar xzf - -C "$RUN" \
     || { echo "解密失败（密码不对？）" >&2; rm -rf -- "$RUN"; rmdir "$LOCK"; exit 1; }
@@ -69,13 +67,30 @@ save() {  # 退出时加密写回 vault，并清掉明文副本和锁
 }
 trap save EXIT
 
-# 隧道地址每次重启 cloudflared 都会变：回车沿用上次的，或粘贴新的
-LAST=$(cat "$RUN/cpa_url")
-read -rp "隧道地址（如 https://xxxx.trycloudflare.com）[${LAST:-无}]: " URL
-URL=${URL:-$LAST}; URL=${URL%/}
-[ -n "$URL" ] || { echo "需要隧道地址" >&2; exit 1; }
-printf '%s' "$URL" > "$RUN/cpa_url"
-KEY=$(cat "$RUN/cpa_key")
+# ---- 选择 CPA（每个 CPA 一个档案：profiles/<名字>/{key,base}）----
+mkdir -p "$RUN/profiles"
+if [ -s "$RUN/cpa_key" ] && [ ! -d "$RUN/profiles/dev" ]; then  # 旧版 vault（只有一个 CPA）迁移成档案 dev
+  mkdir -p "$RUN/profiles/dev" && cp "$RUN/cpa_key" "$RUN/profiles/dev/key"
+  if [ -s "$RUN/cpa_url" ]; then printf '%s/cpa/v1' "$(cat "$RUN/cpa_url")" > "$RUN/profiles/dev/base"; fi
+fi
+NAMES=$(ls "$RUN/profiles" | tr '\n' ' ')
+LASTP=$(cat "$RUN/last_profile" 2>/dev/null || true)
+CPA=${ZRZ_CPA:-}
+if [ -z "$CPA" ]; then
+  echo "已保存的 CPA：${NAMES:-无}（约定：dev = 实验室服务器，win = 你的 Windows）"
+  read -rp "用哪个？输入名字（新名字会新建）[${LASTP:-dev}]: " CPA
+  CPA=${CPA:-${LASTP:-dev}}
+fi
+[[ $CPA =~ ^[A-Za-z0-9_-]+$ ]] || { echo "名字只能用字母数字 _ -" >&2; exit 1; }
+P=$RUN/profiles/$CPA; mkdir -p "$P"
+if [ ! -s "$P/key" ]; then read -rsp "[$CPA] 粘贴这个 CPA 的 key（不显示）: " K; echo; printf '%s' "$K" > "$P/key"; fi
+OLD=$(cat "$P/base" 2>/dev/null || true)
+echo "[$CPA] 接口地址要带路径：dev 形如 https://xxxx.trycloudflare.com/cpa/v1；win 形如 https://yyyy.trycloudflare.com/v1"
+read -rp "[$CPA] 接口地址（隧道重启后会变，回车沿用）[${OLD:-无}]: " API
+API=${API:-$OLD}; API=${API%/}
+[ -n "$API" ] || { echo "需要接口地址" >&2; exit 1; }
+printf '%s' "$API" > "$P/base"; printf '%s' "$CPA" > "$RUN/last_profile"
+KEY=$(cat "$P/key")
 
 # GitHub token（只对 multi-rl-coop 有效的细粒度令牌）：同样存在 vault 里，只通过环境变量交给 git，不写进 /root
 if [ ! -s "$RUN/gh_token" ]; then
@@ -94,9 +109,9 @@ if [ -n "$GHT" ]; then
   fi
 fi
 
-code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 -H "Authorization: Bearer $KEY" "$URL/cpa/v1/models" || true)
-echo "连通性检查 $URL/cpa/v1/models -> HTTP $code"
-[ "$code" = 200 ] || { echo "不是 200：检查 dev 上的隧道是否在运行、地址是否最新、key 是否正确。" >&2; exit 1; }
+code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 -H "Authorization: Bearer $KEY" "$API/models" || true)
+echo "[$CPA] 连通性检查 $API/models -> HTTP $code"
+[ "$code" = 200 ] || { echo "不是 200：检查该 CPA 和它的隧道是否在运行、地址（含路径）是否最新、key 是否正确。" >&2; exit 1; }
 
 mkdir -p "$RUN/home"
 cat > "$RUN/home/config.toml" <<EOF
@@ -107,8 +122,8 @@ approval_policy = "on-request"
 sandbox_mode = "$SANDBOX"
 
 [model_providers.cpa]
-name = "CPA via tunnel"
-base_url = "$URL/cpa/v1"
+name = "CPA $CPA via tunnel"
+base_url = "$API"
 env_key = "CODEX_API_KEY"
 wire_api = "responses"
 EOF
@@ -123,5 +138,5 @@ EOF
 EOF
 
 cd "$WORK"
-echo "启动 Codex：模型 $MODEL，工作目录 $WORK，沙箱 $SANDBOX。"
+echo "启动 Codex：CPA $CPA，模型 $MODEL，工作目录 $WORK，沙箱 $SANDBOX。"
 CODEX_HOME=$RUN/home CODEX_API_KEY=$KEY "$CODEX" --no-daemon "$@"
