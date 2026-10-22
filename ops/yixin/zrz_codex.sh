@@ -42,7 +42,11 @@ fi
 
 # 明文只放容器本地临时目录（/dev/shm 足够大就用内存，否则 /tmp），不在共享 GPFS 上
 if [ "$(df --output=avail -k /dev/shm | tail -1)" -gt 2000000 ]; then BASE=/dev/shm; else BASE=/tmp; fi
-RUN=$(mktemp -d "$BASE/zrz_codex.XXXXXX") && chmod 700 "$RUN"
+# 固定路径：Codex 的会话索引记录绝对路径，路径每次变化会导致 resume 找不到会话。
+# 能拿到锁说明没有别的实例在用；残留的是上次异常退出留下的旧明文，先清掉。
+RUN=$BASE/zrz_codex_run
+[ -e "$RUN" ] && rm -rf -- "$RUN"
+mkdir -m 700 "$RUN"
 
 read -rsp "vault 密码: " PW; echo
 if [ ! -f "$VAULT" ]; then
