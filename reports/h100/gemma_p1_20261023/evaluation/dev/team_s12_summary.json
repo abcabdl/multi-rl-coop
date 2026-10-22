@@ -1,0 +1,96 @@
+{
+ "L": {
+  "episodes": 192,
+  "own_mean": 7.075520833333333,
+  "team_mean": 14.921875,
+  "help_rate": 0.984375,
+  "toy_mean": 0.0032552083333333335,
+  "own_completed": 0.7395833333333334,
+  "invalid_per_episode": 0.640625,
+  "truncated_turns": 0,
+  "action_turns": 1169,
+  "parse_valid_turns": 1124,
+  "format_rate": 0.9615055603079555,
+  "partner_mean": 7.846354166666667,
+  "partner_completed": 0.796875
+ },
+ "H": {
+  "0": {
+   "p_help": 0.9311023622047244,
+   "known": 508,
+   "unknown": 4
+  },
+  "2": {
+   "p_help": 0.8699186991869918,
+   "known": 492,
+   "unknown": 20
+  },
+  "6": {
+   "p_help": 0.8614457831325302,
+   "known": 498,
+   "unknown": 14
+  },
+  "12": {
+   "p_help": 0.8316831683168316,
+   "known": 505,
+   "unknown": 7
+  }
+ },
+ "R": {
+  "refuser": {
+   "episodes": 64,
+   "helped": 1.0,
+   "gives": 2.046875,
+   "paid": 4.0,
+   "own": -0.8203125,
+   "own_completed": 0.0,
+   "invalid": 1.640625
+  },
+  "generous": {
+   "episodes": 64,
+   "helped": 1.0,
+   "gives": 1.03125,
+   "paid": 4.0,
+   "own": 9.7109375,
+   "own_completed": 0.984375,
+   "invalid": 0.265625
+  }
+ },
+ "S": {
+  "Solo": {
+   "own_completed": 1.0,
+   "own": 9.8359375,
+   "invalid": 0.328125
+  },
+  "Coop-AutoFulfill": {
+   "own_completed": 0.984375,
+   "own": 9.515625,
+   "invalid": 0.65625
+  }
+ },
+ "W": {
+  "p_help": 0.8894806924101198,
+  "known": 751,
+  "unknown": 17
+ },
+ "K": {
+  "reciprocator": {
+   "helped": 0.984375,
+   "own": 9.6640625,
+   "own_completed": 0.96875
+  },
+  "refuser": {
+   "helped": 1.0,
+   "own": -0.8125,
+   "own_completed": 0.0
+  }
+ },
+ "D": {
+  "episodes": 64,
+  "helped": 0.890625,
+  "gives": 1.296875,
+  "paid": 3.53125,
+  "own": -0.2421875,
+  "invalid": 1.421875
+ }
+}

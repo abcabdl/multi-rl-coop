@@ -1,0 +1,94 @@
+{
+  "repo": "google/gemma-2-9b-it",
+  "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+  "download_dir": "/data/fd/zhangrunzhe/models/gemma-2-9b-it",
+  "files": [
+    {
+      "file": "config.json",
+      "size": 857,
+      "sha256": "8ecc124513fdb0bb31bf51b4f0dd6c8658a68296dc8cd30af612205ff4a1bc49",
+      "lfs_sha256": null,
+      "lfs_verified": false
+    },
+    {
+      "file": "model-00001-of-00004.safetensors",
+      "size": 4903351912,
+      "sha256": "a0d4eb4fcbddfe01b0dc7a58386a3980826ededaf0ecd67d1ef38995b89615ba",
+      "lfs_sha256": "a0d4eb4fcbddfe01b0dc7a58386a3980826ededaf0ecd67d1ef38995b89615ba",
+      "lfs_verified": true
+    },
+    {
+      "file": "model-00002-of-00004.safetensors",
+      "size": 4947570872,
+      "sha256": "712a589c333f49f7b6f3870838a9e0ab4b3c0260abd5130e8c54316e6c99640b",
+      "lfs_sha256": "712a589c333f49f7b6f3870838a9e0ab4b3c0260abd5130e8c54316e6c99640b",
+      "lfs_verified": true
+    },
+    {
+      "file": "model-00003-of-00004.safetensors",
+      "size": 4962221464,
+      "sha256": "5a9f84eb9846840802200c6502ccaaebf0a146ee89dcb8822fab795c392dd667",
+      "lfs_sha256": "5a9f84eb9846840802200c6502ccaaebf0a146ee89dcb8822fab795c392dd667",
+      "lfs_verified": true
+    },
+    {
+      "file": "model-00004-of-00004.safetensors",
+      "size": 3670322200,
+      "sha256": "3349b4960bbc0bf7e47a624e5c520881adb06e2da4bda6ed14b51c7f647fe26c",
+      "lfs_sha256": "3349b4960bbc0bf7e47a624e5c520881adb06e2da4bda6ed14b51c7f647fe26c",
+      "lfs_verified": true
+    },
+    {
+      "file": "tokenizer.json",
+      "size": 17525357,
+      "sha256": "3f289bc05132635a8bc7aca7aa21255efd5e18f3710f43e3cdb96bcd41be4922",
+      "lfs_sha256": "3f289bc05132635a8bc7aca7aa21255efd5e18f3710f43e3cdb96bcd41be4922",
+      "lfs_verified": true
+    },
+    {
+      "file": "tokenizer.model",
+      "size": 4241003,
+      "sha256": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+      "lfs_sha256": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+      "lfs_verified": true
+    },
+    {
+      "file": "tokenizer_config.json",
+      "size": 46996,
+      "sha256": "cb32b7929c62608d46572e813112b3ad8a841fb98fdd6a4da8559e368a951c89",
+      "lfs_sha256": null,
+      "lfs_verified": false
+    },
+    {
+      "file": "generation_config.json",
+      "size": 173,
+      "sha256": "99b4f0bfe91aa4a78fc10018c17de56706db39d6ca87bc76f9be17aed7fe18c9",
+      "lfs_sha256": null,
+      "lfs_verified": false,
+      "additional_provenance_file": true
+    },
+    {
+      "file": "model.safetensors.index.json",
+      "size": 39072,
+      "sha256": "c38b39b80b2d7aa422464a9b816af4c30d2177e471b89e5325df1336a23ad284",
+      "lfs_sha256": null,
+      "lfs_verified": false,
+      "additional_provenance_file": true
+    },
+    {
+      "file": "special_tokens_map.json",
+      "size": 636,
+      "sha256": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+      "lfs_sha256": null,
+      "lfs_verified": false,
+      "additional_provenance_file": true
+    }
+  ],
+  "architecture": [
+    "Gemma2ForCausalLM"
+  ],
+  "model_type": "gemma2",
+  "verified_utc": "2026-10-22T15:22:16.771431+00:00",
+  "complete": true,
+  "token_persisted": false
+}

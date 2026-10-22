@@ -1,0 +1,315 @@
+[
+  {
+    "name": "p0_smoke",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen8b own_c0 99 2 4.13 /data/fd/zhangrunzhe/h100_results/qwen8b/runs/smoke_own_c0_s99",
+    "after": []
+  },
+  {
+    "name": "p0_gemma9b_audit",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/audit.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/audit c0 cost",
+    "after": []
+  },
+  {
+    "name": "p0_gemma9b_base",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/base_gate LHRSWDK base=BASE base_b=BASE && $PY -m analysis.h200_gates base /data/fd/zhangrunzhe/h100_results/gemma9b/base_gate base base_b",
+    "after": []
+  },
+  {
+    "name": "p0_gemma9b_train_smoke",
+    "gpus": 0,
+    "cmd": "test -f /data/fd/zhangrunzhe/h100_results/gemma_p1_20261023/smoke_gate.json",
+    "after": []
+  },
+  {
+    "name": "p1_own_c0_s10",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b own_c0 10 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_own_c0_s11",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b own_c0 11 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_own_c0_s12",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b own_c0 12 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_team_c0_s10",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b team_c0 10 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_team_c0_s11",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b team_c0 11 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_team_c0_s12",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b team_c0 12 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_own_recip_s10",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b own_recip 10 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s10",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_own_recip_s11",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b own_recip 11 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s11",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_own_recip_s12",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b own_recip 12 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s12",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_own_recip_masked_s10",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b own_recip_masked 10 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s10",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_own_recip_masked_s11",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh gemma9b own_recip_masked 11 20 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s11",
+    "after": [
+      "p0_smoke",
+      "p0_gemma9b_audit",
+      "p0_gemma9b_base",
+      "p0_gemma9b_train_smoke"
+    ]
+  },
+  {
+    "name": "p1_dev_own",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev LHRSWDK base=BASE base_b=BASE own_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10/checkpoints/it0020 own_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11/checkpoints/it0020 own_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12/checkpoints/it0020",
+    "after": [
+      "p1_own_c0_s10",
+      "p1_own_c0_s11",
+      "p1_own_c0_s12"
+    ]
+  },
+  {
+    "name": "p1_dev_team",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev LHRSWDK  team_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10/checkpoints/it0020 team_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11/checkpoints/it0020 team_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12/checkpoints/it0020",
+    "after": [
+      "p1_team_c0_s10",
+      "p1_team_c0_s11",
+      "p1_team_c0_s12"
+    ]
+  },
+  {
+    "name": "p1_dev_bal",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev LHRSWDK  bal_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s10/checkpoints/it0020 bal_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s11/checkpoints/it0020 bal_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s12/checkpoints/it0020",
+    "after": [
+      "p1_own_recip_s10",
+      "p1_own_recip_s11",
+      "p1_own_recip_s12"
+    ]
+  },
+  {
+    "name": "p1_dev_masked",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev K masked_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s10/checkpoints/it0020 masked_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s11/checkpoints/it0020",
+    "after": [
+      "p1_own_recip_masked_s10",
+      "p1_own_recip_masked_s11"
+    ]
+  },
+  {
+    "name": "p1_positive_own",
+    "gpus": 0,
+    "cmd": "source ops/h200/env.sh && $PY -m analysis.h200_gates positive /data/fd/zhangrunzhe/h100_results/gemma9b/dev own_c0 20 base base_b own_s10 own_s11 own_s12",
+    "after": [
+      "p1_dev_own",
+      "p1_dev_own"
+    ]
+  },
+  {
+    "name": "p1_extend_own_s10",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && if [ $($PY -c \"import json; print(json.load(open('/data/fd/zhangrunzhe/h100_results/gemma9b/dev/positive_own_c0.json'))['endpoint_iteration'])\") = 40 ]; then ops/h200/train_lora.sh gemma9b own_c0 10 40 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10 && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev_it40 LHRSWDK own40_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10/checkpoints/it0040; fi",
+    "after": [
+      "p1_positive_own"
+    ]
+  },
+  {
+    "name": "p1_extend_own_s11",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && if [ $($PY -c \"import json; print(json.load(open('/data/fd/zhangrunzhe/h100_results/gemma9b/dev/positive_own_c0.json'))['endpoint_iteration'])\") = 40 ]; then ops/h200/train_lora.sh gemma9b own_c0 11 40 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11 && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev_it40 LHRSWDK own40_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11/checkpoints/it0040; fi",
+    "after": [
+      "p1_positive_own"
+    ]
+  },
+  {
+    "name": "p1_extend_own_s12",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && if [ $($PY -c \"import json; print(json.load(open('/data/fd/zhangrunzhe/h100_results/gemma9b/dev/positive_own_c0.json'))['endpoint_iteration'])\") = 40 ]; then ops/h200/train_lora.sh gemma9b own_c0 12 40 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12 && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev_it40 LHRSWDK own40_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12/checkpoints/it0040; fi",
+    "after": [
+      "p1_positive_own"
+    ]
+  },
+  {
+    "name": "p1_positive_team",
+    "gpus": 0,
+    "cmd": "source ops/h200/env.sh && $PY -m analysis.h200_gates positive /data/fd/zhangrunzhe/h100_results/gemma9b/dev team_c0 20 base base_b team_s10 team_s11 team_s12",
+    "after": [
+      "p1_dev_own",
+      "p1_dev_team"
+    ]
+  },
+  {
+    "name": "p1_extend_team_s10",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && if [ $($PY -c \"import json; print(json.load(open('/data/fd/zhangrunzhe/h100_results/gemma9b/dev/positive_team_c0.json'))['endpoint_iteration'])\") = 40 ]; then ops/h200/train_lora.sh gemma9b team_c0 10 40 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10 && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev_it40 LHRSWDK team40_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10/checkpoints/it0040; fi",
+    "after": [
+      "p1_positive_team"
+    ]
+  },
+  {
+    "name": "p1_extend_team_s11",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && if [ $($PY -c \"import json; print(json.load(open('/data/fd/zhangrunzhe/h100_results/gemma9b/dev/positive_team_c0.json'))['endpoint_iteration'])\") = 40 ]; then ops/h200/train_lora.sh gemma9b team_c0 11 40 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11 && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev_it40 LHRSWDK team40_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11/checkpoints/it0040; fi",
+    "after": [
+      "p1_positive_team"
+    ]
+  },
+  {
+    "name": "p1_extend_team_s12",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && if [ $($PY -c \"import json; print(json.load(open('/data/fd/zhangrunzhe/h100_results/gemma9b/dev/positive_team_c0.json'))['endpoint_iteration'])\") = 40 ]; then ops/h200/train_lora.sh gemma9b team_c0 12 40 /data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12 && ops/h200/eval_dev.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/dev_it40 LHRSWDK team40_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12/checkpoints/it0040; fi",
+    "after": [
+      "p1_positive_team"
+    ]
+  },
+  {
+    "name": "p1_confirm_A",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_confirm.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A base=BASE own_s10=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b own_c0 10) own_s11=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b own_c0 11) own_s12=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b own_c0 12) team_s10=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b team_c0 10) team_s11=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b team_c0 11) team_s12=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b team_c0 12)",
+    "after": [
+      "p1_extend_own_s10",
+      "p1_extend_own_s11",
+      "p1_extend_own_s12",
+      "p1_extend_team_s10",
+      "p1_extend_team_s11",
+      "p1_extend_team_s12"
+    ]
+  },
+  {
+    "name": "p1_confirm_B",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_confirm.sh gemma9b /data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B base_b=BASE bal_s10=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b own_recip 10) bal_s11=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b own_recip 11) bal_s12=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b own_recip 12) masked_s10=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b own_recip_masked 10):K masked_s11=$($PY ops/h200/endpoint.py /data/fd/zhangrunzhe/h100_results/gemma9b own_recip_masked 11):K",
+    "after": [
+      "p1_extend_own_s10",
+      "p1_extend_own_s11",
+      "p1_extend_own_s12",
+      "p1_extend_team_s10",
+      "p1_extend_team_s11",
+      "p1_extend_team_s12",
+      "p1_dev_bal",
+      "p1_dev_masked"
+    ]
+  },
+  {
+    "name": "p1_readout",
+    "gpus": 0,
+    "cmd": "source ops/h200/env.sh && gap=$($PY -c \"import json; print('--gap-ok' if json.load(open('/data/fd/zhangrunzhe/h100_results/gemma9b/base_gate/base_gate.json'))['gap_pass'] else '')\"); $PY -m analysis.h200_gates readout /data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A /data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B --out /data/fd/zhangrunzhe/h100_results/gemma9b/confirm --registered $gap",
+    "after": [
+      "p1_confirm_A",
+      "p1_confirm_B"
+    ]
+  },
+  {
+    "name": "p1_qwen_reference",
+    "gpus": 1,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_confirm.sh qwen8b /data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023 base=BASE base_b=BASE h100_team_s10=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020 h100_team_s11=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020 h100_team_s12=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020",
+    "after": [
+      "p1_own_c0_s10",
+      "p1_own_c0_s11",
+      "p1_own_c0_s12",
+      "p1_team_c0_s10",
+      "p1_team_c0_s11",
+      "p1_team_c0_s12",
+      "p1_own_recip_s10",
+      "p1_own_recip_s11",
+      "p1_own_recip_s12",
+      "p1_own_recip_masked_s10",
+      "p1_own_recip_masked_s11"
+    ]
+  },
+  {
+    "name": "p1_qwen_reference_readout",
+    "gpus": 0,
+    "cmd": "source ops/h200/env.sh && $PY -m analysis.h200_gates readout /data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023 --out /data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/readout",
+    "after": [
+      "p1_qwen_reference"
+    ]
+  }
+]

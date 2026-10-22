@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-10-22T16:16:20.004642+00:00",
+  "command": [
+    "bash",
+    "ops/h200/train_lora.sh",
+    "gemma9b",
+    "own_c0",
+    "99",
+    "2",
+    "/data/fd/zhangrunzhe/h100_results/gemma9b/audit/sigma.json",
+    "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/smoke_own_c0_s99"
+  ],
+  "gpus": [
+    4
+  ],
+  "port": 21640,
+  "criteria": {
+    "iterations": 2,
+    "sampler_logprob_abs_mean_max": 0.02,
+    "tis_mean_weight_range": [
+      0.95,
+      1.05
+    ],
+    "tis_tolerance_note": "Operational interpretation of approximately one; fixed before smoke, not a hypothesis gate",
+    "format_rate_min": 0.95,
+    "require_adapter_hotload": true,
+    "require_no_oom": true,
+    "require_eager_attention": true
+  },
+  "stopclock_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "initial_gpu_memory": [
+    "0, 1",
+    "1, 1",
+    "2, 1",
+    "3, 1",
+    "4, 1",
+    "5, 1",
+    "6, 1",
+    "7, 1"
+  ]
+}

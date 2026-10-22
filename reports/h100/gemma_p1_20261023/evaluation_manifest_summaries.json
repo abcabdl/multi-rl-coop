@@ -1,0 +1,136 @@
+{
+  "base_gate/manifest_p0_gemma9b_base.json": {
+    "endpoints": [
+      "base=BASE",
+      "base_b=BASE"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+    "source_path": "/data/fd/zhangrunzhe/h100_results/gemma9b/base_gate/manifest_p0_gemma9b_base.json",
+    "source_sha256": "ad07e09467241d07a379d96c0af3b49e5359c9d4f894f33731da7f4dc001c3bd"
+  },
+  "confirm_A/manifest_p1_confirm_A.json": {
+    "endpoints": [
+      "base=BASE",
+      "own_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10/checkpoints/it0020",
+      "own_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11/checkpoints/it0020",
+      "own_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12/checkpoints/it0020",
+      "team_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10/checkpoints/it0020",
+      "team_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11/checkpoints/it0020",
+      "team_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12/checkpoints/it0020"
+    ],
+    "seed_offset": 2000,
+    "h_states": 192,
+    "w_states": 96,
+    "k_tasks": 256,
+    "r_tasks": 256,
+    "split": "final",
+    "evaluator_sha256": "f64007dd17ef6250c16b46bc4dad4f879f013ddb9a5e99a43e3f734d7a565767",
+    "source_path": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/manifest_p1_confirm_A.json",
+    "source_sha256": "e7b5e6690cf3a085be08190bda5bdad605cd8b7bdb40d3a2a501d9e85f1869b2"
+  },
+  "confirm_B/manifest_p1_confirm_B.json": {
+    "endpoints": [
+      "base_b=BASE",
+      "bal_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s10/checkpoints/it0020",
+      "bal_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s11/checkpoints/it0020",
+      "bal_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s12/checkpoints/it0020",
+      "masked_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s10/checkpoints/it0020:K",
+      "masked_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s11/checkpoints/it0020:K"
+    ],
+    "seed_offset": 2000,
+    "h_states": 192,
+    "w_states": 96,
+    "k_tasks": 256,
+    "r_tasks": 256,
+    "split": "final",
+    "evaluator_sha256": "f64007dd17ef6250c16b46bc4dad4f879f013ddb9a5e99a43e3f734d7a565767",
+    "source_path": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/manifest_p1_confirm_B.json",
+    "source_sha256": "ade32cac2fba29b54992bd913c78a3a60877185ee5165b1a9151bfe01f0accb5"
+  },
+  "dev/manifest_p1_dev_bal.json": {
+    "endpoints": [
+      "bal_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s10/checkpoints/it0020",
+      "bal_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s11/checkpoints/it0020",
+      "bal_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s12/checkpoints/it0020"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+    "source_path": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/manifest_p1_dev_bal.json",
+    "source_sha256": "ca21ca349e75f41c0348f7caa73b59a2903c427c0d5c3701b43dda464b36ace5"
+  },
+  "dev/manifest_p1_dev_masked.json": {
+    "endpoints": [
+      "masked_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s10/checkpoints/it0020",
+      "masked_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s11/checkpoints/it0020"
+    ],
+    "blocks": "K",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+    "source_path": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/manifest_p1_dev_masked.json",
+    "source_sha256": "2eba26c12a745c0a47ab5721b8530decfb183f9de37a02cb377bdbc521cdf593"
+  },
+  "dev/manifest_p1_dev_own.json": {
+    "endpoints": [
+      "base=BASE",
+      "base_b=BASE",
+      "own_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10/checkpoints/it0020",
+      "own_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11/checkpoints/it0020",
+      "own_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12/checkpoints/it0020"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+    "source_path": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/manifest_p1_dev_own.json",
+    "source_sha256": "4e6b239610b232ab67529531d0a28b6ee98c21845e966f5987285f621c365138"
+  },
+  "dev/manifest_p1_dev_team.json": {
+    "endpoints": [
+      "team_s10=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10/checkpoints/it0020",
+      "team_s11=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11/checkpoints/it0020",
+      "team_s12=/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12/checkpoints/it0020"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+    "source_path": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/manifest_p1_dev_team.json",
+    "source_sha256": "a6e1404f98dcd986c0559c39a08e8c1f3724b6fc4da33703ab5a4b1cab0d0fbc"
+  }
+}

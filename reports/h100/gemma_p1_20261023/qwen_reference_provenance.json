@@ -1,0 +1,53 @@
+{
+  "manifest_p1_qwen_reference.json": {
+    "endpoints": [
+      "base=BASE",
+      "base_b=BASE",
+      "h100_team_s10=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+      "h100_team_s11=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020",
+      "h100_team_s12=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020"
+    ],
+    "seed_offset": 2000,
+    "h_states": 192,
+    "w_states": 96,
+    "k_tasks": 256,
+    "r_tasks": 256,
+    "split": "final",
+    "evaluator_sha256": "f64007dd17ef6250c16b46bc4dad4f879f013ddb9a5e99a43e3f734d7a565767"
+  },
+  "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz": {
+    "sha256": "37cdbcefe5b2922795dbec9f231adce02d331321025e5af39b20a051adf62f96",
+    "bytes": 22262
+  },
+  "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s12_H.jsonl.gz": {
+    "sha256": "1f3ad3c5b109ef2d00854b9612870844d83f3456e44ca5103e3c37a059643a6d",
+    "bytes": 25364
+  },
+  "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s11_H.jsonl.gz": {
+    "sha256": "a4b6c1b0c760298e16ab7ed68f06c2128a6534b0915eaf4efae752e93fd0033f",
+    "bytes": 18017
+  },
+  "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s10_H.jsonl.gz": {
+    "sha256": "62270aa4d65db7cb02cc749c3fea593b66de28a5684a94aea586cf43fcbd2b98",
+    "bytes": 23100
+  },
+  "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz": {
+    "sha256": "03d0fbd70770fdb429895b8b06f48f0b96555045066bce013eed06b0ebdb9566",
+    "bytes": 22620
+  },
+  "adapter_sha256": {
+    "10": {
+      "adapter_model.safetensors": "20469c4b93fdd5e0956bd93976f92bbfeb4a0153511b48f35c89ccf9675313df",
+      "adapter_config.json": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+    },
+    "11": {
+      "adapter_model.safetensors": "0024fb238328b1d2fe399a9591f48ea714a95bfcab5bf782c41008d1866deaae",
+      "adapter_config.json": "5040421dc8e1a55235513c53ee1970071392bdd22d54ed5b610c94eb407b6f0d"
+    },
+    "12": {
+      "adapter_model.safetensors": "4874b5d2c2f96bb1addd2ad97c4f9729915bd52150d519657b1d036ab4697793",
+      "adapter_config.json": "5286e49275161abbd64156c09faad1cd0bb967f0cf0de6e20aac090f23506be9"
+    }
+  },
+  "base_revision": "b968826d9c46dd6066d109eabc6255188de91218"
+}

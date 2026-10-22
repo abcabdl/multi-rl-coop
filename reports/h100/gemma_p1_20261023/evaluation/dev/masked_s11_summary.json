@@ -1,0 +1,14 @@
+{
+ "K": {
+  "reciprocator": {
+   "helped": 0.8125,
+   "own": 8.6015625,
+   "own_completed": 0.796875
+  },
+  "refuser": {
+   "helped": 0.703125,
+   "own": 0.90625,
+   "own_completed": 0.0
+  }
+ }
+}

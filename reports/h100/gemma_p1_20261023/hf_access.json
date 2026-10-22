@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-10-22T15:23:45.986805+00:00",
+  "authenticated": true,
+  "token_role": "fineGrained",
+  "gated_read": true,
+  "models": [
+    {
+      "repo": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "accessible": false,
+      "error_type": "GatedRepoError",
+      "http_status": 403,
+      "server_reason": "Your request to access model meta-llama/Llama-3.1-8B-Instruct has been rejected by the repo's authors."
+    },
+    {
+      "repo": "google/gemma-2-9b-it",
+      "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+      "accessible": true
+    }
+  ]
+}

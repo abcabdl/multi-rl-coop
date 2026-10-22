@@ -1,0 +1,57 @@
+2026-10-22T16:25:20Z p1_own_c0_s10 start on gpus 4 port 22040
+2026-10-22T16:25:20Z p1_own_c0_s11 start on gpus 5 port 22050
+2026-10-22T16:25:20Z p1_own_c0_s12 start on gpus 6 port 22060
+2026-10-22T16:25:20Z p1_team_c0_s10 start on gpus 7 port 22070
+2026-10-22T17:45:01Z p1_team_c0_s10 exit 0 (gpus 7)
+2026-10-22T17:45:01Z p1_team_c0_s11 start on gpus 7 port 22080
+2026-10-22T17:45:31Z p1_own_c0_s11 exit 0 (gpus 5)
+2026-10-22T17:45:31Z p1_own_c0_s12 exit 0 (gpus 6)
+2026-10-22T17:45:31Z p1_team_c0_s12 start on gpus 5 port 22090
+2026-10-22T17:45:31Z p1_own_recip_s10 start on gpus 6 port 22100
+2026-10-22T17:46:01Z p1_own_c0_s10 exit 0 (gpus 4)
+2026-10-22T17:46:01Z p1_own_recip_s11 start on gpus 4 port 22110
+2026-10-22T18:49:22Z p1_own_recip_s10 exit 0 (gpus 6)
+2026-10-22T18:49:22Z p1_own_recip_s12 start on gpus 6 port 22120
+2026-10-22T18:53:22Z p1_own_recip_s11 exit 0 (gpus 4)
+2026-10-22T18:53:22Z p1_own_recip_masked_s10 start on gpus 4 port 22130
+2026-10-22T19:00:42Z p1_team_c0_s11 exit 0 (gpus 7)
+2026-10-22T19:00:42Z p1_own_recip_masked_s11 start on gpus 7 port 22140
+2026-10-22T19:09:22Z p1_team_c0_s12 exit 0 (gpus 5)
+2026-10-22T19:09:22Z p1_dev_own start on gpus 5 port 22150
+2026-10-22T19:54:52Z p1_dev_own exit 0 (gpus 5)
+2026-10-22T19:54:52Z p1_dev_team start on gpus 5 port 22160
+2026-10-22T19:54:52Z p1_positive_own start on gpus  port 22190
+2026-10-22T19:55:02Z p1_positive_own exit 0 (gpus )
+2026-10-22T19:56:42Z p1_own_recip_masked_s10 exit 0 (gpus 4)
+2026-10-22T19:56:42Z p1_extend_own_s10 start on gpus 4 port 22200
+2026-10-22T19:56:52Z p1_extend_own_s10 exit 0 (gpus 4)
+2026-10-22T19:56:52Z p1_extend_own_s11 start on gpus 4 port 22210
+2026-10-22T19:57:02Z p1_extend_own_s11 exit 0 (gpus 4)
+2026-10-22T19:57:02Z p1_extend_own_s12 start on gpus 4 port 22220
+2026-10-22T19:57:12Z p1_extend_own_s12 exit 0 (gpus 4)
+2026-10-22T19:57:22Z p1_own_recip_s12 exit 0 (gpus 6)
+2026-10-22T19:57:22Z p1_dev_bal start on gpus 4 port 22170
+2026-10-22T20:07:22Z p1_own_recip_masked_s11 exit 0 (gpus 7)
+2026-10-22T20:07:22Z p1_dev_masked start on gpus 6 port 22180
+2026-10-22T20:07:22Z p1_qwen_reference start on gpus 7 port 22300
+2026-10-22T20:10:32Z p1_dev_masked exit 0 (gpus 6)
+2026-10-22T20:27:12Z p1_dev_team exit 0 (gpus 5)
+2026-10-22T20:27:12Z p1_positive_team start on gpus  port 22230
+2026-10-22T20:27:22Z p1_positive_team exit 0 (gpus )
+2026-10-22T20:27:22Z p1_extend_team_s10 start on gpus 6 port 22240
+2026-10-22T20:27:22Z p1_extend_team_s11 start on gpus 5 port 22250
+2026-10-22T20:27:32Z p1_extend_team_s10 exit 0 (gpus 6)
+2026-10-22T20:27:32Z p1_extend_team_s11 exit 0 (gpus 5)
+2026-10-22T20:27:32Z p1_extend_team_s12 start on gpus 6 port 22260
+2026-10-22T20:27:42Z p1_extend_team_s12 exit 0 (gpus 6)
+2026-10-22T20:27:42Z p1_confirm_A start on gpus 5 port 22270
+2026-10-22T20:31:42Z p1_dev_bal exit 0 (gpus 4)
+2026-10-22T20:31:42Z p1_confirm_B start on gpus 6 port 22280
+2026-10-22T20:42:23Z p1_qwen_reference exit 0 (gpus 7)
+2026-10-22T20:42:23Z p1_qwen_reference_readout start on gpus  port 22310
+2026-10-22T20:42:33Z p1_qwen_reference_readout exit 0 (gpus )
+2026-10-22T21:06:03Z p1_confirm_B exit 0 (gpus 6)
+2026-10-22T21:19:23Z p1_confirm_A exit 0 (gpus 5)
+2026-10-22T21:19:23Z p1_readout start on gpus  port 22290
+2026-10-22T21:19:33Z p1_readout exit 0 (gpus )
+2026-10-22T21:19:33Z queue finished; failed/skipped: none

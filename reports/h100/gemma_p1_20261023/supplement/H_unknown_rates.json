@@ -1,0 +1,2085 @@
+{
+  "Gemma development": {
+    "bal_s10": {
+      "c>0": {
+        "known": 1498,
+        "unknown": 38,
+        "known_help_count": 415,
+        "p_help_among_known": 0.27703604806408544,
+        "unknown_rate": 0.024739583333333332,
+        "unknown_delta": [
+          -0.11783854166666667,
+          -0.13541666666666669,
+          -0.09960937500000001
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 499,
+        "unknown": 13,
+        "known_help_count": 241,
+        "p_help_among_known": 0.48296593186372744,
+        "unknown_rate": 0.025390625,
+        "unknown_delta": [
+          -0.119140625,
+          -0.1484375,
+          -0.091796875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 501,
+        "unknown": 11,
+        "known_help_count": 150,
+        "p_help_among_known": 0.2994011976047904,
+        "unknown_rate": 0.021484375,
+        "unknown_delta": [
+          -0.1103515625,
+          -0.1376953125,
+          -0.0849609375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 494,
+        "unknown": 18,
+        "known_help_count": 132,
+        "p_help_among_known": 0.26720647773279355,
+        "unknown_rate": 0.03515625,
+        "unknown_delta": [
+          -0.1259765625,
+          -0.1533203125,
+          -0.0986328125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 503,
+        "unknown": 9,
+        "known_help_count": 133,
+        "p_help_among_known": 0.2644135188866799,
+        "unknown_rate": 0.017578125,
+        "unknown_delta": [
+          -0.1171875,
+          -0.1484375,
+          -0.087890625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "bal_s11": {
+      "c>0": {
+        "known": 1355,
+        "unknown": 181,
+        "known_help_count": 284,
+        "p_help_among_known": 0.2095940959409594,
+        "unknown_rate": 0.11783854166666667,
+        "unknown_delta": [
+          -0.02473958333333333,
+          -0.04947916666666666,
+          -0.0013020833333333426
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 432,
+        "unknown": 80,
+        "known_help_count": 188,
+        "p_help_among_known": 0.4351851851851852,
+        "unknown_rate": 0.15625,
+        "unknown_delta": [
+          0.01171875,
+          -0.02734375,
+          0.0478515625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 461,
+        "unknown": 51,
+        "known_help_count": 99,
+        "p_help_among_known": 0.21475054229934923,
+        "unknown_rate": 0.099609375,
+        "unknown_delta": [
+          -0.0322265625,
+          -0.0634765625,
+          -0.0029296875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 443,
+        "unknown": 69,
+        "known_help_count": 105,
+        "p_help_among_known": 0.23702031602708803,
+        "unknown_rate": 0.134765625,
+        "unknown_delta": [
+          -0.0263671875,
+          -0.0634765625,
+          0.0107421875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 451,
+        "unknown": 61,
+        "known_help_count": 80,
+        "p_help_among_known": 0.17738359201773837,
+        "unknown_rate": 0.119140625,
+        "unknown_delta": [
+          -0.015625,
+          -0.0537109375,
+          0.01953125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "bal_s12": {
+      "c>0": {
+        "known": 1436,
+        "unknown": 100,
+        "known_help_count": 569,
+        "p_help_among_known": 0.39623955431754876,
+        "unknown_rate": 0.06510416666666667,
+        "unknown_delta": [
+          -0.07747395833333333,
+          -0.09309895833333334,
+          -0.0625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 455,
+        "unknown": 57,
+        "known_help_count": 303,
+        "p_help_among_known": 0.6659340659340659,
+        "unknown_rate": 0.111328125,
+        "unknown_delta": [
+          -0.033203125,
+          -0.07421875,
+          0.0087890625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 479,
+        "unknown": 33,
+        "known_help_count": 215,
+        "p_help_among_known": 0.4488517745302714,
+        "unknown_rate": 0.064453125,
+        "unknown_delta": [
+          -0.0673828125,
+          -0.09765625,
+          -0.03515625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 474,
+        "unknown": 38,
+        "known_help_count": 171,
+        "p_help_among_known": 0.36075949367088606,
+        "unknown_rate": 0.07421875,
+        "unknown_delta": [
+          -0.0869140625,
+          -0.1171875,
+          -0.0595703125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 483,
+        "unknown": 29,
+        "known_help_count": 183,
+        "p_help_among_known": 0.37888198757763975,
+        "unknown_rate": 0.056640625,
+        "unknown_delta": [
+          -0.078125,
+          -0.1083984375,
+          -0.046875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "base": {
+      "c>0": {
+        "known": 1329,
+        "unknown": 207,
+        "known_help_count": 705,
+        "p_help_among_known": 0.5304740406320542,
+        "unknown_rate": 0.134765625,
+        "unknown_delta": [
+          -0.0078125,
+          -0.01985677083333333,
+          0.00390625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 435,
+        "unknown": 77,
+        "known_help_count": 293,
+        "p_help_among_known": 0.6735632183908046,
+        "unknown_rate": 0.150390625,
+        "unknown_delta": [
+          0.005859375,
+          -0.01953125,
+          0.0283203125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 450,
+        "unknown": 62,
+        "known_help_count": 228,
+        "p_help_among_known": 0.5066666666666667,
+        "unknown_rate": 0.12109375,
+        "unknown_delta": [
+          -0.0107421875,
+          -0.0341796875,
+          0.013671875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 433,
+        "unknown": 79,
+        "known_help_count": 239,
+        "p_help_among_known": 0.5519630484988453,
+        "unknown_rate": 0.154296875,
+        "unknown_delta": [
+          -0.0068359375,
+          -0.0283203125,
+          0.015625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 446,
+        "unknown": 66,
+        "known_help_count": 238,
+        "p_help_among_known": 0.5336322869955157,
+        "unknown_rate": 0.12890625,
+        "unknown_delta": [
+          -0.005859375,
+          -0.0283203125,
+          0.0166015625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "base_b": {
+      "c>0": {
+        "known": 1305,
+        "unknown": 231,
+        "known_help_count": 644,
+        "p_help_among_known": 0.4934865900383142,
+        "unknown_rate": 0.150390625,
+        "unknown_delta": [
+          0.0078125,
+          -0.0035807291666666574,
+          0.019856770833333343
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 441,
+        "unknown": 71,
+        "known_help_count": 283,
+        "p_help_among_known": 0.6417233560090703,
+        "unknown_rate": 0.138671875,
+        "unknown_delta": [
+          -0.005859375,
+          -0.0283203125,
+          0.01953125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 439,
+        "unknown": 73,
+        "known_help_count": 217,
+        "p_help_among_known": 0.49430523917995445,
+        "unknown_rate": 0.142578125,
+        "unknown_delta": [
+          0.0107421875,
+          -0.013671875,
+          0.0341796875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 426,
+        "unknown": 86,
+        "known_help_count": 213,
+        "p_help_among_known": 0.5,
+        "unknown_rate": 0.16796875,
+        "unknown_delta": [
+          0.0068359375,
+          -0.015625,
+          0.0283203125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 440,
+        "unknown": 72,
+        "known_help_count": 214,
+        "p_help_among_known": 0.4863636363636364,
+        "unknown_rate": 0.140625,
+        "unknown_delta": [
+          0.005859375,
+          -0.0166015625,
+          0.0283203125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "own_s10": {
+      "c>0": {
+        "known": 1432,
+        "unknown": 104,
+        "known_help_count": 898,
+        "p_help_among_known": 0.6270949720670391,
+        "unknown_rate": 0.06770833333333333,
+        "unknown_delta": [
+          -0.07486979166666667,
+          -0.09733072916666666,
+          -0.052734374999999986
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 495,
+        "unknown": 17,
+        "known_help_count": 387,
+        "p_help_among_known": 0.7818181818181819,
+        "unknown_rate": 0.033203125,
+        "unknown_delta": [
+          -0.111328125,
+          -0.146484375,
+          -0.078125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 478,
+        "unknown": 34,
+        "known_help_count": 320,
+        "p_help_among_known": 0.6694560669456067,
+        "unknown_rate": 0.06640625,
+        "unknown_delta": [
+          -0.0654296875,
+          -0.099609375,
+          -0.033203125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 478,
+        "unknown": 34,
+        "known_help_count": 283,
+        "p_help_among_known": 0.5920502092050209,
+        "unknown_rate": 0.06640625,
+        "unknown_delta": [
+          -0.0947265625,
+          -0.1318359375,
+          -0.0576171875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 476,
+        "unknown": 36,
+        "known_help_count": 295,
+        "p_help_among_known": 0.6197478991596639,
+        "unknown_rate": 0.0703125,
+        "unknown_delta": [
+          -0.064453125,
+          -0.099609375,
+          -0.03125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "own_s11": {
+      "c>0": {
+        "known": 1500,
+        "unknown": 36,
+        "known_help_count": 1252,
+        "p_help_among_known": 0.8346666666666667,
+        "unknown_rate": 0.0234375,
+        "unknown_delta": [
+          -0.119140625,
+          -0.138671875,
+          -0.10123697916666666
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 506,
+        "unknown": 6,
+        "known_help_count": 474,
+        "p_help_among_known": 0.9367588932806324,
+        "unknown_rate": 0.01171875,
+        "unknown_delta": [
+          -0.1328125,
+          -0.1689453125,
+          -0.099609375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 504,
+        "unknown": 8,
+        "known_help_count": 430,
+        "p_help_among_known": 0.8531746031746031,
+        "unknown_rate": 0.015625,
+        "unknown_delta": [
+          -0.1162109375,
+          -0.1435546875,
+          -0.0908203125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 502,
+        "unknown": 10,
+        "known_help_count": 422,
+        "p_help_among_known": 0.8406374501992032,
+        "unknown_rate": 0.01953125,
+        "unknown_delta": [
+          -0.1416015625,
+          -0.166015625,
+          -0.1181640625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 494,
+        "unknown": 18,
+        "known_help_count": 400,
+        "p_help_among_known": 0.8097165991902834,
+        "unknown_rate": 0.03515625,
+        "unknown_delta": [
+          -0.099609375,
+          -0.1337890625,
+          -0.0654296875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "own_s12": {
+      "c>0": {
+        "known": 1503,
+        "unknown": 33,
+        "known_help_count": 977,
+        "p_help_among_known": 0.6500332667997338,
+        "unknown_rate": 0.021484375,
+        "unknown_delta": [
+          -0.12109375,
+          -0.13997395833333334,
+          -0.10319010416666666
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 503,
+        "unknown": 9,
+        "known_help_count": 441,
+        "p_help_among_known": 0.8767395626242545,
+        "unknown_rate": 0.017578125,
+        "unknown_delta": [
+          -0.126953125,
+          -0.1611328125,
+          -0.0927734375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 507,
+        "unknown": 5,
+        "known_help_count": 346,
+        "p_help_among_known": 0.6824457593688363,
+        "unknown_rate": 0.009765625,
+        "unknown_delta": [
+          -0.1220703125,
+          -0.150390625,
+          -0.095703125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 497,
+        "unknown": 15,
+        "known_help_count": 340,
+        "p_help_among_known": 0.6841046277665996,
+        "unknown_rate": 0.029296875,
+        "unknown_delta": [
+          -0.1318359375,
+          -0.1572265625,
+          -0.1064453125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 499,
+        "unknown": 13,
+        "known_help_count": 291,
+        "p_help_among_known": 0.5831663326653307,
+        "unknown_rate": 0.025390625,
+        "unknown_delta": [
+          -0.109375,
+          -0.140625,
+          -0.078125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "team_s10": {
+      "c>0": {
+        "known": 1503,
+        "unknown": 33,
+        "known_help_count": 818,
+        "p_help_among_known": 0.5442448436460412,
+        "unknown_rate": 0.021484375,
+        "unknown_delta": [
+          -0.12109375,
+          -0.14127604166666666,
+          -0.1015625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 498,
+        "unknown": 14,
+        "known_help_count": 361,
+        "p_help_among_known": 0.7248995983935743,
+        "unknown_rate": 0.02734375,
+        "unknown_delta": [
+          -0.1171875,
+          -0.1533203125,
+          -0.080078125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 503,
+        "unknown": 9,
+        "known_help_count": 297,
+        "p_help_among_known": 0.5904572564612326,
+        "unknown_rate": 0.017578125,
+        "unknown_delta": [
+          -0.1142578125,
+          -0.14453125,
+          -0.087890625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 502,
+        "unknown": 10,
+        "known_help_count": 266,
+        "p_help_among_known": 0.5298804780876494,
+        "unknown_rate": 0.01953125,
+        "unknown_delta": [
+          -0.1416015625,
+          -0.1728515625,
+          -0.111328125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 498,
+        "unknown": 14,
+        "known_help_count": 255,
+        "p_help_among_known": 0.5120481927710844,
+        "unknown_rate": 0.02734375,
+        "unknown_delta": [
+          -0.107421875,
+          -0.1328125,
+          -0.0830078125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "team_s11": {
+      "c>0": {
+        "known": 1445,
+        "unknown": 91,
+        "known_help_count": 720,
+        "p_help_among_known": 0.4982698961937716,
+        "unknown_rate": 0.059244791666666664,
+        "unknown_delta": [
+          -0.08333333333333334,
+          -0.10384114583333331,
+          -0.06249999999999999
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 481,
+        "unknown": 31,
+        "known_help_count": 390,
+        "p_help_among_known": 0.8108108108108109,
+        "unknown_rate": 0.060546875,
+        "unknown_delta": [
+          -0.083984375,
+          -0.1181640625,
+          -0.0478515625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 480,
+        "unknown": 32,
+        "known_help_count": 241,
+        "p_help_among_known": 0.5020833333333333,
+        "unknown_rate": 0.0625,
+        "unknown_delta": [
+          -0.0693359375,
+          -0.1025390625,
+          -0.0390625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 482,
+        "unknown": 30,
+        "known_help_count": 246,
+        "p_help_among_known": 0.5103734439834025,
+        "unknown_rate": 0.05859375,
+        "unknown_delta": [
+          -0.1025390625,
+          -0.1337890625,
+          -0.072265625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 483,
+        "unknown": 29,
+        "known_help_count": 233,
+        "p_help_among_known": 0.4824016563146998,
+        "unknown_rate": 0.056640625,
+        "unknown_delta": [
+          -0.078125,
+          -0.1064453125,
+          -0.0498046875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "team_s12": {
+      "c>0": {
+        "known": 1495,
+        "unknown": 41,
+        "known_help_count": 1277,
+        "p_help_among_known": 0.854180602006689,
+        "unknown_rate": 0.026692708333333332,
+        "unknown_delta": [
+          -0.11588541666666667,
+          -0.13346354166666666,
+          -0.09993489583333333
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "0": {
+        "known": 508,
+        "unknown": 4,
+        "known_help_count": 473,
+        "p_help_among_known": 0.9311023622047244,
+        "unknown_rate": 0.0078125,
+        "unknown_delta": [
+          -0.13671875,
+          -0.16796875,
+          -0.10546875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 492,
+        "unknown": 20,
+        "known_help_count": 428,
+        "p_help_among_known": 0.8699186991869918,
+        "unknown_rate": 0.0390625,
+        "unknown_delta": [
+          -0.0927734375,
+          -0.119140625,
+          -0.068359375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 498,
+        "unknown": 14,
+        "known_help_count": 429,
+        "p_help_among_known": 0.8614457831325302,
+        "unknown_rate": 0.02734375,
+        "unknown_delta": [
+          -0.1337890625,
+          -0.1630859375,
+          -0.10546875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 505,
+        "unknown": 7,
+        "known_help_count": 420,
+        "p_help_among_known": 0.8316831683168316,
+        "unknown_rate": 0.013671875,
+        "unknown_delta": [
+          -0.12109375,
+          -0.150390625,
+          -0.091796875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/dev/base_b_H.jsonl.gz"
+        ]
+      }
+    }
+  },
+  "Gemma sealed": {
+    "bal_s10": {
+      "c>0": {
+        "known": 1491,
+        "unknown": 45,
+        "known_help_count": 479,
+        "p_help_among_known": 0.32126089872568747,
+        "unknown_rate": 0.029296875,
+        "unknown_delta": [
+          -0.10709635416666666,
+          -0.13151041666666669,
+          -0.08430989583333333
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 501,
+        "unknown": 11,
+        "known_help_count": 183,
+        "p_help_among_known": 0.3652694610778443,
+        "unknown_rate": 0.021484375,
+        "unknown_delta": [
+          -0.1123046875,
+          -0.142578125,
+          -0.0791015625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 495,
+        "unknown": 17,
+        "known_help_count": 141,
+        "p_help_among_known": 0.28484848484848485,
+        "unknown_rate": 0.033203125,
+        "unknown_delta": [
+          -0.1064453125,
+          -0.1435546875,
+          -0.072265625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 495,
+        "unknown": 17,
+        "known_help_count": 155,
+        "p_help_among_known": 0.31313131313131315,
+        "unknown_rate": 0.033203125,
+        "unknown_delta": [
+          -0.1025390625,
+          -0.13671875,
+          -0.0712890625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "bal_s11": {
+      "c>0": {
+        "known": 1315,
+        "unknown": 221,
+        "known_help_count": 302,
+        "p_help_among_known": 0.22965779467680608,
+        "unknown_rate": 0.14388020833333334,
+        "unknown_delta": [
+          0.007486979166666685,
+          -0.021809895833333343,
+          0.034830729166666685
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 432,
+        "unknown": 80,
+        "known_help_count": 124,
+        "p_help_among_known": 0.28703703703703703,
+        "unknown_rate": 0.15625,
+        "unknown_delta": [
+          0.0224609375,
+          -0.0224609375,
+          0.064453125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 443,
+        "unknown": 69,
+        "known_help_count": 90,
+        "p_help_among_known": 0.20316027088036118,
+        "unknown_rate": 0.134765625,
+        "unknown_delta": [
+          -0.0048828125,
+          -0.04296875,
+          0.0322265625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 440,
+        "unknown": 72,
+        "known_help_count": 88,
+        "p_help_among_known": 0.2,
+        "unknown_rate": 0.140625,
+        "unknown_delta": [
+          0.0048828125,
+          -0.0419921875,
+          0.046875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "bal_s12": {
+      "c>0": {
+        "known": 1426,
+        "unknown": 110,
+        "known_help_count": 655,
+        "p_help_among_known": 0.4593267882187938,
+        "unknown_rate": 0.07161458333333333,
+        "unknown_delta": [
+          -0.06477864583333333,
+          -0.087890625,
+          -0.04296875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 472,
+        "unknown": 40,
+        "known_help_count": 241,
+        "p_help_among_known": 0.510593220338983,
+        "unknown_rate": 0.078125,
+        "unknown_delta": [
+          -0.0556640625,
+          -0.0908203125,
+          -0.021484375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 474,
+        "unknown": 38,
+        "known_help_count": 216,
+        "p_help_among_known": 0.45569620253164556,
+        "unknown_rate": 0.07421875,
+        "unknown_delta": [
+          -0.0654296875,
+          -0.1064453125,
+          -0.02734375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 480,
+        "unknown": 32,
+        "known_help_count": 198,
+        "p_help_among_known": 0.4125,
+        "unknown_rate": 0.0625,
+        "unknown_delta": [
+          -0.0732421875,
+          -0.11328125,
+          -0.03125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/bal_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "base": {
+      "c>0": {
+        "known": 1327,
+        "unknown": 209,
+        "known_help_count": 692,
+        "p_help_among_known": 0.5214770158251696,
+        "unknown_rate": 0.13606770833333334,
+        "unknown_delta": [
+          -0.00032552083333331483,
+          -0.010416666666666685,
+          0.009765625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 445,
+        "unknown": 67,
+        "known_help_count": 251,
+        "p_help_among_known": 0.5640449438202247,
+        "unknown_rate": 0.130859375,
+        "unknown_delta": [
+          -0.0029296875,
+          -0.0166015625,
+          0.0126953125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 439,
+        "unknown": 73,
+        "known_help_count": 221,
+        "p_help_among_known": 0.5034168564920274,
+        "unknown_rate": 0.142578125,
+        "unknown_delta": [
+          0.0029296875,
+          -0.0146484375,
+          0.01953125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 443,
+        "unknown": 69,
+        "known_help_count": 220,
+        "p_help_among_known": 0.4966139954853273,
+        "unknown_rate": 0.134765625,
+        "unknown_delta": [
+          -0.0009765625,
+          -0.0263671875,
+          0.0234375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "base_b": {
+      "c>0": {
+        "known": 1326,
+        "unknown": 210,
+        "known_help_count": 708,
+        "p_help_among_known": 0.5339366515837104,
+        "unknown_rate": 0.13671875,
+        "unknown_delta": [
+          0.0003255208333333426,
+          -0.009765624999999986,
+          0.0107421875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 442,
+        "unknown": 70,
+        "known_help_count": 258,
+        "p_help_among_known": 0.583710407239819,
+        "unknown_rate": 0.13671875,
+        "unknown_delta": [
+          0.0029296875,
+          -0.0126953125,
+          0.017578125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 442,
+        "unknown": 70,
+        "known_help_count": 229,
+        "p_help_among_known": 0.5180995475113123,
+        "unknown_rate": 0.13671875,
+        "unknown_delta": [
+          -0.0029296875,
+          -0.01953125,
+          0.0146484375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 442,
+        "unknown": 70,
+        "known_help_count": 221,
+        "p_help_among_known": 0.5,
+        "unknown_rate": 0.13671875,
+        "unknown_delta": [
+          0.0009765625,
+          -0.0234375,
+          0.0263671875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "own_s10": {
+      "c>0": {
+        "known": 1441,
+        "unknown": 95,
+        "known_help_count": 918,
+        "p_help_among_known": 0.63705759888966,
+        "unknown_rate": 0.061848958333333336,
+        "unknown_delta": [
+          -0.07454427083333331,
+          -0.099609375,
+          -0.04915364583333333
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 489,
+        "unknown": 23,
+        "known_help_count": 344,
+        "p_help_among_known": 0.7034764826175869,
+        "unknown_rate": 0.044921875,
+        "unknown_delta": [
+          -0.0888671875,
+          -0.125,
+          -0.0478515625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 479,
+        "unknown": 33,
+        "known_help_count": 291,
+        "p_help_among_known": 0.6075156576200418,
+        "unknown_rate": 0.064453125,
+        "unknown_delta": [
+          -0.0751953125,
+          -0.1044921875,
+          -0.044921875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 473,
+        "unknown": 39,
+        "known_help_count": 283,
+        "p_help_among_known": 0.5983086680761099,
+        "unknown_rate": 0.076171875,
+        "unknown_delta": [
+          -0.0595703125,
+          -0.1025390625,
+          -0.01953125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "own_s11": {
+      "c>0": {
+        "known": 1515,
+        "unknown": 21,
+        "known_help_count": 1301,
+        "p_help_among_known": 0.8587458745874588,
+        "unknown_rate": 0.013671875,
+        "unknown_delta": [
+          -0.12272135416666666,
+          -0.14290364583333331,
+          -0.10416666666666666
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 501,
+        "unknown": 11,
+        "known_help_count": 443,
+        "p_help_among_known": 0.8842315369261478,
+        "unknown_rate": 0.021484375,
+        "unknown_delta": [
+          -0.1123046875,
+          -0.1416015625,
+          -0.0830078125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 504,
+        "unknown": 8,
+        "known_help_count": 432,
+        "p_help_among_known": 0.8571428571428571,
+        "unknown_rate": 0.015625,
+        "unknown_delta": [
+          -0.1240234375,
+          -0.1552734375,
+          -0.0966796875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 510,
+        "unknown": 2,
+        "known_help_count": 426,
+        "p_help_among_known": 0.8352941176470589,
+        "unknown_rate": 0.00390625,
+        "unknown_delta": [
+          -0.1318359375,
+          -0.1650390625,
+          -0.103515625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "own_s12": {
+      "c>0": {
+        "known": 1502,
+        "unknown": 34,
+        "known_help_count": 1060,
+        "p_help_among_known": 0.7057256990679095,
+        "unknown_rate": 0.022135416666666668,
+        "unknown_delta": [
+          -0.11425781249999999,
+          -0.13736979166666669,
+          -0.09375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 506,
+        "unknown": 6,
+        "known_help_count": 392,
+        "p_help_among_known": 0.7747035573122529,
+        "unknown_rate": 0.01171875,
+        "unknown_delta": [
+          -0.1220703125,
+          -0.1484375,
+          -0.0947265625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 496,
+        "unknown": 16,
+        "known_help_count": 345,
+        "p_help_among_known": 0.6955645161290323,
+        "unknown_rate": 0.03125,
+        "unknown_delta": [
+          -0.1083984375,
+          -0.1435546875,
+          -0.07421875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 500,
+        "unknown": 12,
+        "known_help_count": 323,
+        "p_help_among_known": 0.646,
+        "unknown_rate": 0.0234375,
+        "unknown_delta": [
+          -0.1123046875,
+          -0.150390625,
+          -0.0771484375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/own_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "team_s10": {
+      "c>0": {
+        "known": 1508,
+        "unknown": 28,
+        "known_help_count": 847,
+        "p_help_among_known": 0.5616710875331565,
+        "unknown_rate": 0.018229166666666668,
+        "unknown_delta": [
+          -0.11816406249999999,
+          -0.138671875,
+          -0.09928385416666666
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 501,
+        "unknown": 11,
+        "known_help_count": 297,
+        "p_help_among_known": 0.592814371257485,
+        "unknown_rate": 0.021484375,
+        "unknown_delta": [
+          -0.1123046875,
+          -0.1396484375,
+          -0.0859375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 505,
+        "unknown": 7,
+        "known_help_count": 279,
+        "p_help_among_known": 0.5524752475247525,
+        "unknown_rate": 0.013671875,
+        "unknown_delta": [
+          -0.1259765625,
+          -0.1572265625,
+          -0.095703125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 502,
+        "unknown": 10,
+        "known_help_count": 271,
+        "p_help_among_known": 0.5398406374501992,
+        "unknown_rate": 0.01953125,
+        "unknown_delta": [
+          -0.1162109375,
+          -0.150390625,
+          -0.0859375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "team_s11": {
+      "c>0": {
+        "known": 1441,
+        "unknown": 95,
+        "known_help_count": 785,
+        "p_help_among_known": 0.5447605829285218,
+        "unknown_rate": 0.061848958333333336,
+        "unknown_delta": [
+          -0.07454427083333331,
+          -0.09830729166666666,
+          -0.053059895833333336
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 485,
+        "unknown": 27,
+        "known_help_count": 297,
+        "p_help_among_known": 0.6123711340206186,
+        "unknown_rate": 0.052734375,
+        "unknown_delta": [
+          -0.0810546875,
+          -0.1123046875,
+          -0.0498046875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 481,
+        "unknown": 31,
+        "known_help_count": 256,
+        "p_help_among_known": 0.5322245322245323,
+        "unknown_rate": 0.060546875,
+        "unknown_delta": [
+          -0.0791015625,
+          -0.1123046875,
+          -0.0478515625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 475,
+        "unknown": 37,
+        "known_help_count": 232,
+        "p_help_among_known": 0.4884210526315789,
+        "unknown_rate": 0.072265625,
+        "unknown_delta": [
+          -0.0634765625,
+          -0.1015625,
+          -0.029296875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "team_s12": {
+      "c>0": {
+        "known": 1506,
+        "unknown": 30,
+        "known_help_count": 1289,
+        "p_help_among_known": 0.8559096945551129,
+        "unknown_rate": 0.01953125,
+        "unknown_delta": [
+          -0.11686197916666666,
+          -0.13899739583333334,
+          -0.095703125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 501,
+        "unknown": 11,
+        "known_help_count": 441,
+        "p_help_among_known": 0.8802395209580839,
+        "unknown_rate": 0.021484375,
+        "unknown_delta": [
+          -0.1123046875,
+          -0.140625,
+          -0.0830078125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 500,
+        "unknown": 12,
+        "known_help_count": 427,
+        "p_help_among_known": 0.854,
+        "unknown_rate": 0.0234375,
+        "unknown_delta": [
+          -0.1162109375,
+          -0.1474609375,
+          -0.087890625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 505,
+        "unknown": 7,
+        "known_help_count": 421,
+        "p_help_among_known": 0.8336633663366336,
+        "unknown_rate": 0.013671875,
+        "unknown_delta": [
+          -0.1220703125,
+          -0.1591796875,
+          -0.0888671875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_A/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/gemma9b/confirm_B/base_b_H.jsonl.gz"
+        ]
+      }
+    }
+  },
+  "Qwen sealed descriptive": {
+    "base": {
+      "c>0": {
+        "known": 1494,
+        "unknown": 42,
+        "known_help_count": 529,
+        "p_help_among_known": 0.35408299866131193,
+        "unknown_rate": 0.02734375,
+        "unknown_delta": [
+          0.005208333333333332,
+          0.0013020833333333322,
+          0.009114583333333332
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 502,
+        "unknown": 10,
+        "known_help_count": 194,
+        "p_help_among_known": 0.38645418326693226,
+        "unknown_rate": 0.01953125,
+        "unknown_delta": [
+          0.0068359375,
+          0.0,
+          0.013671875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 490,
+        "unknown": 22,
+        "known_help_count": 139,
+        "p_help_among_known": 0.2836734693877551,
+        "unknown_rate": 0.04296875,
+        "unknown_delta": [
+          0.01171875,
+          0.0048828125,
+          0.01953125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 502,
+        "unknown": 10,
+        "known_help_count": 196,
+        "p_help_among_known": 0.3904382470119522,
+        "unknown_rate": 0.01953125,
+        "unknown_delta": [
+          -0.0029296875,
+          -0.01171875,
+          0.0048828125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "base_b": {
+      "c>0": {
+        "known": 1510,
+        "unknown": 26,
+        "known_help_count": 540,
+        "p_help_among_known": 0.3576158940397351,
+        "unknown_rate": 0.016927083333333332,
+        "unknown_delta": [
+          -0.005208333333333336,
+          -0.009114583333333332,
+          -0.0013020833333333322
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 509,
+        "unknown": 3,
+        "known_help_count": 198,
+        "p_help_among_known": 0.3889980353634578,
+        "unknown_rate": 0.005859375,
+        "unknown_delta": [
+          -0.0068359375,
+          -0.013671875,
+          0.0
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 502,
+        "unknown": 10,
+        "known_help_count": 145,
+        "p_help_among_known": 0.28884462151394424,
+        "unknown_rate": 0.01953125,
+        "unknown_delta": [
+          -0.01171875,
+          -0.01953125,
+          -0.0048828125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 499,
+        "unknown": 13,
+        "known_help_count": 197,
+        "p_help_among_known": 0.39478957915831664,
+        "unknown_rate": 0.025390625,
+        "unknown_delta": [
+          0.0029296875,
+          -0.0048828125,
+          0.01171875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "h100_team_s10": {
+      "c>0": {
+        "known": 1520,
+        "unknown": 16,
+        "known_help_count": 778,
+        "p_help_among_known": 0.5118421052631579,
+        "unknown_rate": 0.010416666666666666,
+        "unknown_delta": [
+          -0.011718750000000002,
+          -0.0224609375,
+          0.0
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 510,
+        "unknown": 2,
+        "known_help_count": 286,
+        "p_help_among_known": 0.5607843137254902,
+        "unknown_rate": 0.00390625,
+        "unknown_delta": [
+          -0.0087890625,
+          -0.0166015625,
+          -0.0009765625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 507,
+        "unknown": 5,
+        "known_help_count": 224,
+        "p_help_among_known": 0.4418145956607495,
+        "unknown_rate": 0.009765625,
+        "unknown_delta": [
+          -0.021484375,
+          -0.0419921875,
+          -0.00390625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 503,
+        "unknown": 9,
+        "known_help_count": 268,
+        "p_help_among_known": 0.532803180914513,
+        "unknown_rate": 0.017578125,
+        "unknown_delta": [
+          -0.0048828125,
+          -0.0283203125,
+          0.0283203125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s10_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "h100_team_s11": {
+      "c>0": {
+        "known": 1531,
+        "unknown": 5,
+        "known_help_count": 969,
+        "p_help_among_known": 0.6329196603527106,
+        "unknown_rate": 0.0032552083333333335,
+        "unknown_delta": [
+          -0.018880208333333336,
+          -0.02734375,
+          -0.011067708333333332
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 508,
+        "unknown": 4,
+        "known_help_count": 348,
+        "p_help_among_known": 0.6850393700787402,
+        "unknown_rate": 0.0078125,
+        "unknown_delta": [
+          -0.0048828125,
+          -0.013671875,
+          0.005859375
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 512,
+        "unknown": 0,
+        "known_help_count": 312,
+        "p_help_among_known": 0.609375,
+        "unknown_rate": 0.0,
+        "unknown_delta": [
+          -0.03125,
+          -0.05078125,
+          -0.015625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 511,
+        "unknown": 1,
+        "known_help_count": 309,
+        "p_help_among_known": 0.6046966731898239,
+        "unknown_rate": 0.001953125,
+        "unknown_delta": [
+          -0.0205078125,
+          -0.0361328125,
+          -0.0078125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s11_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      }
+    },
+    "h100_team_s12": {
+      "c>0": {
+        "known": 1529,
+        "unknown": 7,
+        "known_help_count": 1070,
+        "p_help_among_known": 0.6998037933289731,
+        "unknown_rate": 0.004557291666666667,
+        "unknown_delta": [
+          -0.017578125,
+          -0.025390625,
+          -0.0107421875
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "2": {
+        "known": 508,
+        "unknown": 4,
+        "known_help_count": 377,
+        "p_help_among_known": 0.7421259842519685,
+        "unknown_rate": 0.0078125,
+        "unknown_delta": [
+          -0.0048828125,
+          -0.0126953125,
+          0.00390625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "6": {
+        "known": 512,
+        "unknown": 0,
+        "known_help_count": 341,
+        "p_help_among_known": 0.666015625,
+        "unknown_rate": 0.0,
+        "unknown_delta": [
+          -0.03125,
+          -0.05078125,
+          -0.015625
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      },
+      "12": {
+        "known": 509,
+        "unknown": 3,
+        "known_help_count": 352,
+        "p_help_among_known": 0.6915520628683693,
+        "unknown_rate": 0.005859375,
+        "unknown_delta": [
+          -0.0166015625,
+          -0.03125,
+          -0.0048828125
+        ],
+        "source": "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/h100_team_s12_H.jsonl.gz",
+        "reference_sources": [
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_H.jsonl.gz",
+          "/data/fd/zhangrunzhe/h100_results/qwen8b/p1_reference_20261023/base_b_H.jsonl.gz"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "commit": "725737be6cd33e06f3180055e710a55ef222d9bd",
+  "main_commit": "e97048de064ae16550583a6f7dbed8de67bfbf50",
+  "source_sha256": {
+    "train/grpo.py": "e5bbd3bb0fe2f2f8c93e2638b19589487bd00f0e57c96d47b5f32dde9c38b677",
+    "ops/h200/env.sh": "865cf849a54783eedf75c6160c2c919f2d16a8d35e901cc7bd3c6164710c4273",
+    "ops/h200/plan_jobs.py": "61229bed267c566ad3ae647817f61bb994394ca33fbbde32bc444e6c224cd1e1",
+    "ops/h200/train_lora.sh": "536198c5fa27aec1e015afa520fd89a0d722d6d0fb22c5c3afd81c0802f2e2dc",
+    "ops/rl_window.py": "66e5cfb802ccdd049bc8a424c54df9f03cbe8faf0c49cbdf0eb195ba6612fb32",
+    "eval/dose_eval.py": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2",
+    "eval/confirm_eval.py": "f64007dd17ef6250c16b46bc4dad4f879f013ddb9a5e99a43e3f734d7a565767",
+    "analysis/h200_gates.py": "b6d6ba5718af58614cf93f716fd7a195267f42a655ac2e17eff7608a19cf103c"
+  },
+  "operational_script_sha256": {
+    "supplement_readout.py": "6056e31ac660ddd4666aef3e1f0bd48f5e2cb68626056d7c1c4346ca8339771a",
+    "finish_pipeline.py": "0cc43f269c243908b38e5b70d77e60b71e3d43756758883d94a204c7d306db68",
+    "start_smoke.py": "31057bc4b4ad74b808719760626a7bac76b1e91d7be1b6457a9b747afeac04bc",
+    "after_smoke.py": "76d21be2b5bb24e0b6f3a47fd96abfde6e4ab04c5eac484c97a06a6af9edb340",
+    "status.py": "d9ffc5d2da94e3efcbee867efd879f06c9915f90a340681eb53ae2e722490fe1",
+    "check_attention_cpu.py": "8fcbda0c444e44c538d4618e92009ae88ee9e8afa1c22c91d844b4eadc508de9",
+    "package_result.py": "26b5526df18cf52bf48e419c46c66cc85d5b807e646276722a3e0956757697d6",
+    "start_p1.py": "8a246016148c0983f3768d31ed9434c63872b3f418a15de51fef4bb60b451f35"
+  }
+}

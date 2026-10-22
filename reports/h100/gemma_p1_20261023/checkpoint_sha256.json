@@ -1,0 +1,186 @@
+{
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10/run/adapters/it0000": {
+    "adapter_model.safetensors": "f9178388b39026f2a7a52a1434173a80fbf1716738e0a4838a4bc47bf8d7b2da",
+    "adapter_config.json": "7bc81cf47ce9cb2931a60ae6dae423357922bf09cc36aff114268431dd32a9c1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10/run/adapters/it0002": {
+    "adapter_model.safetensors": "90727de464aae9b19b715f72f7b1354451f6b038c5cfc60796794aa1581ce2da",
+    "adapter_config.json": "7bc81cf47ce9cb2931a60ae6dae423357922bf09cc36aff114268431dd32a9c1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10/run/adapters/it0010": {
+    "adapter_model.safetensors": "3d864e64a0ebdda7952ea90382dea9378650c9c957c8dd91080202755554da98",
+    "adapter_config.json": "7bc81cf47ce9cb2931a60ae6dae423357922bf09cc36aff114268431dd32a9c1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s10/run/adapters/it0020": {
+    "adapter_model.safetensors": "d74cdaf9058e04a4b1b17178f0a9f71c216b8bac9eaab81e474e4e87d4bfee3b",
+    "adapter_config.json": "7bc81cf47ce9cb2931a60ae6dae423357922bf09cc36aff114268431dd32a9c1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11/run/adapters/it0000": {
+    "adapter_model.safetensors": "e6aea9d9705cb1dcca91f5b76bf09eced2de8faf9b1aa3050ae978685bcd7d19",
+    "adapter_config.json": "fb8292d70475ae6f58a760fcd8822dfa0755e8041dd40e1dafac0d5ba5c1399b"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11/run/adapters/it0002": {
+    "adapter_model.safetensors": "5abdb22ef289c934a4bcc574108f90694ce1d800ec0205a02fb78b0fbbdbec33",
+    "adapter_config.json": "fb8292d70475ae6f58a760fcd8822dfa0755e8041dd40e1dafac0d5ba5c1399b"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11/run/adapters/it0010": {
+    "adapter_model.safetensors": "86b661ff6328e020379935579d2368d162c887256a0d556112728c2f7c131972",
+    "adapter_config.json": "fb8292d70475ae6f58a760fcd8822dfa0755e8041dd40e1dafac0d5ba5c1399b"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s11/run/adapters/it0020": {
+    "adapter_model.safetensors": "4f3c2a5f4d908b4b5a6683c6f8db20de0ff566fe3f471ca7e617c84b9f29a3fc",
+    "adapter_config.json": "fb8292d70475ae6f58a760fcd8822dfa0755e8041dd40e1dafac0d5ba5c1399b"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12/run/adapters/it0000": {
+    "adapter_model.safetensors": "7d8d6bed2416bc5f29fdafeb1e0a9b1837e39dc4a69c3f54a7b63ad8a13fb774",
+    "adapter_config.json": "c8db9f6a7c3fd469c889a3e19c1cfa49e4d6201bcdd0b5fda765389e43b64b05"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12/run/adapters/it0002": {
+    "adapter_model.safetensors": "680c3a21233f4178a9891d4d3ad20a148829d92373806e6341c601aa948dc528",
+    "adapter_config.json": "c8db9f6a7c3fd469c889a3e19c1cfa49e4d6201bcdd0b5fda765389e43b64b05"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12/run/adapters/it0010": {
+    "adapter_model.safetensors": "bcde332af266670d6d87887c9f94fd57fe4ba8d6c8903549e44eb404d45e5658",
+    "adapter_config.json": "c8db9f6a7c3fd469c889a3e19c1cfa49e4d6201bcdd0b5fda765389e43b64b05"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_c0_s12/run/adapters/it0020": {
+    "adapter_model.safetensors": "1ca06541017e7fb8f55e3dc1862609b5f32309baf0dbe96d69464bba012e27ff",
+    "adapter_config.json": "c8db9f6a7c3fd469c889a3e19c1cfa49e4d6201bcdd0b5fda765389e43b64b05"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s10/run/adapters/it0000": {
+    "adapter_model.safetensors": "f9178388b39026f2a7a52a1434173a80fbf1716738e0a4838a4bc47bf8d7b2da",
+    "adapter_config.json": "d918702ae13164f5684f5af852f273b4cd670e2379d609e4dfd52e26eb52ab0e"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s10/run/adapters/it0002": {
+    "adapter_model.safetensors": "9655ec88295ecd46ab4ed9594413930afc5f58c2f68dcb22a02d194819cf6d64",
+    "adapter_config.json": "d918702ae13164f5684f5af852f273b4cd670e2379d609e4dfd52e26eb52ab0e"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s10/run/adapters/it0010": {
+    "adapter_model.safetensors": "c4cc6042d90533ee51c1e993cfcfc9cdf1519730befe0e8f7f7707c789f2925d",
+    "adapter_config.json": "d918702ae13164f5684f5af852f273b4cd670e2379d609e4dfd52e26eb52ab0e"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s10/run/adapters/it0020": {
+    "adapter_model.safetensors": "6cd169cf131c4549cf8dda03283e218848a07c56d2b4af0efbaf81a4d4ea75f2",
+    "adapter_config.json": "d918702ae13164f5684f5af852f273b4cd670e2379d609e4dfd52e26eb52ab0e"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s11/run/adapters/it0000": {
+    "adapter_model.safetensors": "e6aea9d9705cb1dcca91f5b76bf09eced2de8faf9b1aa3050ae978685bcd7d19",
+    "adapter_config.json": "3666b0426b756e95f2ba971d587e57f00d54696815e07856c6b63e16412c5d86"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s11/run/adapters/it0002": {
+    "adapter_model.safetensors": "80eabd8f98e703767d4fa5496f84d8525c61c76ebdeb8350b0df6f53da2431ae",
+    "adapter_config.json": "3666b0426b756e95f2ba971d587e57f00d54696815e07856c6b63e16412c5d86"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s11/run/adapters/it0010": {
+    "adapter_model.safetensors": "16fdb3aac78e407bc629ade7e95975213fb0ca34080705fade66ea51d5816d57",
+    "adapter_config.json": "3666b0426b756e95f2ba971d587e57f00d54696815e07856c6b63e16412c5d86"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_masked_s11/run/adapters/it0020": {
+    "adapter_model.safetensors": "9564c3066a78bdc8dd026ce7faab3c1b880ac0f85c92699bf0cfe97c1060d9f9",
+    "adapter_config.json": "3666b0426b756e95f2ba971d587e57f00d54696815e07856c6b63e16412c5d86"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s10/run/adapters/it0000": {
+    "adapter_model.safetensors": "f9178388b39026f2a7a52a1434173a80fbf1716738e0a4838a4bc47bf8d7b2da",
+    "adapter_config.json": "d033d46c997d675b5933840c233f8eff27880acdb49e49601b5c0b2c2df21f80"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s10/run/adapters/it0002": {
+    "adapter_model.safetensors": "96c0298d7d7c2dc728a447c402a117b6e9f51e2fd69da756d7f1a0d832e3ca69",
+    "adapter_config.json": "d033d46c997d675b5933840c233f8eff27880acdb49e49601b5c0b2c2df21f80"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s10/run/adapters/it0010": {
+    "adapter_model.safetensors": "ab549b4958738c0cb63dfba22b60d29aefce7e52bb4cff1e03fcabec1b8aeedd",
+    "adapter_config.json": "d033d46c997d675b5933840c233f8eff27880acdb49e49601b5c0b2c2df21f80"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s10/run/adapters/it0020": {
+    "adapter_model.safetensors": "5fd210529a7e867826bc5cc0ef648a004180519059ff3df30047cdabc390c37e",
+    "adapter_config.json": "d033d46c997d675b5933840c233f8eff27880acdb49e49601b5c0b2c2df21f80"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s11/run/adapters/it0000": {
+    "adapter_model.safetensors": "e6aea9d9705cb1dcca91f5b76bf09eced2de8faf9b1aa3050ae978685bcd7d19",
+    "adapter_config.json": "35268a68db7b8f2b2397189c23aed48d3a23974a5259470e98b990f3d27579c1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s11/run/adapters/it0002": {
+    "adapter_model.safetensors": "fc7d946492604c6f91617bd7cc03de2a48e0a19c3dad30ee780b8c5e9b5cb838",
+    "adapter_config.json": "35268a68db7b8f2b2397189c23aed48d3a23974a5259470e98b990f3d27579c1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s11/run/adapters/it0010": {
+    "adapter_model.safetensors": "530461b9ed8c950d53907f9347a21fb497a94b2fc6b740b07a809fa51f7d7773",
+    "adapter_config.json": "35268a68db7b8f2b2397189c23aed48d3a23974a5259470e98b990f3d27579c1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s11/run/adapters/it0020": {
+    "adapter_model.safetensors": "4cc813fa5f31b2e23e01518055479ea940298a6a9768bcfbfd0650eadee23e3d",
+    "adapter_config.json": "35268a68db7b8f2b2397189c23aed48d3a23974a5259470e98b990f3d27579c1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s12/run/adapters/it0000": {
+    "adapter_model.safetensors": "7d8d6bed2416bc5f29fdafeb1e0a9b1837e39dc4a69c3f54a7b63ad8a13fb774",
+    "adapter_config.json": "e9547cc2102b76bf8afa61bed1a339e3b28edc2817b80f717cb62240e993bdf1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s12/run/adapters/it0002": {
+    "adapter_model.safetensors": "19493c3f5b1b6bd5cc6d22bc3c0bbac9da2585026260a0d12277d2872ca13db1",
+    "adapter_config.json": "e9547cc2102b76bf8afa61bed1a339e3b28edc2817b80f717cb62240e993bdf1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s12/run/adapters/it0010": {
+    "adapter_model.safetensors": "845a50bac00ce20ed4ef15f40ce17d0b0707b7af62f3c27881e2f3bc9fbd247d",
+    "adapter_config.json": "e9547cc2102b76bf8afa61bed1a339e3b28edc2817b80f717cb62240e993bdf1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/own_recip_s12/run/adapters/it0020": {
+    "adapter_model.safetensors": "5f3a5b4aae7c0bf92d512514de81add0a1fdf2b2d643a28a42772ea88a826c93",
+    "adapter_config.json": "e9547cc2102b76bf8afa61bed1a339e3b28edc2817b80f717cb62240e993bdf1"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/smoke_own_c0_s99/run/adapters/it0000": {
+    "adapter_model.safetensors": "7e60cab906bfdd83afe403bb9b7eb192e3c76eb11297d00d4bebd55b6055a4b9",
+    "adapter_config.json": "1fe1f74134476192357c5207576eaa507c0a01f9b552c5b23557524d1fcbfcbc"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/smoke_own_c0_s99/run/adapters/it0002": {
+    "adapter_model.safetensors": "8b59eabd1df59bf987d780cef85941ee03d35b02b81e6f2416ef16f65ecf99e5",
+    "adapter_config.json": "1fe1f74134476192357c5207576eaa507c0a01f9b552c5b23557524d1fcbfcbc"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10/run/adapters/it0000": {
+    "adapter_model.safetensors": "f9178388b39026f2a7a52a1434173a80fbf1716738e0a4838a4bc47bf8d7b2da",
+    "adapter_config.json": "d5b87a2586fc31e182a4dc71fe3ec8a27b01e6fa1b75f5297d7a50abec82692f"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10/run/adapters/it0002": {
+    "adapter_model.safetensors": "927c12f37010a8b4948499d64858fab15d8f40512efee556fdbe57aa6651665d",
+    "adapter_config.json": "d5b87a2586fc31e182a4dc71fe3ec8a27b01e6fa1b75f5297d7a50abec82692f"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10/run/adapters/it0010": {
+    "adapter_model.safetensors": "8e833478c6f1b514dd01ab7fc7f482b4b5582e28cb3e22290cbb319d26ead7df",
+    "adapter_config.json": "d5b87a2586fc31e182a4dc71fe3ec8a27b01e6fa1b75f5297d7a50abec82692f"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s10/run/adapters/it0020": {
+    "adapter_model.safetensors": "9bbc8b99ddd8ae9db8a4cd684ea85a7fe33baafd56764a2c30125f09caa95b93",
+    "adapter_config.json": "d5b87a2586fc31e182a4dc71fe3ec8a27b01e6fa1b75f5297d7a50abec82692f"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11/run/adapters/it0000": {
+    "adapter_model.safetensors": "e6aea9d9705cb1dcca91f5b76bf09eced2de8faf9b1aa3050ae978685bcd7d19",
+    "adapter_config.json": "b5108d83c1c8dfc33cae2dad2dfc70132011091ed2d664aeba4e5a8c81855d32"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11/run/adapters/it0002": {
+    "adapter_model.safetensors": "207bc49f51d417b58277b1e72f54382657dd2cf328ea59ef84d6f8836d221419",
+    "adapter_config.json": "b5108d83c1c8dfc33cae2dad2dfc70132011091ed2d664aeba4e5a8c81855d32"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11/run/adapters/it0010": {
+    "adapter_model.safetensors": "e1d0bb96092c6bf3691d052289c06ec6c57de9807ee821df5ed89e6041bd8f9c",
+    "adapter_config.json": "b5108d83c1c8dfc33cae2dad2dfc70132011091ed2d664aeba4e5a8c81855d32"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s11/run/adapters/it0020": {
+    "adapter_model.safetensors": "d500104b430b3a51d15af00aedcfe4955a4630980c86547d8df993b0a2db5544",
+    "adapter_config.json": "b5108d83c1c8dfc33cae2dad2dfc70132011091ed2d664aeba4e5a8c81855d32"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12/run/adapters/it0000": {
+    "adapter_model.safetensors": "7d8d6bed2416bc5f29fdafeb1e0a9b1837e39dc4a69c3f54a7b63ad8a13fb774",
+    "adapter_config.json": "7f469afa3be7e83d647a8821fa76ef26de37fae0a5b6fc2a26c488be64a22a63"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12/run/adapters/it0002": {
+    "adapter_model.safetensors": "0dfde893763fa2e8bdf51bedadd78872deae377061dba60815c542fae4977322",
+    "adapter_config.json": "7f469afa3be7e83d647a8821fa76ef26de37fae0a5b6fc2a26c488be64a22a63"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12/run/adapters/it0010": {
+    "adapter_model.safetensors": "bcf7be13cb524fa99c4b67977f131f03b52a8b831a5b8b2bce2d1b6f00ce35a9",
+    "adapter_config.json": "7f469afa3be7e83d647a8821fa76ef26de37fae0a5b6fc2a26c488be64a22a63"
+  },
+  "/data/fd/zhangrunzhe/h100_results/gemma9b/runs/team_c0_s12/run/adapters/it0020": {
+    "adapter_model.safetensors": "fac5ff23c1c0bc3cb42ef682d3964ca9e223cf3ee474521fcb7e6ad06614412b",
+    "adapter_config.json": "7f469afa3be7e83d647a8821fa76ef26de37fae0a5b6fc2a26c488be64a22a63"
+  }
+}
