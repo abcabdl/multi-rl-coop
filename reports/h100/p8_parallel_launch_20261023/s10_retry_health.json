@@ -1,0 +1,36 @@
+{
+  "iterations": 20,
+  "last_five": [
+    {
+      "iteration": 16,
+      "format_rate": 1.0,
+      "sampler_logprob_abs_mean": 0.010229029248066563,
+      "tis_mean_weight": 0.9996162836053437
+    },
+    {
+      "iteration": 17,
+      "format_rate": 1.0,
+      "sampler_logprob_abs_mean": 0.010725920321795316,
+      "tis_mean_weight": 1.000261619203552
+    },
+    {
+      "iteration": 18,
+      "format_rate": 1.0,
+      "sampler_logprob_abs_mean": 0.009958460687492312,
+      "tis_mean_weight": 0.9997089837570428
+    },
+    {
+      "iteration": 19,
+      "format_rate": 1.0,
+      "sampler_logprob_abs_mean": 0.009678289125417214,
+      "tis_mean_weight": 0.9995544403959196
+    },
+    {
+      "iteration": 20,
+      "format_rate": 1.0,
+      "sampler_logprob_abs_mean": 0.008811279853436006,
+      "tis_mean_weight": 1.0000564838204744
+    }
+  ],
+  "registered_format_health": true
+}

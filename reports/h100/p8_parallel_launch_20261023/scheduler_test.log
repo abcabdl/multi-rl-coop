@@ -1,0 +1,7 @@
+2026-10-23T07:05:51Z a start on gpus 0,1 port 21000
+2026-10-23T07:05:51Z b start on gpus 2,3 port 21010
+2026-10-23T07:05:51Z a exit 0 (gpus 0,1)
+2026-10-23T07:05:51Z b exit 0 (gpus 2,3)
+2026-10-23T07:05:51Z c start on gpus  port 21020
+2026-10-23T07:05:51Z c exit 0 (gpus )
+2026-10-23T07:05:51Z queue finished; failed/skipped: none

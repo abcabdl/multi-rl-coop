@@ -1,0 +1,8 @@
+{
+  "finished_utc": "2026-10-23T07:06:03.116047+00:00",
+  "pid": 1787616,
+  "raw_wait_status": 0,
+  "exit_code": 0,
+  "job": "p3_retry_s10",
+  "no_training_interrupted": true
+}

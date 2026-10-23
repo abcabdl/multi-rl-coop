@@ -1,0 +1,11 @@
+
+2026-10-23T05:28:17.653580+00:00 recovery phase P3
+2026-10-23T05:28:17Z p3_gate_dev start on gpus 0,1 port 25020
+2026-10-23T05:47:47Z p3_gate_dev exit 0 (gpus 0,1)
+2026-10-23T05:47:47Z p3_ladder start on gpus  port 25030
+2026-10-23T05:47:57Z p3_ladder exit 0 (gpus )
+2026-10-23T05:47:57Z p3_retry_s10 start on gpus 0,1 port 25040
+2026-10-23T07:06:03.116909+00:00 p3_retry_s10 adopted actual exit 0 (gpus 0,1)
+2026-10-23T07:06:03.116920+00:00 parallel queue start, initially GPUs 4,5,6,7,0,1
+2026-10-23T07:06:03Z p3_full_s11 start on gpus 4,5 port 25050
+2026-10-23T07:06:03Z p3_full_s12 start on gpus 6,7 port 25060
