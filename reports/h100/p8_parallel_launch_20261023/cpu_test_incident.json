@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-10-23T07:11:17.590038+00:00",
+  "type": "CPU scheduler test incident",
+  "cause": "A PATH mock of nvidia-smi recursively interacted with the container Bash startup hook. The later passing scheduler test used an in-process subprocess fixture and no PATH mock.",
+  "isolated_test_process_group": 1865327,
+  "active_test_processes_after_stop": 0,
+  "last_observed_container_zombies": 202375,
+  "sample_zombie_still_present": true,
+  "recovery": "Stopped and killed the isolated CPU test process group; sent SIGCHLD to container init. No training or evaluation processes were terminated.",
+  "remaining_limitation": "Exited processes adopted by PID 1 still require reaping by the container supervisor; no container restart or process injection performed.",
+  "training_services_health": {
+    "25050": 200,
+    "25060": 200
+  },
+  "experiment_commands_changed": false
+}

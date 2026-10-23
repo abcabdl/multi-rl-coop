@@ -52,7 +52,7 @@ def package(decisions):
  def copy(path,name=None):
   dest=out/(name or path.name);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(path,dest)
  for name in ['initial_provenance.json','execution_adaptations.json','recovery.json','parallel_launch.json',
-              'parallel_handoff_receipt.json','gpu_expansion.json','jobs.json','launch.json','queue.log',
+              'parallel_handoff_receipt.json','gpu_expansion.json','cpu_test_incident.json','jobs.json','launch.json','queue.log',
               'queue_result.json','local_adaptations.patch','bounds_summary.json','bounds_published.json',
               'p2_smoke_gate.json','descriptive_decisions.json']:
   p=RUN/name
