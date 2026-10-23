@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "total_jobs": 21,
+  "changed_job_metadata": [
+    "p2_smoke"
+  ],
+  "all_commands_and_gpu_counts_identical": true,
+  "p2_training_smoke_gates_preserved": true
+}

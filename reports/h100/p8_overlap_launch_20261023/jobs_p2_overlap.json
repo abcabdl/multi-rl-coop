@@ -1,0 +1,100 @@
+[
+  {
+    "name": "p23_precheck",
+    "gpus": 0,
+    "cmd": "test -f /data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020/adapter_model.safetensors && test -f /data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020/adapter_model.safetensors && test -f /data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020/adapter_model.safetensors && test -f /data/fd/zhangrunzhe/h100_results/qwen32b/audit/sigma.json",
+    "after": []
+  },
+  {
+    "name": "p2_smoke",
+    "gpus": 4,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen32b team_c0 99 2 /data/fd/zhangrunzhe/h100_results/qwen32b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/qwen32b/runs/smoke_team_c0_s99 && /data/fd/zhangrunzhe/.venv/bin/python /workspace/fudan/zhangrunzhe/p8_20261023/check_32b_smoke.py",
+    "after": [
+      "p23_precheck"
+    ]
+  },
+  {
+    "name": "p2_team_c0_s10",
+    "gpus": 4,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen32b team_c0 10 20 /data/fd/zhangrunzhe/h100_results/qwen32b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s10",
+    "after": [
+      "p2_smoke"
+    ]
+  },
+  {
+    "name": "p2_own_recip_s10",
+    "gpus": 4,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen32b own_recip 10 20 /data/fd/zhangrunzhe/h100_results/qwen32b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/qwen32b/runs/own_recip_s10",
+    "after": [
+      "p2_smoke"
+    ]
+  },
+  {
+    "name": "p2_own_c0_s10",
+    "gpus": 4,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen32b own_c0 10 20 /data/fd/zhangrunzhe/h100_results/qwen32b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/qwen32b/runs/own_c0_s10",
+    "after": [
+      "p2_smoke"
+    ]
+  },
+  {
+    "name": "p2_team_c0_s11",
+    "gpus": 4,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen32b team_c0 11 20 /data/fd/zhangrunzhe/h100_results/qwen32b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s11",
+    "after": [
+      "p2_smoke"
+    ]
+  },
+  {
+    "name": "p2_team_c0_s12",
+    "gpus": 4,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_lora.sh qwen32b team_c0 12 20 /data/fd/zhangrunzhe/h100_results/qwen32b/audit/sigma.json /data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s12",
+    "after": [
+      "p2_smoke"
+    ]
+  },
+  {
+    "name": "p2_dev_A",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh qwen32b /data/fd/zhangrunzhe/h100_results/qwen32b/dev LHRSWDK base=BASE team_s10=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s10/checkpoints/it0020 team_s11=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s11/checkpoints/it0020 team_s12=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s12/checkpoints/it0020",
+    "after": [
+      "p2_team_c0_s10",
+      "p2_team_c0_s11",
+      "p2_team_c0_s12"
+    ]
+  },
+  {
+    "name": "p2_dev_B",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_dev.sh qwen32b /data/fd/zhangrunzhe/h100_results/qwen32b/dev LHRSWDK base_b=BASE own_s10=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/own_c0_s10/checkpoints/it0020 bal_s10=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/own_recip_s10/checkpoints/it0020",
+    "after": [
+      "p2_own_c0_s10",
+      "p2_own_recip_s10"
+    ]
+  },
+  {
+    "name": "p2_confirm_A",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_confirm.sh qwen32b /data/fd/zhangrunzhe/h100_results/qwen32b/confirm_A base=BASE team_s10=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s10/checkpoints/it0020 team_s11=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s11/checkpoints/it0020 team_s12=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/team_c0_s12/checkpoints/it0020",
+    "after": [
+      "p2_dev_A"
+    ]
+  },
+  {
+    "name": "p2_confirm_B",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_confirm.sh qwen32b /data/fd/zhangrunzhe/h100_results/qwen32b/confirm_B base_b=BASE own_s10=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/own_c0_s10/checkpoints/it0020 bal_s10=/data/fd/zhangrunzhe/h100_results/qwen32b/runs/own_recip_s10/checkpoints/it0020",
+    "after": [
+      "p2_dev_B"
+    ]
+  },
+  {
+    "name": "p2_readout",
+    "gpus": 0,
+    "cmd": "source ops/h200/env.sh && $PY -m analysis.h200_gates positive /data/fd/zhangrunzhe/h100_results/qwen32b/dev team_c0 20 base base_b team_s10 team_s11 team_s12; $PY -m analysis.h200_gates positive /data/fd/zhangrunzhe/h100_results/qwen32b/dev own_c0 20 base base_b own_s10; $PY -m analysis.h200_gates readout /data/fd/zhangrunzhe/h100_results/qwen32b/confirm_A /data/fd/zhangrunzhe/h100_results/qwen32b/confirm_B --out /data/fd/zhangrunzhe/h100_results/qwen32b/confirm_readout; $PY -m analysis.h_unknown_bounds /data/fd/zhangrunzhe/h100_results/qwen32b/confirm_A /data/fd/zhangrunzhe/h100_results/qwen32b/confirm_B --out /data/fd/zhangrunzhe/h100_results/qwen32b/confirm_readout",
+    "after": [
+      "p2_confirm_A",
+      "p2_confirm_B"
+    ]
+  }
+]

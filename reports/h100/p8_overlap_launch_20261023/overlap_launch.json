@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-10-23T07:22:53.180545+00:00",
+  "p3_live_children": [
+    {
+      "pid": 2040622,
+      "job": "p3_full_s11",
+      "gpus": [
+        4,
+        5
+      ]
+    },
+    {
+      "pid": 2040623,
+      "job": "p3_full_s12",
+      "gpus": [
+        6,
+        7
+      ]
+    }
+  ],
+  "p2_initial_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "p3_gpus": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "eventual_p2_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "user_authorization": "Maximize parallel use; user confirmed GPUs 0-3 are now free",
+  "scheduling_change": "Remove only the P3-readout scheduling prerequisite from P2 smoke. P2 smoke checks and all experiment commands, seeds, contracts, thresholds, and evaluation counts are unchanged.",
+  "cpu_scheduler_paused": 2040063,
+  "original_driver": 2038705,
+  "no_training_interrupted": true
+}

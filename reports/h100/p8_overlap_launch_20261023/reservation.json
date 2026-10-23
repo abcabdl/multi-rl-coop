@@ -1,0 +1,27 @@
+{
+  "project": "multi-rl-coop",
+  "updated_utc": "2026-10-23T07:22:53.180761+00:00",
+  "active_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "reserved_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "state": "P8 P2 smoke on 0-3 concurrent with unchanged P3 training on 4-7",
+  "run_plan": "/data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/jobs_overlap.json",
+  "note": "Latest user authorization: maximize parallel execution on all released GPUs. P2 smoke uses 0-3 while P3 uses 4-7."
+}
