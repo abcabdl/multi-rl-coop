@@ -1,0 +1,45 @@
+{
+  "started_utc": "2026-10-23T09:14:06.722926+00:00",
+  "previous_run": "/data/fd/H100_2_zhangrunzhe/h100_results/p8_recovery_20261023",
+  "data_root": "/data/fd/H100_2_zhangrunzhe",
+  "completed_jobs_adopted": [
+    "p23_precheck",
+    "p2_smoke",
+    "p3_full_s10",
+    "p3_full_s11",
+    "p3_full_s12",
+    "p3_gate_dev",
+    "p3_ladder",
+    "p3_retry_s10"
+  ],
+  "former_queue_exits": [
+    {
+      "pid": 2288260,
+      "raw_wait_status": 256,
+      "exit_code": 1
+    },
+    {
+      "pid": 2346043,
+      "raw_wait_status": 256,
+      "exit_code": 1
+    }
+  ],
+  "infrastructure_failure": "External live move of data/environment root broke installed paths and queue files",
+  "p2_resume": {
+    "checkpoint_iteration": 7,
+    "next_logical_iteration": 8,
+    "weights_and_optimizer_verified": true,
+    "archived_interrupted_round8": "/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/team_c0_s10/interrupted_storage_move_20261023/it0008.jsonl.gz",
+    "original_model_path_preserved_via_symlink": true
+  },
+  "p3_resume": {
+    "completed_base_endpoints_skipped": true,
+    "completed_lora_s10_L_reused": true,
+    "completed_L_sha256": "8ad1a9e43b5d4916a1877c8c2856419f09f41412b6c70ee12d9962bcb8ebe771",
+    "new_manifest": "manifest_storage_p3_dev.json"
+  },
+  "policy": "P2 serial on GPUs 0-3, P3 evaluation on 4,5 then release; never use 6,7",
+  "no_new_scientific_runs": true,
+  "no_contract_or_threshold_change": true,
+  "no_completed_evaluation_repeated": true
+}

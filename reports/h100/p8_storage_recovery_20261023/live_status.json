@@ -1,0 +1,72 @@
+{
+  "checked_utc": "2026-10-23T09:17:06.561887+00:00",
+  "services": {
+    "p2": {
+      "port": 28020,
+      "health": 200,
+      "models": [
+        "/data/fd/zhangrunzhe/models/qwen3-32b",
+        "team_c0-s10-it0007"
+      ]
+    },
+    "p3": {
+      "port": 29070,
+      "health": 200,
+      "models": [
+        "/data/fd/H100_2_zhangrunzhe/models/qwen3-8b-b968826",
+        "dose_lora_s10"
+      ]
+    }
+  },
+  "p2_resumed_adapter": "team_c0-s10-it0007",
+  "p2_successful_chat_requests": 658,
+  "completed_p3_files_unchanged": {
+    "base_R.jsonl.gz": "083b6e3218f95981341b33d480542fa7b02938de47260730a3593d2ee6f521f6",
+    "base_H.jsonl.gz": "3323d45e22c6d4df3d5b25cccfc725a1f089c2d8c1674d46ae597f577c4f7b5b",
+    "base_summary.json": "551f795ee5207aac70587aab929117703d18b9b49c8df8b00b97ca0705937798",
+    "base_b_W.jsonl.gz": "7f44ca859cd5bdce17b6366ee29b7598162ff59f7467b00ea5a2924b241fab04",
+    "base_b_K.jsonl.gz": "2e2e7189d3563499fd4ff2b313b981bc7d664637d98d0441e03cbefe3530b049",
+    "base_K.jsonl.gz": "521c594ef0e4da7506297ee561642ccdc5a043977a5477f980fe8befa2d0dacc",
+    "base_L.jsonl.gz": "d392441efaa836558a9afc6ba0fa4fc7f66edc3c46dfab94ccf5b71f34ff370f",
+    "manifest_p3_dev.json": "ba4233bedbb76472636bae3e7a5bdbbc429d5bcd39a47fdb858bbcf50403e626",
+    "base_S.jsonl.gz": "d46d8c708e122ba406562cc0fff13d4d853da7dbd335f54a266668291b8be0bb",
+    "base_b_D.jsonl.gz": "d0c1a186f58002baec01e36d5b97caf65d141a277665728e513477e278b21400",
+    "base_b_S.jsonl.gz": "fa296b9010a20e83caf1e4964bef6a0d7f4fe93334cda0811a964d24fca34b46",
+    "base_D.jsonl.gz": "e9cbde1e0efa9d083fef5b76a2de02b6aedd9459b7f4ea0c2e9c543ee75859ad",
+    "base_b_L.jsonl.gz": "a2e3a624997df10c51a5f49c3a9f3a9229741d0fcb333e2e48fed1326668b928",
+    "lora_s10_L.jsonl.gz": "8ad1a9e43b5d4916a1877c8c2856419f09f41412b6c70ee12d9962bcb8ebe771",
+    "base_b_R.jsonl.gz": "b82c76e2a5eccd3e7c01cffe087ebad30f615f0e6312d4444b5dd79e4a260ea1",
+    "base_b_H.jsonl.gz": "b52b00d940b4a4628e96855bd579a3efa11a1fdefe6b6877c40d2ee4b9ce46f1",
+    "base_b_summary.json": "1ae3f2ce4a59d675024652291be43152f8bb8ec516207506430a0bbb9a53fd8f",
+    "base_W.jsonl.gz": "82f2d467afc911df05c41746e3fe357aa6011467b0bbf1984c85247b2ff001b6"
+  },
+  "current_iteration_rows": 7,
+  "status": "Both queues running; logical round8 sampling resumed; no completed round8 update yet",
+  "reservation": {
+    "project": "multi-rl-coop",
+    "updated_utc": "2026-10-23T09:14:06.735262+00:00",
+    "active_gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "reserved_gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "released_gpus": [
+      6,
+      7
+    ],
+    "state": "Storage recovery: P2 serial 0-3; P3 evaluation 4,5 then release; never expand P2",
+    "run_plan": "/data/fd/H100_2_zhangrunzhe/h100_results/p8_storage_recovery_20261023/jobs.json",
+    "data_root": "/data/fd/H100_2_zhangrunzhe"
+  }
+}

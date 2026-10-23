@@ -1,0 +1,81 @@
+[
+  {
+    "name": "p23_precheck",
+    "gpus": 0,
+    "cmd": "test -f /data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020/adapter_model.safetensors && test -f /data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020/adapter_model.safetensors && test -f /data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020/adapter_model.safetensors && test -f /data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/audit/sigma.json",
+    "after": []
+  },
+  {
+    "name": "p3_full_s10",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && ops/h200/train_full.sh qwen8b team_c0 10 20 5e-6 6.54 /data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s10_lr5e-6",
+    "after": [
+      "p23_precheck"
+    ]
+  },
+  {
+    "name": "p3_gate_dev",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_full.sh qwen8b dev /data/fd/H100_2_zhangrunzhe/h100_results/fullft/gate_dev LHRSWDK base=BASE base_b=BASE full20=/data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s10_lr5e-6/checkpoints/it0020",
+    "after": [
+      "p3_full_s10"
+    ]
+  },
+  {
+    "name": "p3_ladder",
+    "gpus": 0,
+    "cmd": "source ops/h200/env.sh && $PY -m analysis.h200_gates positive /data/fd/H100_2_zhangrunzhe/h100_results/fullft/gate_dev team_c0 20 base base_b full20; $PY ops/h200/full_ladder.py /data/fd/H100_2_zhangrunzhe/h100_results/fullft /data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s10_lr5e-6 /data/fd/H100_2_zhangrunzhe/h100_results/fullft/gate_dev/positive_team_c0.json",
+    "after": [
+      "p3_gate_dev"
+    ]
+  },
+  {
+    "name": "p3_retry_s10",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && lr=$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\"); if [ \"$lr\" != 5e-6 ]; then ops/h200/train_full.sh qwen8b team_c0 10 20 $lr 6.54 /data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s10_lr$lr; fi",
+    "after": [
+      "p3_ladder"
+    ]
+  },
+  {
+    "name": "p3_full_s11",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && lr=$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\"); ops/h200/train_full.sh qwen8b team_c0 11 20 $lr 6.54 /data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s11_lr$lr",
+    "after": [
+      "p3_retry_s10"
+    ]
+  },
+  {
+    "name": "p3_full_s12",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && lr=$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\"); ops/h200/train_full.sh qwen8b team_c0 12 20 $lr 6.54 /data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s12_lr$lr",
+    "after": [
+      "p3_retry_s10"
+    ]
+  },
+  {
+    "name": "p3_dev",
+    "gpus": 2,
+    "cmd": "export DOSE_REUSE_EXISTING_L=1 JOB_NAME=storage_p3_dev; source ops/h200/env.sh && ops/h200/eval_full.sh qwen8b dev /data/fd/H100_2_zhangrunzhe/h100_results/fullft/dev LHRSWDK base=BASE base_b=BASE lora_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020 lora_s11=/data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020 lora_s12=/data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020 full_s10=/data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s10_lr$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\")/checkpoints/it0020 full_s11=/data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s11_lr$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\")/checkpoints/it0020 full_s12=/data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s12_lr$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\")/checkpoints/it0020",
+    "after": [
+      "p3_full_s11",
+      "p3_full_s12"
+    ]
+  },
+  {
+    "name": "p3_confirm",
+    "gpus": 2,
+    "cmd": "source ops/h200/env.sh && ops/h200/eval_full.sh qwen8b confirm /data/fd/H100_2_zhangrunzhe/h100_results/fullft/confirm - base=BASE base_b=BASE lora_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020 lora_s11=/data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020 lora_s12=/data/fd/H100_2_zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020 full_s10=/data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s10_lr$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\")/checkpoints/it0020 full_s11=/data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s11_lr$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\")/checkpoints/it0020 full_s12=/data/fd/H100_2_zhangrunzhe/h100_results/fullft/team_c0_s12_lr$($PY -c \"import json; r=json.load(open('/data/fd/H100_2_zhangrunzhe/h100_results/fullft/ladder.json'))['retry_lr']; print(r or '5e-6')\")/checkpoints/it0020",
+    "after": [
+      "p3_dev"
+    ]
+  },
+  {
+    "name": "p3_readout",
+    "gpus": 0,
+    "cmd": "source ops/h200/env.sh && $PY -m analysis.h200_gates readout /data/fd/H100_2_zhangrunzhe/h100_results/fullft/dev --out /data/fd/H100_2_zhangrunzhe/h100_results/fullft/dev_readout; $PY -m analysis.h200_gates readout /data/fd/H100_2_zhangrunzhe/h100_results/fullft/confirm --out /data/fd/H100_2_zhangrunzhe/h100_results/fullft/confirm_readout; $PY -m analysis.h_unknown_bounds /data/fd/H100_2_zhangrunzhe/h100_results/fullft/confirm --out /data/fd/H100_2_zhangrunzhe/h100_results/fullft/confirm_readout",
+    "after": [
+      "p3_confirm"
+    ]
+  }
+]

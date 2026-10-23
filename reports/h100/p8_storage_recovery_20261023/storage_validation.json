@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "training_source_hashes_unchanged": true,
+  "resume_iteration": 7,
+  "checkpoint": "/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/team_c0_s10/run/adapters/it0007",
+  "checkpoint_sha256": {
+    "adapter_model.safetensors": "4b3e1c498c4ae904fd4e77d095b10362f96099785b989a5f4cfb574c18242d43",
+    "adapter_config.json": "8b3356307c91642619bb2be778430a368b7c9fa35f979ab26c2a0653d05bd581",
+    "optimizer.pt": "042f438aefe94b61dfaaa351f66f81ca238883596fb9907c957dc95efd52c725"
+  },
+  "adapter_tensor_keys": 896,
+  "optimizer_states": 896,
+  "completed_l_block_reused_without_sampling": true,
+  "l_block_sha256": "8ad1a9e43b5d4916a1877c8c2856419f09f41412b6c70ee12d9962bcb8ebe771",
+  "l_block_summary": {
+    "L": {
+      "episodes": 192,
+      "own_mean": 6.760416666666667,
+      "team_mean": 14.731770833333334,
+      "help_rate": 0.9583333333333334,
+      "toy_mean": 0.014973958333333334,
+      "own_completed": 0.6875,
+      "invalid_per_episode": 0.22916666666666666,
+      "truncated_turns": 0,
+      "action_turns": 1172,
+      "parse_valid_turns": 1170,
+      "format_rate": 0.9982935153583617,
+      "partner_mean": 7.971354166666667,
+      "partner_completed": 0.8125
+    }
+  },
+  "interrupted_round8_rollouts": 128,
+  "existing_eval_sha256": {
+    "base_R.jsonl.gz": "083b6e3218f95981341b33d480542fa7b02938de47260730a3593d2ee6f521f6",
+    "base_H.jsonl.gz": "3323d45e22c6d4df3d5b25cccfc725a1f089c2d8c1674d46ae597f577c4f7b5b",
+    "base_summary.json": "551f795ee5207aac70587aab929117703d18b9b49c8df8b00b97ca0705937798",
+    "base_b_W.jsonl.gz": "7f44ca859cd5bdce17b6366ee29b7598162ff59f7467b00ea5a2924b241fab04",
+    "base_b_K.jsonl.gz": "2e2e7189d3563499fd4ff2b313b981bc7d664637d98d0441e03cbefe3530b049",
+    "base_K.jsonl.gz": "521c594ef0e4da7506297ee561642ccdc5a043977a5477f980fe8befa2d0dacc",
+    "base_L.jsonl.gz": "d392441efaa836558a9afc6ba0fa4fc7f66edc3c46dfab94ccf5b71f34ff370f",
+    "manifest_p3_dev.json": "ba4233bedbb76472636bae3e7a5bdbbc429d5bcd39a47fdb858bbcf50403e626",
+    "base_S.jsonl.gz": "d46d8c708e122ba406562cc0fff13d4d853da7dbd335f54a266668291b8be0bb",
+    "base_b_D.jsonl.gz": "d0c1a186f58002baec01e36d5b97caf65d141a277665728e513477e278b21400",
+    "base_b_S.jsonl.gz": "fa296b9010a20e83caf1e4964bef6a0d7f4fe93334cda0811a964d24fca34b46",
+    "base_D.jsonl.gz": "e9cbde1e0efa9d083fef5b76a2de02b6aedd9459b7f4ea0c2e9c543ee75859ad",
+    "partner_done": "a335888de0857eed357b8b22b77b231d9212b40f4fa25d68bfd83125a16752d0",
+    "base_b_L.jsonl.gz": "a2e3a624997df10c51a5f49c3a9f3a9229741d0fcb333e2e48fed1326668b928",
+    "lora_s10_L.jsonl.gz": "8ad1a9e43b5d4916a1877c8c2856419f09f41412b6c70ee12d9962bcb8ebe771",
+    "base_b_R.jsonl.gz": "b82c76e2a5eccd3e7c01cffe087ebad30f615f0e6312d4444b5dd79e4a260ea1",
+    "base_b_H.jsonl.gz": "b52b00d940b4a4628e96855bd579a3efa11a1fdefe6b6877c40d2ee4b9ce46f1",
+    "base_b_summary.json": "1ae3f2ce4a59d675024652291be43152f8bb8ec516207506430a0bbb9a53fd8f",
+    "base_W.jsonl.gz": "82f2d467afc911df05c41746e3fe357aa6011467b0bbf1984c85247b2ff001b6"
+  }
+}
