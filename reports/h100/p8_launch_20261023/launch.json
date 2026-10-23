@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-10-23T03:42:24.292344+00:00",
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "jobs": 21,
+  "source_patch_sha256": "5cfa992c480293f6813274b5c0a9e3f9f1c8bc40500458ed448677475be6c550",
+  "jobs_sha256": "0134b0041aeb5cab3261c47bc28bfb4da7c32163905ce885734d1fc93dace869",
+  "bounds_publication": {
+    "commit": "52077ed9d2c15ddb7b46146344a5eedb8f49453b",
+    "report": "reports/h100/p8_unknown_bounds_20261023",
+    "verified_utc": "2026-10-23T03:41:01.757488+00:00"
+  },
+  "p2_smoke_required": true
+}

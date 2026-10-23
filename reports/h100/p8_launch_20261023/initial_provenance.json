@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-10-23T03:36:20.451482+00:00",
+  "main_commit": "c40c948f4c7f5e157d94f35ede0f5993d1ab3110",
+  "execution_commit": "7859fd73c3d88553c9c33fa97f9854bb81046f36",
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "gpu_override_reason": "User latest instruction; 0-3 free and stopclock training/evaluation queues finished; 4-7 reserved and occupied by perssyco.",
+  "stopclock_queue_eval_finished": true,
+  "plan": "reports/P8_P2P3_SENSITIVITY_PLAN_20261023.md"
+}
