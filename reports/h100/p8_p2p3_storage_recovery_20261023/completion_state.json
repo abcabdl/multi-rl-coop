@@ -1,0 +1,32 @@
+{
+  "queue": {
+    "exit_code": 1,
+    "finished_utc": "2026-10-23T23:00:07.961301+00:00",
+    "execution": "Storage recovery; P2 serial 0-3 and P3 evaluation 4,5"
+  },
+  "failed_or_skipped": [
+    "p2_confirm_B.skipped",
+    "p2_dev_B.failed",
+    "p2_readout.skipped"
+  ],
+  "finished_utc": "2026-10-23T23:01:26.139590+00:00",
+  "reservation": {
+    "project": "multi-rl-coop",
+    "updated_utc": "2026-10-23T23:00:07.888560+00:00",
+    "active_gpus": [],
+    "reserved_gpus": [],
+    "released_gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "state": "Storage recovery: P2 serial 0-3; P3 evaluation 4,5 then release; never expand P2",
+    "run_plan": "/data/fd/H100_2_zhangrunzhe/h100_results/p8_storage_recovery_20261023/jobs.json",
+    "data_root": "/data/fd/H100_2_zhangrunzhe"
+  }
+}

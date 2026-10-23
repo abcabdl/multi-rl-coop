@@ -1,0 +1,28 @@
+2026-10-23T09:14:07Z p3_dev start on gpus 4,5 port 29070
+2026-10-23T09:14:07Z p2_team_c0_s10 start on gpus 0,1,2,3 port 28020
+2026-10-23T09:58:11Z p3_dev exit 0 (gpus 4,5)
+2026-10-23T09:58:12Z p3_confirm start on gpus 4,5 port 29080
+2026-10-23T10:43:21Z p3_confirm exit 0 (gpus 4,5)
+2026-10-23T10:43:21Z p3_readout start on gpus  port 29090
+2026-10-23T10:43:31Z p3_readout exit 0 (gpus )
+2026-10-23T10:43:31Z queue finished; failed/skipped: none
+2026-10-23T10:43:31.867810+00:00 p3 ended exit=0; its reservation released
+2026-10-23T10:53:46Z p2_team_c0_s10 exit 0 (gpus 0,1,2,3)
+2026-10-23T10:53:47Z p2_own_recip_s10 start on gpus 0,1,2,3 port 28030
+2026-10-23T13:06:19Z p2_own_recip_s10 exit 0 (gpus 0,1,2,3)
+2026-10-23T13:06:19Z p2_own_c0_s10 start on gpus 0,1,2,3 port 28040
+2026-10-23T15:42:16Z p2_own_c0_s10 exit 0 (gpus 0,1,2,3)
+2026-10-23T15:42:16Z p2_team_c0_s11 start on gpus 0,1,2,3 port 28050
+2026-10-23T18:16:26Z p2_team_c0_s11 exit 0 (gpus 0,1,2,3)
+2026-10-23T18:16:26Z p2_team_c0_s12 start on gpus 0,1,2,3 port 28060
+2026-10-23T20:57:48Z p2_team_c0_s12 exit 0 (gpus 0,1,2,3)
+2026-10-23T20:57:49Z p2_dev_A start on gpus 0,1 port 28070
+2026-10-23T20:57:49Z p2_dev_B start on gpus 2,3 port 28080
+2026-10-23T20:57:59Z p2_dev_B exit 1 (gpus 2,3)
+2026-10-23T20:57:59Z p2_confirm_B skipped (dependency failed)
+2026-10-23T20:57:59Z p2_readout skipped (dependency failed)
+2026-10-23T22:06:49Z p2_dev_A exit 0 (gpus 0,1)
+2026-10-23T22:06:49Z p2_confirm_A start on gpus 0,1 port 28090
+2026-10-23T23:00:06Z p2_confirm_A exit 0 (gpus 0,1)
+2026-10-23T23:00:06Z queue finished; failed/skipped: ['p2_dev_B', 'p2_confirm_B', 'p2_readout']
+2026-10-23T23:00:07.890536+00:00 p2 ended exit=1; its reservation released

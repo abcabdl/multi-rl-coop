@@ -1,0 +1,7 @@
+{
+ "first_run": "/data/fd/zhangrunzhe/h100_results/fullft/team_c0_s10_lr5e-6",
+ "iterations": 20,
+ "healthy": false,
+ "positive_passed": false,
+ "retry_lr": "2e-6"
+}
