@@ -1,0 +1,15 @@
+{
+  "updated_utc": "2026-10-23T05:28:17.652508+00:00",
+  "project": "multi-rl-coop",
+  "state": "P8 recovery: P3 on 0,1; do not use stopclock 2,3",
+  "active_gpus": [
+    0,
+    1
+  ],
+  "reserved_gpus": [
+    0,
+    1
+  ],
+  "run_plan": "/data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/jobs.json",
+  "note": "P3 only 0,1; stopclock rem2 explicitly uses 2,3. P2 waits for its launcher to finish and GPUs 0-3 to be empty."
+}

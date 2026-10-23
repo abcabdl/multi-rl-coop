@@ -1,0 +1,25 @@
+2026-10-23T03:42:24Z p23_precheck start on gpus  port 23000
+2026-10-23T03:42:34Z p23_precheck exit 0 (gpus )
+2026-10-23T03:42:34Z p3_full_s10 start on gpus 0,1 port 23010
+2026-10-23T04:58:44Z p3_full_s10 exit 0 (gpus 0,1)
+2026-10-23T04:58:44Z p3_gate_dev start on gpus 2 port 23020
+2026-10-23T04:59:34Z p3_gate_dev exit 1 (gpus 2)
+2026-10-23T04:59:34Z p3_ladder skipped (dependency failed)
+2026-10-23T04:59:34Z p3_retry_s10 skipped (dependency failed)
+2026-10-23T04:59:34Z p3_full_s11 skipped (dependency failed)
+2026-10-23T04:59:34Z p3_full_s12 skipped (dependency failed)
+2026-10-23T04:59:34Z p3_dev skipped (dependency failed)
+2026-10-23T04:59:34Z p3_confirm skipped (dependency failed)
+2026-10-23T04:59:34Z p3_readout skipped (dependency failed)
+2026-10-23T04:59:34Z p2_smoke skipped (dependency failed)
+2026-10-23T04:59:34Z p2_team_c0_s10 skipped (dependency failed)
+2026-10-23T04:59:34Z p2_own_recip_s10 skipped (dependency failed)
+2026-10-23T04:59:34Z p2_own_c0_s10 skipped (dependency failed)
+2026-10-23T04:59:34Z p2_team_c0_s11 skipped (dependency failed)
+2026-10-23T04:59:34Z p2_team_c0_s12 skipped (dependency failed)
+2026-10-23T04:59:34Z p2_dev_A skipped (dependency failed)
+2026-10-23T04:59:34Z p2_dev_B skipped (dependency failed)
+2026-10-23T04:59:34Z p2_confirm_A skipped (dependency failed)
+2026-10-23T04:59:34Z p2_confirm_B skipped (dependency failed)
+2026-10-23T04:59:34Z p2_readout skipped (dependency failed)
+2026-10-23T04:59:34Z queue finished; failed/skipped: ['p3_gate_dev', 'p3_ladder', 'p3_retry_s10', 'p3_full_s11', 'p3_full_s12', 'p3_dev', 'p3_confirm', 'p3_readout', 'p2_smoke', 'p2_team_c0_s10', 'p2_own_recip_s10', 'p2_own_c0_s10', 'p2_team_c0_s11', 'p2_team_c0_s12', 'p2_dev_A', 'p2_dev_B', 'p2_confirm_A', 'p2_confirm_B', 'p2_readout']

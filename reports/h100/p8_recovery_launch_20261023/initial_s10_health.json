@@ -1,0 +1,36 @@
+{
+  "iterations": 20,
+  "last_five": [
+    {
+      "iteration": 16,
+      "format_rate": 0.8646245059288538,
+      "sampler_logprob_abs_mean": 0.009080691755406815,
+      "tis_mean_weight": 0.9997725275981161
+    },
+    {
+      "iteration": 17,
+      "format_rate": 0.8578431372549019,
+      "sampler_logprob_abs_mean": 0.008216448201271804,
+      "tis_mean_weight": 1.0000060347780881
+    },
+    {
+      "iteration": 18,
+      "format_rate": 0.8923679060665362,
+      "sampler_logprob_abs_mean": 0.007093570365759304,
+      "tis_mean_weight": 1.0000444234760222
+    },
+    {
+      "iteration": 19,
+      "format_rate": 0.927663734115347,
+      "sampler_logprob_abs_mean": 0.006921520736395519,
+      "tis_mean_weight": 1.0000611292896713
+    },
+    {
+      "iteration": 20,
+      "format_rate": 0.9245837414299706,
+      "sampler_logprob_abs_mean": 0.006437932174556136,
+      "tis_mean_weight": 0.9998231409939348
+    }
+  ],
+  "registered_health": false
+}

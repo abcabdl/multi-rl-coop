@@ -1,0 +1,64 @@
+{
+  "previous": {
+    "gpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "gpu_reason": "Latest user assignment; stopclock queues finished, 4-7 occupied by perssyco",
+    "adapter_paths": {
+      "10": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+      "11": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020",
+      "12": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020"
+    },
+    "adapter_sha256": {
+      "10": {
+        "adapter_model.safetensors": "20469c4b93fdd5e0956bd93976f92bbfeb4a0153511b48f35c89ccf9675313df",
+        "adapter_config.json": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+      },
+      "11": {
+        "adapter_model.safetensors": "0024fb238328b1d2fe399a9591f48ea714a95bfcab5bf782c41008d1866deaae",
+        "adapter_config.json": "5040421dc8e1a55235513c53ee1970071392bdd22d54ed5b610c94eb407b6f0d"
+      },
+      "12": {
+        "adapter_model.safetensors": "4874b5d2c2f96bb1addd2ad97c4f9729915bd52150d519657b1d036ab4697793",
+        "adapter_config.json": "5286e49275161abbd64156c09faad1cd0bb967f0cf0de6e20aac090f23506be9"
+      }
+    },
+    "p2_smoke_explicit_gate": "All P8 smoke thresholds plus actual two-device parameter placement",
+    "p2_after": "p3_readout",
+    "training_contracts_changed": false,
+    "extra_research_runs": 0,
+    "permutation": "Descriptive exact rank-sum over all 20 assignments of three full vs three LoRA seeds. Both predeclared one-sided tails reported for each main metric; no direction selected after results."
+  },
+  "recovery": {
+    "created_utc": "2026-10-23T05:28:17.642572+00:00",
+    "previous_attempt": "/data/fd/zhangrunzhe/h100_results/p8_20261023",
+    "previous_partial_report": "1ed742faefd4750fa6f8f7ce85f1d751ac6617b6",
+    "resumed_done": [
+      "p23_precheck",
+      "p3_full_s10"
+    ],
+    "failed_gate_archive": "/data/fd/zhangrunzhe/h100_results/fullft/gate_dev_startup_failed_20261023T0530",
+    "prior_gate_artifacts": [
+      "partner_serve_1792731525/server_command.json",
+      "partner_serve_1792731525/server.log"
+    ],
+    "evaluation_endpoints_previously_completed": 0,
+    "p3_gpus": [
+      0,
+      1
+    ],
+    "p2_gpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "service_adaptation": "Base and full policy on distinct assigned GPUs, 0.75 utilization each; decoding/panel/contracts unchanged.",
+    "prior_failure": "Gate assigned physical GPU 2 while stopclock rem2 was running on GPUs 2,3; cache allocation failed.",
+    "stopclock_launcher": "/data/fd/zhangrunzhe/stopclock/results/h200/rem2_20261023T040719Z",
+    "p2_wait": "Require stopclock command.exit, empty GPUs 0-3, no competing reservation."
+  }
+}

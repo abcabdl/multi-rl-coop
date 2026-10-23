@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-10-23T05:28:17.642572+00:00",
+  "previous_attempt": "/data/fd/zhangrunzhe/h100_results/p8_20261023",
+  "previous_partial_report": "1ed742faefd4750fa6f8f7ce85f1d751ac6617b6",
+  "resumed_done": [
+    "p23_precheck",
+    "p3_full_s10"
+  ],
+  "failed_gate_archive": "/data/fd/zhangrunzhe/h100_results/fullft/gate_dev_startup_failed_20261023T0530",
+  "prior_gate_artifacts": [
+    "partner_serve_1792731525/server_command.json",
+    "partner_serve_1792731525/server.log"
+  ],
+  "evaluation_endpoints_previously_completed": 0,
+  "p3_gpus": [
+    0,
+    1
+  ],
+  "p2_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "service_adaptation": "Base and full policy on distinct assigned GPUs, 0.75 utilization each; decoding/panel/contracts unchanged.",
+  "prior_failure": "Gate assigned physical GPU 2 while stopclock rem2 was running on GPUs 2,3; cache allocation failed.",
+  "stopclock_launcher": "/data/fd/zhangrunzhe/stopclock/results/h200/rem2_20261023T040719Z",
+  "p2_wait": "Require stopclock command.exit, empty GPUs 0-3, no competing reservation."
+}
