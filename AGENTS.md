@@ -1,6 +1,6 @@
 # Agents in this repository
 
-- CURRENT TASK (2026-10-22): `reports/H100_ANCHOR_DIAGNOSTIC_20261022.md` (bounded anchor diagnostic + second-family check). P1–P3 stay paused.
+- CURRENT TASK (2026-10-23): `reports/P8_P2P3_SENSITIVITY_PLAN_20261023.md` — unknown-rate bounds (CPU) first, then P3 (3-seed full FT) and P2 (32B, smoke-gated) via `ops/h200/plan_jobs_p23.py` on GPUs 4-7 only.
 
 - Running experiments on the yixin H100 container: follow `RUNBOOK_H100.md` step by step; stop and report after P0.
 - The experiment design is fixed in `reports/P7_H200_PLAN_20261020.md` (registered gates in `analysis/h200_gates.py`).
