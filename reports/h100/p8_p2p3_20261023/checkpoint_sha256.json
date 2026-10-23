@@ -1,0 +1,10 @@
+{
+  "/data/fd/zhangrunzhe/h100_results/fullft/team_c0_s10_lr5e-6/checkpoints/it0020": {
+    "config.json": "e994791637e733c5022f6c767ec11b4ea4640f34d367339e2df9113b30a7df7e",
+    "model-00001-of-00004.safetensors": "c51146e64f58171fa82d9555659634337024cd6569b2a1f0eb26af977b99162b",
+    "model-00002-of-00004.safetensors": "4abf2ddf7c9256ba3afde89d79dcf6b9ffd1cb1da9e90a340add1021d3bf1a5b",
+    "model-00003-of-00004.safetensors": "5bc771ea76e075d52a44fbc746ed26e6250061e89839d2408778113f00f43174",
+    "model-00004-of-00004.safetensors": "26b4ff36d2f9c4fd75086579f8b6d5f9ab27d66e9d75d50152078b91f4a42138",
+    "model.safetensors.index.json": "e7e4bdc58d3302c97357f27979b270987dd620cf0cd9b1c130e3a51c9d64df95"
+  }
+}

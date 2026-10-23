@@ -1,0 +1,42 @@
+{
+  "queue": {
+    "exit_code": 1,
+    "finished_utc": "2026-10-23T04:59:34.962404+00:00"
+  },
+  "failed_or_skipped": [
+    "p2_team_c0_s10.skipped",
+    "p3_dev.skipped",
+    "p2_confirm_A.skipped",
+    "p2_dev_B.skipped",
+    "p2_own_c0_s10.skipped",
+    "p2_own_recip_s10.skipped",
+    "p2_dev_A.skipped",
+    "p3_readout.skipped",
+    "p3_retry_s10.skipped",
+    "p2_confirm_B.skipped",
+    "p3_gate_dev.failed",
+    "p3_full_s11.skipped",
+    "p3_confirm.skipped",
+    "p2_smoke.skipped",
+    "p3_ladder.skipped",
+    "p2_team_c0_s11.skipped",
+    "p2_readout.skipped",
+    "p2_team_c0_s12.skipped",
+    "p3_full_s12.skipped"
+  ],
+  "finished_utc": "2026-10-23T04:59:58.552433+00:00",
+  "reservation": {
+    "updated_utc": "2026-10-23T04:59:34.962930+00:00",
+    "project": "multi-rl-coop",
+    "state": "P8 queue ended; no additional runs",
+    "active_gpus": [],
+    "reserved_gpus": [],
+    "released_gpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "run_plan": "/data/fd/zhangrunzhe/h100_results/p8_20261023/jobs.json"
+  }
+}

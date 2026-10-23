@@ -1,0 +1,33 @@
+{
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "gpu_reason": "Latest user assignment; stopclock queues finished, 4-7 occupied by perssyco",
+  "adapter_paths": {
+    "10": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020",
+    "11": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s11_20261022/checkpoints/it0020",
+    "12": "/data/fd/zhangrunzhe/h100_results/qwen8b/runs/bounded_team_c0_s12_20261022/checkpoints/it0020"
+  },
+  "adapter_sha256": {
+    "10": {
+      "adapter_model.safetensors": "20469c4b93fdd5e0956bd93976f92bbfeb4a0153511b48f35c89ccf9675313df",
+      "adapter_config.json": "747bea88544fc27cbec3120a99d39f65a335770a8e92f67ac6d8924339e20a43"
+    },
+    "11": {
+      "adapter_model.safetensors": "0024fb238328b1d2fe399a9591f48ea714a95bfcab5bf782c41008d1866deaae",
+      "adapter_config.json": "5040421dc8e1a55235513c53ee1970071392bdd22d54ed5b610c94eb407b6f0d"
+    },
+    "12": {
+      "adapter_model.safetensors": "4874b5d2c2f96bb1addd2ad97c4f9729915bd52150d519657b1d036ab4697793",
+      "adapter_config.json": "5286e49275161abbd64156c09faad1cd0bb967f0cf0de6e20aac090f23506be9"
+    }
+  },
+  "p2_smoke_explicit_gate": "All P8 smoke thresholds plus actual two-device parameter placement",
+  "p2_after": "p3_readout",
+  "training_contracts_changed": false,
+  "extra_research_runs": 0,
+  "permutation": "Descriptive exact rank-sum over all 20 assignments of three full vs three LoRA seeds. Both predeclared one-sided tails reported for each main metric; no direction selected after results."
+}
