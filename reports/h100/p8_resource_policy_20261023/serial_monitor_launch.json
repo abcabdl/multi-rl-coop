@@ -1,0 +1,43 @@
+{
+  "started_utc": "2026-10-23T08:30:25.831993+00:00",
+  "handoff": {
+    "paused_cpu_controller": 2288258,
+    "queues": [
+      {
+        "pid": 2288260,
+        "phase": "p2",
+        "command": "/data/fd/zhangrunzhe/.venv/bin/python -u ops/h200/gpu_queue.py /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/jobs_p2_overlap.json --gpu-control /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/gpu_control_p2.json --state /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/queue --port-base 27000 "
+      },
+      {
+        "pid": 2346043,
+        "phase": "p3",
+        "command": "/data/fd/zhangrunzhe/.venv/bin/python -u ops/h200/gpu_queue.py /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/jobs_p3_overlap.json --gpu-control /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/gpu_control_p3.json --state /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/queue --port-base 25000 "
+      }
+    ]
+  },
+  "no_gpu_jobs_interrupted": true,
+  "policy": {
+    "updated_utc": "2026-10-23T08:29:25.203873+00:00",
+    "p2_gpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "p2_training_parallelism": 1,
+    "p3_gpus": [
+      4,
+      5
+    ],
+    "released_now": [
+      6,
+      7
+    ],
+    "release_after_p3": [
+      4,
+      5
+    ],
+    "user_instruction": "P3结束不要并行 我有别的课题",
+    "auto_expand": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "paused_cpu_controller": 2288258,
+  "queues": [
+    {
+      "pid": 2288260,
+      "phase": "p2",
+      "command": "/data/fd/zhangrunzhe/.venv/bin/python -u ops/h200/gpu_queue.py /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/jobs_p2_overlap.json --gpu-control /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/gpu_control_p2.json --state /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/queue --port-base 27000 "
+    },
+    {
+      "pid": 2346043,
+      "phase": "p3",
+      "command": "/data/fd/zhangrunzhe/.venv/bin/python -u ops/h200/gpu_queue.py /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/jobs_p3_overlap.json --gpu-control /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/gpu_control_p3.json --state /data/fd/zhangrunzhe/h100_results/p8_recovery_20261023/queue --port-base 25000 "
+    }
+  ]
+}
