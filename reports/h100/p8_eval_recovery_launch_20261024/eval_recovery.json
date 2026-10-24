@@ -1,0 +1,33 @@
+{
+  "started_utc": "2026-10-24T00:47:47.169764+00:00",
+  "previous_run": "/data/fd/H100_2_zhangrunzhe/h100_results/p8_storage_recovery_20261023",
+  "original_failure": "P2 dev A/B launched in the same second and requested the same serve_TIMESTAMP directory; B failed before any serving or sampling",
+  "fix": "Service directories include JOB_NAME, nanosecond timestamp and shell PID in eval_dev.sh/eval_confirm.sh",
+  "jobs_to_execute": [
+    "p2_dev_B",
+    "p2_confirm_B",
+    "p2_readout"
+  ],
+  "completed_jobs_adopted": [
+    "p23_precheck",
+    "p2_confirm_A",
+    "p2_dev_A",
+    "p2_own_c0_s10",
+    "p2_own_recip_s10",
+    "p2_smoke",
+    "p2_team_c0_s10",
+    "p2_team_c0_s11",
+    "p2_team_c0_s12"
+  ],
+  "no_completed_evaluation_repeated": true,
+  "no_training_launched": true,
+  "gpus": [
+    0,
+    1
+  ],
+  "previous_partial_report": {
+    "commit": "3b828777b44655f59c5e2ce236cbc171aa39709e",
+    "report": "reports/h100/p8_p2p3_storage_recovery_20261023",
+    "verified_utc": "2026-10-23T23:01:29.880729+00:00"
+  }
+}

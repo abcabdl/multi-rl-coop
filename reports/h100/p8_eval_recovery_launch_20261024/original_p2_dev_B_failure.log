@@ -1,0 +1,9 @@
+2026-10-23T20:57:49Z [p2_dev_B] dev eval qwen32b [LHRSWDK] base_b=BASE own_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/own_c0_s10/checkpoints/it0020 bal_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/own_recip_s10/checkpoints/it0020
+Traceback (most recent call last):
+  File "/workspace/fudan/zhangrunzhe/multi-rl-coop/ops/rl_window.py", line 135, in <module>
+    (serve if args.role == 'serve' else client)(args, command)
+  File "/workspace/fudan/zhangrunzhe/multi-rl-coop/ops/rl_window.py", line 47, in serve
+    output.mkdir(parents=True, exist_ok=False)
+  File "/data/fd/H100_2_zhangrunzhe/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 1116, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/dev/serve_1792789069'
