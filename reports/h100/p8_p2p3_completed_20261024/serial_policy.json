@@ -1,0 +1,24 @@
+{
+  "updated_utc": "2026-10-23T08:29:25.203873+00:00",
+  "p2_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "p2_training_parallelism": 1,
+  "p3_gpus": [
+    4,
+    5
+  ],
+  "released_now": [
+    6,
+    7
+  ],
+  "release_after_p3": [
+    4,
+    5
+  ],
+  "user_instruction": "P3\u7ed3\u675f\u4e0d\u8981\u5e76\u884c \u6211\u6709\u522b\u7684\u8bfe\u9898",
+  "auto_expand": false
+}

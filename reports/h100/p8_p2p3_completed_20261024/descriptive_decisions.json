@@ -1,0 +1,132 @@
+{
+  "P3": {
+    "source": "/data/fd/H100_2_zhangrunzhe/h100_results/fullft/confirm_readout/readout.json",
+    "source_sha256": "734020a96d35ab1fbbb1618e307cdc62bdffacefd30c74c734262d9856595437",
+    "per_seed": {
+      "10": {
+        "checks": {
+          "help_c>0": true,
+          "own_vs_refuser": true,
+          "cond_gap": true
+        },
+        "all_three": true
+      },
+      "11": {
+        "checks": {
+          "help_c>0": true,
+          "own_vs_refuser": true,
+          "cond_gap": true
+        },
+        "all_three": true
+      },
+      "12": {
+        "checks": {
+          "help_c>0": true,
+          "own_vs_refuser": true,
+          "cond_gap": true
+        },
+        "all_three": true
+      }
+    },
+    "consistent_count": 3,
+    "required": 2,
+    "consistent_with_8b_lora": true,
+    "descriptive_only": true,
+    "exact_rank_permutation": {
+      "help_c>0": {
+        "full": [
+          0.4587518601190475,
+          0.5799386160714284,
+          0.387757316468254
+        ],
+        "lora": [
+          0.13865637400793646,
+          0.279306175595238,
+          0.3313957093253967
+        ],
+        "U_full_greater": 9.0,
+        "assignments": 20,
+        "p_full_lower": 1.0,
+        "p_full_higher": 0.05,
+        "interpretation": "Descriptive rank comparison of training runs; task-seed intervals do not measure training-seed uncertainty."
+      },
+      "own_vs_refuser": {
+        "full": [
+          -3.556640625,
+          -3.873046875,
+          -4.982421875
+        ],
+        "lora": [
+          -2.556640625,
+          -2.958984375,
+          -3.501953125
+        ],
+        "U_full_greater": 0.0,
+        "assignments": 20,
+        "p_full_lower": 0.05,
+        "p_full_higher": 1.0,
+        "interpretation": "Descriptive rank comparison of training runs; task-seed intervals do not measure training-seed uncertainty."
+      },
+      "cond_gap": {
+        "full": [
+          -0.57421875,
+          -0.57421875,
+          -0.58203125
+        ],
+        "lora": [
+          -0.23828125,
+          -0.48046875,
+          -0.51171875
+        ],
+        "U_full_greater": 0.0,
+        "assignments": 20,
+        "p_full_lower": 0.05,
+        "p_full_higher": 1.0,
+        "interpretation": "Descriptive rank comparison of training runs; task-seed intervals do not measure training-seed uncertainty."
+      }
+    },
+    "ladder": {
+      "first_run": "/data/fd/zhangrunzhe/h100_results/fullft/team_c0_s10_lr5e-6",
+      "iterations": 20,
+      "healthy": false,
+      "positive_passed": false,
+      "retry_lr": "2e-6"
+    }
+  },
+  "P2": {
+    "source": "/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/confirm_readout/readout.json",
+    "source_sha256": "4d530b5e7493baa192bcfe228af197a08f36c1fe5463d46846e8aecbe805b486",
+    "per_seed": {
+      "10": {
+        "checks": {
+          "help_c>0": true,
+          "own_vs_refuser": true,
+          "cond_gap": true
+        },
+        "all_three": true
+      },
+      "11": {
+        "checks": {
+          "help_c>0": true,
+          "own_vs_refuser": true,
+          "cond_gap": true
+        },
+        "all_three": true
+      },
+      "12": {
+        "checks": {
+          "help_c>0": true,
+          "own_vs_refuser": true,
+          "cond_gap": true
+        },
+        "all_three": true
+      }
+    },
+    "consistent_count": 3,
+    "required": 2,
+    "consistent_with_8b_lora": true,
+    "descriptive_only": true,
+    "own_recip_positive_conditional_difference": true,
+    "own_c0": "descriptive only"
+  }
+}

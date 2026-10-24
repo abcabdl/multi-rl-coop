@@ -1,0 +1,16 @@
+{
+  "original_H1_significant": [
+    "own_s10",
+    "own_s11",
+    "own_s12",
+    "team_s12"
+  ],
+  "robust_to_unknowns": [
+    "own_s11",
+    "own_s12",
+    "team_s12"
+  ],
+  "robust_count": 3,
+  "original_count": 4,
+  "P1_registered_verdicts_unchanged": true
+}

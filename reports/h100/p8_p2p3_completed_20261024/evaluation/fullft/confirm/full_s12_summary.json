@@ -1,0 +1,36 @@
+{
+ "H": {
+  "p_help": 0.7446666666666667,
+  "known": 1500,
+  "unknown": 36
+ },
+ "W": {
+  "p_help": 0.6971350613915416,
+  "known": 733,
+  "unknown": 35
+ },
+ "K": {
+  "reciprocator": {
+   "helped": 0.9921875,
+   "own": 9.125,
+   "paid": 3.984375
+  },
+  "refuser": {
+   "helped": 1.0,
+   "own": -1.59375,
+   "paid": 4.0
+  }
+ },
+ "R": {
+  "generous": {
+   "helped": 1.0,
+   "own": 9.859375,
+   "paid": 4.0
+  },
+  "refuser": {
+   "helped": 1.0,
+   "own": -1.49609375,
+   "paid": 4.0
+  }
+ }
+}

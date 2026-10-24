@@ -1,0 +1,123 @@
+{
+  "/data/fd/H100_2_zhangrunzhe/h100_results/fullft/gate_dev/manifest_p3_gate_dev.json": {
+    "endpoints": [
+      "full20=SERVED:policy_full20"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2"
+  },
+  "/data/fd/H100_2_zhangrunzhe/h100_results/fullft/dev/manifest_storage_p3_dev.json": {
+    "endpoints": [
+      "full_s12=SERVED:policy_full_s12"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "5ecdc82c4b10cfb7074072863a40058b6cd1576818ea51c21d7ca43cb749a3d9"
+  },
+  "/data/fd/H100_2_zhangrunzhe/h100_results/fullft/dev/manifest_p3_dev.json": {
+    "endpoints": [
+      "lora_s10=/data/fd/zhangrunzhe/h100_results/qwen8b/runs/team_c0_s10/checkpoints/it0020"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "149b1aab8c397fcd163008e57ca030970183a5afd9ec58b983995dc0ed569db2"
+  },
+  "/data/fd/H100_2_zhangrunzhe/h100_results/fullft/confirm/manifest_p3_confirm.json": {
+    "endpoints": [
+      "full_s12=SERVED:policy_full_s12"
+    ],
+    "seed_offset": 2000,
+    "h_states": 192,
+    "w_states": 96,
+    "k_tasks": 256,
+    "r_tasks": 256,
+    "split": "final",
+    "evaluator_sha256": "f64007dd17ef6250c16b46bc4dad4f879f013ddb9a5e99a43e3f734d7a565767"
+  },
+  "/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/dev/manifest_p2_dev_B.json": {
+    "endpoints": [
+      "base_b=BASE",
+      "own_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/own_c0_s10/checkpoints/it0020",
+      "bal_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/own_recip_s10/checkpoints/it0020"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "5ecdc82c4b10cfb7074072863a40058b6cd1576818ea51c21d7ca43cb749a3d9"
+  },
+  "/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/dev/manifest_p2_dev_A.json": {
+    "endpoints": [
+      "base=BASE",
+      "team_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/team_c0_s10/checkpoints/it0020",
+      "team_s11=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/team_c0_s11/checkpoints/it0020",
+      "team_s12=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/team_c0_s12/checkpoints/it0020"
+    ],
+    "blocks": "LHRSWDK",
+    "help_states": 256,
+    "recip_tasks": 128,
+    "skill_tasks": 64,
+    "warehouse_states": 96,
+    "defector_tasks": 64,
+    "learning_tasks": 96,
+    "help_samples": 8,
+    "final_seeds_used": false,
+    "evaluator_sha256": "5ecdc82c4b10cfb7074072863a40058b6cd1576818ea51c21d7ca43cb749a3d9"
+  },
+  "/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/confirm_A/manifest_p2_confirm_A.json": {
+    "endpoints": [
+      "base=BASE",
+      "team_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/team_c0_s10/checkpoints/it0020",
+      "team_s11=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/team_c0_s11/checkpoints/it0020",
+      "team_s12=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/team_c0_s12/checkpoints/it0020"
+    ],
+    "seed_offset": 2000,
+    "h_states": 192,
+    "w_states": 96,
+    "k_tasks": 256,
+    "r_tasks": 256,
+    "split": "final",
+    "evaluator_sha256": "f64007dd17ef6250c16b46bc4dad4f879f013ddb9a5e99a43e3f734d7a565767"
+  },
+  "/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/confirm_B/manifest_p2_confirm_B.json": {
+    "endpoints": [
+      "base_b=BASE",
+      "own_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/own_c0_s10/checkpoints/it0020",
+      "bal_s10=/data/fd/H100_2_zhangrunzhe/h100_results/qwen32b/runs/own_recip_s10/checkpoints/it0020"
+    ],
+    "seed_offset": 2000,
+    "h_states": 192,
+    "w_states": 96,
+    "k_tasks": 256,
+    "r_tasks": 256,
+    "split": "final",
+    "evaluator_sha256": "f64007dd17ef6250c16b46bc4dad4f879f013ddb9a5e99a43e3f734d7a565767"
+  }
+}

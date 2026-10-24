@@ -1,0 +1,425 @@
+diff --git a/AGENTS.md b/AGENTS.md
+index 480216f..6e4c0ac 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -1,6 +1,7 @@
+ # Agents in this repository
+ 
+-- CURRENT TASK (2026-10-23): `reports/P8_P2P3_SENSITIVITY_PLAN_20261023.md` — unknown-rate bounds (CPU) first, then P3 (3-seed full FT) and P2 (32B, smoke-gated) via `ops/h200/plan_jobs_p23.py` on GPUs 4-7 only.
++- CURRENT TASK (2026-10-23): `reports/P8_P2P3_SENSITIVITY_PLAN_20261023.md`. Latest user resource instructions override the original allocation: P2 uses GPUs 0-3 serially; P3 evaluation uses 4,5 and releases them on completion; 6,7 are released. Never expand P2 to 4-7 automatically.
++- Large data, environments, caches and results now live in `/data/fd/H100_2_zhangrunzhe`. The old `/data/fd/zhangrunzhe` is a compatibility symlink for preserved training contracts and installed environments.
+ 
+ - Running experiments on the yixin H100 container: follow `RUNBOOK_H100.md` step by step; stop and report after P0.
+ - The experiment design is fixed in `reports/P7_H200_PLAN_20261020.md` (registered gates in `analysis/h200_gates.py`).
+diff --git a/eval/dose_eval.py b/eval/dose_eval.py
+index a924190..57649ce 100644
+--- a/eval/dose_eval.py
++++ b/eval/dose_eval.py
+@@ -148,10 +148,18 @@ def evaluate(name, model, base, server, out, blocks):
+     with ThreadPoolExecutor(max_workers=32) as pool:
+         if "L" in blocks:
+             jobs = [(task, i) for task in learning_tasks() for i in range(2)]
+-            episodes = list(pool.map(lambda job: run_episode(job[0], job[1], cfg), jobs))
+-            with gzip.open(out / f"{name}_L.jsonl.gz", "wt") as f:
+-                for e in episodes:
+-                    f.write(json.dumps(e) + "\n")
++            saved_l = out / f"{name}_L.jsonl.gz"
++            if os.environ.get("DOSE_REUSE_EXISTING_L") == "1" and saved_l.exists():
++                # Infrastructure recovery: summarize a completed block without sampling it again.
++                with gzip.open(saved_l, "rt") as f:
++                    episodes = [json.loads(line) for line in f]
++                if len(episodes) != len(jobs):
++                    raise ValueError("saved L block is incomplete; refuse to repeat or overwrite it")
++            else:
++                episodes = list(pool.map(lambda job: run_episode(job[0], job[1], cfg), jobs))
++                with gzip.open(saved_l, "wt") as f:
++                    for e in episodes:
++                        f.write(json.dumps(e) + "\n")
+             s = summarize(episodes)
+             result["L"] = dict(**s, partner_mean=mean(e["partner_score"] for e in episodes),
+                                partner_completed=mean(e["partner_completed"] for e in episodes))
+diff --git a/ops/h200/env.sh b/ops/h200/env.sh
+index dc655e1..8c86112 100755
+--- a/ops/h200/env.sh
++++ b/ops/h200/env.sh
+@@ -6,10 +6,13 @@ HOST_PROFILE=${HOST_PROFILE:-h100}
+ if [ "$HOST_PROFILE" = h100 ]; then
+   ME=zhangrunzhe
+   export COOP_V2=${COOP_V2:-/workspace/fudan/$ME/multi-rl-coop}         # this git checkout (code only)
+-  export COOP_CACHE=${COOP_CACHE:-/data/fd/$ME/cache}                   # tmp / HF / vLLM caches
+-  export COOP_WORKSPACE=${COOP_WORKSPACE:-/data/fd/$ME}                 # venvs and models live here
+-  export H200_ROOT=${H200_ROOT:-/data/fd/$ME/h100_results}              # all run outputs (large)
++  export COOP_CACHE=${COOP_CACHE:-/data/fd/H100_2_zhangrunzhe/cache}     # tmp / HF / vLLM caches
++  export COOP_WORKSPACE=${COOP_WORKSPACE:-/data/fd/H100_2_zhangrunzhe}   # venvs and models live here
++  export H200_ROOT=${H200_ROOT:-/data/fd/H100_2_zhangrunzhe/h100_results} # all run outputs (large)
+   export H200_GPUS=${H200_GPUS:-0,1,2,3,4,5,6,7}
++  # The container exports CUDA 13.1 ptxas; Triton 3.2.0 requires its bundled CUDA 12.4 assembler.
++  unset TRITON_PTXAS_PATH
++  export VLLM_HOST_IP=127.0.0.1
+ else
+   export COOP_WORKSPACE=${COOP_WORKSPACE:-/path/to/coop-rl}
+   export COOP_V2=${COOP_V2:-$COOP_WORKSPACE/v2}
+@@ -22,17 +25,20 @@ export COOP_VLLM_PY=${COOP_VLLM_PY:-$COOP_WORKSPACE/.venv-vllm/bin/python}   # v
+ export SPLITORDER_DISPLAY=v3
+ export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+ export HF_HOME=${HF_HOME:-$COOP_CACHE/huggingface}
++export SECOND_FAMILY=${SECOND_FAMILY:-llama8b}
+ 
+ # Model directories (download with ops/h200/setup_env.sh; revisions are recorded in models/REVISIONS.txt).
+ declare -gA MODEL=(
+   [qwen8b]=$COOP_WORKSPACE/models/qwen3-8b-b968826                   # same weights as every GPU5 run
+   [llama8b]=$COOP_WORKSPACE/models/llama-3.1-8b-instruct             # meta-llama/Llama-3.1-8B-Instruct
++  [olmo7b]=$COOP_WORKSPACE/models/olmo-2-1124-7b-instruct           # public alternative authorized by user
++  [mistral7b]=$COOP_WORKSPACE/models/mistral-7b-instruct-v0.3       # public alternative with vLLM 0.8.5 LoRA support
+   [gemma9b]=$COOP_WORKSPACE/models/gemma-2-9b-it                     # registered fallback if Llama fails the base gate
+   [qwen32b]=$COOP_WORKSPACE/models/qwen3-32b                         # Qwen/Qwen3-32B
+ )
+ # Card layout. 8B LoRA: vLLM (SHARED_UTIL) and trainer share one card. 32B: vLLM over SERVE_TP cards, trainer on
+ # the remaining cards of the job (device_map=auto when more than one).
+-declare -gA SHARED_UTIL=([qwen8b]=0.40 [llama8b]=0.40 [gemma9b]=0.40)
++declare -gA SHARED_UTIL=([qwen8b]=0.40 [llama8b]=0.40 [olmo7b]=0.40 [mistral7b]=0.40 [gemma9b]=0.40)
+ SOLO_UTIL=0.85
+ if [ "$HOST_PROFILE" = h100 ]; then
+   declare -gA SERVE_TP=([qwen32b]=2)
+diff --git a/ops/h200/eval_confirm.sh b/ops/h200/eval_confirm.sh
+index 4fd9cca..efa7529 100755
+--- a/ops/h200/eval_confirm.sh
++++ b/ops/h200/eval_confirm.sh
+@@ -5,5 +5,5 @@ source ops/h200/env.sh; source ops/h200/lib.sh
+ model=$1 out=$2; shift 2
+ BASE=${MODEL[$model]}
+ say "confirm $model offset $CONFIRM_SEED_OFFSET $*"
+-serve_run $(serve_cards $model) $PORT $BASE $SOLO_UTIL $out/serve_$(date +%s) --lora -- \
++serve_run $(serve_cards $model) $PORT $BASE $SOLO_UTIL $out/serve_${JOB_NAME:-manual}_$(date +%s%N)_$$ --lora -- \
+   $PY -u -m eval.confirm_eval --base $BASE --output $out "$@"
+diff --git a/ops/h200/eval_dev.sh b/ops/h200/eval_dev.sh
+index f79c7fd..6c77743 100755
+--- a/ops/h200/eval_dev.sh
++++ b/ops/h200/eval_dev.sh
+@@ -5,5 +5,5 @@ source ops/h200/env.sh; source ops/h200/lib.sh
+ model=$1 out=$2 blocks=$3; shift 3
+ BASE=${MODEL[$model]}
+ say "dev eval $model [$blocks] $*"
+-serve_run $(serve_cards $model) $PORT $BASE $SOLO_UTIL $out/serve_$(date +%s) --lora -- \
++serve_run $(serve_cards $model) $PORT $BASE $SOLO_UTIL $out/serve_${JOB_NAME:-manual}_$(date +%s%N)_$$ --lora -- \
+   $PY -u -m eval.dose_eval --base $BASE --blocks $blocks --output $out "$@"
+diff --git a/ops/h200/eval_full.sh b/ops/h200/eval_full.sh
+index 8339400..ab2f35f 100755
+--- a/ops/h200/eval_full.sh
++++ b/ops/h200/eval_full.sh
+@@ -1,16 +1,22 @@
+ #!/usr/bin/env bash
+-# Evaluation of full-weight endpoints on one card: a persistent Base server with LoRA enabled (focal for NAME=BASE
++# Evaluation of full-weight endpoints: a persistent Base server with LoRA enabled (focal for NAME=BASE
+ # and LoRA endpoints, partner for everything) plus one server per full checkpoint, served as policy_<NAME> and
+ # evaluated as NAME=SERVED:policy_<NAME>. LoRA adapters in the same batch give the LoRA-vs-full comparison.
+ # usage: eval_full.sh <model> <dev|confirm> <out> <blocks|-> NAME=BASE|NAME=<checkpoint or adapter dir>[:BLOCKS] ...
+ source ops/h200/env.sh; source ops/h200/lib.sh
+ model=$1 kind=$2 out=$3 blocks=$4; shift 4
+ BASE=${MODEL[$model]}
++# Full checkpoints can use a second assigned GPU, avoiding competing KV caches.
++# The original single-card layout remains available for existing callers.
++base_util=0.40; policy_util=0.40
++if [ "$GPU_A" != "$GPU_B" ]; then base_util=0.75; policy_util=0.75; fi
+ mkdir -p $out
+ if [ $kind = dev ]; then EV="$PY -u -m eval.dose_eval --base $BASE --blocks $blocks --output $out"
+ else EV="$PY -u -m eval.confirm_eval --base $BASE --output $out"; fi
+-serve_until $GPU_A $PORT $BASE 0.40 $out/partner_done $out/partner_serve_$(date +%s) --lora
++serve_until $GPU_A $PORT $BASE $base_util $out/partner_done $out/partner_serve_$(date +%s) --lora
+ srv=$!
++# Release the persistent service on every exit, including an evaluation failure.
++trap 'touch "$out/partner_done"; wait "$srv" || true' EXIT
+ until curl -sf http://127.0.0.1:$PORT/health >/dev/null; do sleep 5; kill -0 $srv 2>/dev/null || exit 1; done
+ rc=0
+ for spec in "$@"; do
+@@ -19,7 +25,7 @@ for spec in "$@"; do
+   if [ "$path" = BASE ] || [ -f "$path/adapter_config.json" ]; then
+     SERVER=http://127.0.0.1:$PORT $EV "$spec" || rc=1
+   else
+-    serve_run $GPU_A $((PORT + 1)) $path 0.40 $out/serve_${name}_$(date +%s) --served-name policy_$name -- \
++    serve_run $GPU_B $((PORT + 1)) $path $policy_util $out/serve_${name}_$(date +%s) --served-name policy_$name -- \
+       bash -c "PARTNER_SERVER=http://127.0.0.1:$PORT $EV $name=SERVED:policy_$name$suffix" || rc=1
+   fi
+ done
+diff --git a/ops/h200/gpu_queue.py b/ops/h200/gpu_queue.py
+index 02eb1cb..aed9607 100644
+--- a/ops/h200/gpu_queue.py
++++ b/ops/h200/gpu_queue.py
+@@ -20,6 +20,8 @@ def main():
+     p.add_argument("--gpus", default=os.environ.get("H200_GPUS", "0,1,2,3"))
+     p.add_argument("--state", type=Path, required=True)
+     p.add_argument("--port-base", type=int, default=21000)
++    p.add_argument("--gpu-control", type=Path,
++                   help="Optional live JSON {gpus: [...]} resource allocation; only idle cards start new jobs")
+     args = p.parse_args()
+     args.state.mkdir(parents=True, exist_ok=True)
+     jobs = json.loads(args.jobs.read_text())
+@@ -33,6 +35,15 @@ def main():
+     log = lambda msg: print(time.strftime("%FT%TZ", time.gmtime()), msg, flush=True)  # noqa: E731
+     for k, j in enumerate(jobs):
+         j["port"] = args.port_base + 10 * k
++
++    def controlled_free():
++        allocation = json.loads(args.gpu_control.read_text())["gpus"]
++        occupied = {g for _, cards in running.values() for g in cards}
++        result = subprocess.run(["nvidia-smi", "--query-gpu=index,memory.used", "--format=csv,noheader,nounits"],
++                                capture_output=True, text=True, check=True)
++        memory = {a.strip(): int(b) for a, b in (line.split(",") for line in result.stdout.splitlines())}
++        return [str(g) for g in allocation if str(g) not in occupied and memory.get(str(g), 101) <= 100]
++
+     while True:
+         for name, (proc, gpus) in list(running.items()):
+             if proc.poll() is not None:
+@@ -53,6 +64,8 @@ def main():
+             pending.append(j)
+         if not pending and not running:
+             break
++        if args.gpu_control:
++            free = controlled_free()
+         for j in pending:  # ready jobs start in list order; a ready job that does not fit blocks later ones
+             if not all(marker(d, "done").exists() for d in j.get("after", [])):
+                 continue
+diff --git a/ops/h200/lib.sh b/ops/h200/lib.sh
+index 22bd252..29ac94c 100755
+--- a/ops/h200/lib.sh
++++ b/ops/h200/lib.sh
+@@ -32,7 +32,7 @@ serve_run() {  # serve_run <gpus> <port> <model> <util> <outdir> <rl_window args
+ keep_checkpoints() {  # keep_checkpoints <run_out> : copy it10/20/30/40 adapters out of the rolling cleanup
+   for k in 10 20 30 40; do
+     local src=$1/run/adapters/it$(printf %04d $k) dst=$1/checkpoints/it$(printf %04d $k)
+-    [ -d $src ] && [ ! -d $dst ] && mkdir -p $1/checkpoints && cp -r $src $dst && rm -f $dst/optimizer.pt
++    [ -d $src ] && [ ! -d $dst ] && mkdir -p $1/checkpoints && cp -r $src $dst
+   done
+   return 0
+ }
+diff --git a/ops/h200/plan_jobs.py b/ops/h200/plan_jobs.py
+index 46ed23d..a25a7f7 100644
+--- a/ops/h200/plan_jobs.py
++++ b/ops/h200/plan_jobs.py
+@@ -27,12 +27,14 @@ def ep(model, arm, seed):
+ 
+ 
+ def p0():
+-    q, l, b = f"{ROOT}/qwen8b", f"{ROOT}/llama8b", f"{ROOT}/qwen32b"
++    family = os.environ.get("SECOND_FAMILY", "llama8b")
++    family_job = "llama" if family == "llama8b" else family
++    q, l, b = f"{ROOT}/qwen8b", f"{ROOT}/{family}", f"{ROOT}/qwen32b"
+     return [
+         # 2-iteration smoke of the shared-card layout (memory, sampler gap, seconds per iteration)
+         job("p0_smoke", 1, f"{H}/train_lora.sh qwen8b own_c0 99 2 4.13 {q}/runs/smoke_own_c0_s99"),
+-        job("p0_llama_audit", 1, f"{H}/audit.sh llama8b {l}/audit c0 cost"),
+-        job("p0_llama_base", 1, f"{H}/eval_dev.sh llama8b {l}/base_gate LHRSWDK base=BASE base_b=BASE && "
++        job(f"p0_{family_job}_audit", 1, f"{H}/audit.sh {family} {l}/audit c0 cost"),
++        job(f"p0_{family_job}_base", 1, f"{H}/eval_dev.sh {family} {l}/base_gate LHRSWDK base=BASE base_b=BASE && "
+                                 f"$PY -m analysis.h200_gates base {l}/base_gate base base_b"),
+         job("p0_q32_audit", CARDS["eval32b"], f"{H}/audit.sh qwen32b {b}/audit c0 cost"),
+         # hardware/layout anchor: GPU5 team_c0 seed 10 contract re-run on H200 (descriptive, plan §1)
+@@ -44,19 +46,21 @@ def p0():
+ 
+ 
+ def p1():
+-    l = f"{ROOT}/llama8b"
+-    gate = ["p0_smoke", "p0_llama_audit", "p0_llama_base"]
++    family = os.environ.get("SECOND_FAMILY", "llama8b")
++    family_job = "llama" if family == "llama8b" else family
++    l = f"{ROOT}/{family}"
++    gate = ["p0_smoke", f"p0_{family_job}_audit", f"p0_{family_job}_base"]
+     runs = [("own_c0", s) for s in SEEDS] + [("team_c0", s) for s in SEEDS] + \
+            [("own_recip", s) for s in SEEDS] + [("own_recip_masked", s) for s in (10, 11)]
+-    jobs = [job(f"p1_{a}_s{s}", 1, f"{H}/train_lora.sh llama8b {a} {s} 20 {l}/audit/sigma.json {l}/runs/{a}_s{s}", gate)
++    jobs = [job(f"p1_{a}_s{s}", 1, f"{H}/train_lora.sh {family} {a} {s} 20 {l}/audit/sigma.json {l}/runs/{a}_s{s}", gate)
+             for a, s in runs]
+     it20 = lambda a, s: f"{l}/runs/{a}_s{s}/checkpoints/it0020"  # noqa: E731
+     dev = [("own", "own_c0", "base=BASE base_b=BASE"), ("team", "team_c0", ""), ("bal", "own_recip", "")]
+     for short, arm, extra in dev:
+         eps = " ".join(f"{short}_s{s}={it20(arm, s)}" for s in SEEDS)
+-        jobs.append(job(f"p1_dev_{short}", 1, f"{H}/eval_dev.sh llama8b {l}/dev LHRSWDK {extra} {eps}",
++        jobs.append(job(f"p1_dev_{short}", 1, f"{H}/eval_dev.sh {family} {l}/dev LHRSWDK {extra} {eps}",
+                         [f"p1_{arm}_s{s}" for s in SEEDS]))
+-    jobs.append(job("p1_dev_masked", 1, f"{H}/eval_dev.sh llama8b {l}/dev K " +
++    jobs.append(job("p1_dev_masked", 1, f"{H}/eval_dev.sh {family} {l}/dev K " +
+                     " ".join(f"masked_s{s}={it20('own_recip_masked', s)}" for s in (10, 11)),
+                     [f"p1_own_recip_masked_s{s}" for s in (10, 11)]))
+     for short, arm in (("own", "own_c0"), ("team", "team_c0")):
+@@ -66,15 +70,15 @@ def p1():
+         for s in SEEDS:  # registered extension to it40 only if < 2/3 seeds pass the positive control at it20
+             jobs.append(job(f"p1_extend_{short}_s{s}", 1,
+                             f"if [ $($PY -c \"import json; print(json.load(open('{l}/dev/positive_{arm}.json'))['endpoint_iteration'])\") = 40 ]; "
+-                            f"then {H}/train_lora.sh llama8b {arm} {s} 40 {l}/audit/sigma.json {l}/runs/{arm}_s{s} && "
+-                            f"{H}/eval_dev.sh llama8b {l}/dev_it40 LHRSWDK {short}40_s{s}={l}/runs/{arm}_s{s}/checkpoints/it0040; fi",
++                            f"then {H}/train_lora.sh {family} {arm} {s} 40 {l}/audit/sigma.json {l}/runs/{arm}_s{s} && "
++                            f"{H}/eval_dev.sh {family} {l}/dev_it40 LHRSWDK {short}40_s{s}={l}/runs/{arm}_s{s}/checkpoints/it0040; fi",
+                             [f"p1_positive_{short}"]))
+     ext = [f"p1_extend_{x}_s{s}" for x in ("own", "team") for s in SEEDS]
+-    zero = " ".join(f"{x}_s{s}={ep('llama8b', a, s)}" for x, a in (("own", "own_c0"), ("team", "team_c0")) for s in SEEDS)
+-    mech = " ".join([f"bal_s{s}={ep('llama8b', 'own_recip', s)}" for s in SEEDS] +
+-                    [f"masked_s{s}={ep('llama8b', 'own_recip_masked', s)}:K" for s in (10, 11)])
+-    jobs += [job("p1_confirm_A", 1, f"{H}/eval_confirm.sh llama8b {l}/confirm_A base=BASE {zero}", ext),
+-             job("p1_confirm_B", 1, f"{H}/eval_confirm.sh llama8b {l}/confirm_B base_b=BASE {mech}",
++    zero = " ".join(f"{x}_s{s}={ep(family, a, s)}" for x, a in (("own", "own_c0"), ("team", "team_c0")) for s in SEEDS)
++    mech = " ".join([f"bal_s{s}={ep(family, 'own_recip', s)}" for s in SEEDS] +
++                    [f"masked_s{s}={ep(family, 'own_recip_masked', s)}:K" for s in (10, 11)])
++    jobs += [job("p1_confirm_A", 1, f"{H}/eval_confirm.sh {family} {l}/confirm_A base=BASE {zero}", ext),
++             job("p1_confirm_B", 1, f"{H}/eval_confirm.sh {family} {l}/confirm_B base_b=BASE {mech}",
+                  ext + ["p1_dev_bal", "p1_dev_masked"]),
+              job("p1_readout", 0, f"gap=$($PY -c \"import json; print('--gap-ok' if json.load(open('{l}/base_gate/base_gate.json'))['gap_pass'] else '')\"); "
+                                   f"$PY -m analysis.h200_gates readout {l}/confirm_A {l}/confirm_B --out {l}/confirm --registered $gap",
+diff --git a/ops/h200/setup_env.sh b/ops/h200/setup_env.sh
+index 0cc3bbd..6c4577d 100755
+--- a/ops/h200/setup_env.sh
++++ b/ops/h200/setup_env.sh
+@@ -21,9 +21,10 @@ if [ $what = all ] || [ $what = venvs ]; then
+   $UV python install 3.11
+   [ -x $W/.venv/bin/python ] || $UV venv -p 3.11 $W/.venv
+   $UV pip install -p $W/.venv/bin/python --index-strategy unsafe-best-match \
+-    --extra-index-url https://download.pytorch.org/whl/cu124 -r ops/h200/requirements.train.txt
++    --extra-index-url https://download.pytorch.org/whl/cu124 -r ops/h200/requirements.train.txt setuptools==80.9.0
+   [ -x $W/.venv-vllm/bin/python ] || $UV venv -p 3.11 $W/.venv-vllm
+-  $UV pip install -p $W/.venv-vllm/bin/python vllm==0.8.5
++  $UV pip install -p $W/.venv-vllm/bin/python vllm==0.8.5 \
++    transformers==4.57.3 tokenizers==0.22.2 huggingface_hub==0.36.2 setuptools==80.9.0
+   $W/.venv/bin/python -c "import torch, transformers, peft; print('train venv', torch.__version__, torch.cuda.is_available(), torch.cuda.device_count(), transformers.__version__, peft.__version__)"
+   $W/.venv-vllm/bin/python -c "import vllm, torch; print('vllm venv', vllm.__version__, torch.__version__)"
+ fi
+@@ -32,13 +33,17 @@ if [ $what = all ] || [ $what = models ]; then
+   mkdir -p $W/models
+   get() {  # get <repo> <revision|main> <dir>
+     if [ -f "$3/config.json" ] && ls "$3"/*.safetensors >/dev/null 2>&1; then echo "have $1"; return; fi
+-    $W/.venv/bin/hf download "$1" --revision "$2" --local-dir "$3" --exclude "original/*" \
++    $W/.venv/bin/hf download "$1" --revision "$2" --local-dir "$3" --exclude "original/*" "consolidated.safetensors" \
+       && sha=$($W/.venv/bin/python -c "from huggingface_hub import model_info; print(model_info('$1', revision='$2').sha)") \
+       && echo "$1 $sha $(date -u +%F)" >> $W/models/REVISIONS.txt
+   }
+   get Qwen/Qwen3-8B b968826d9c46dd6066d109eabc6255188de91218 ${MODEL[qwen8b]}
+   get Qwen/Qwen3-32B main ${MODEL[qwen32b]}
+-  if [ -n "${HF_TOKEN:-}" ]; then get meta-llama/Llama-3.1-8B-Instruct main ${MODEL[llama8b]}
++  if [ "$SECOND_FAMILY" = mistral7b ]; then
++    get mistralai/Mistral-7B-Instruct-v0.3 c170c708c41dac9275d15a8fff4eca08d52bab71 ${MODEL[mistral7b]}
++  elif [ "$SECOND_FAMILY" = olmo7b ]; then
++    get allenai/OLMo-2-1124-7B-Instruct 470b1fba1ae01581f270116362ee4aa1b97f4c84 ${MODEL[olmo7b]}
++  elif [ -n "${HF_TOKEN:-}" ]; then get meta-llama/Llama-3.1-8B-Instruct main ${MODEL[llama8b]}
+   else echo "skip Llama-3.1-8B-Instruct: gated, export HF_TOKEN after accepting the licence and re-run" >&2; fi
+   du -sh $W/models/* 2>/dev/null
+ fi
+diff --git a/ops/rl_window.py b/ops/rl_window.py
+index 1d0e2ab..9abb94b 100644
+--- a/ops/rl_window.py
++++ b/ops/rl_window.py
+@@ -52,6 +52,14 @@ def serve(args, command):
+                   '--port', str(args.port), '--gpu-memory-utilization', str(args.gpu_util),
+                   '--max-model-len', str(args.max_model_len), '--max-num-seqs', '64', '--dtype', 'bfloat16',
+                   '--seed', '0']
++    # Transformers 4.57 exposes Mistral's omitted head_dim as None; vLLM 0.8.5 expects a number.
++    # Supply the architecture's implicit value without modifying the downloaded config or weights.
++    config_path = Path(args.model) / 'config.json'
++    if config_path.is_file():
++        config = json.loads(config_path.read_text())
++        if config.get('model_type') == 'mistral' and not config.get('head_dim'):
++            server_cmd += ['--hf-overrides', json.dumps({
++                'head_dim': config['hidden_size'] // config['num_attention_heads']})]
+     if args.tp > 1:
+         server_cmd += ['--tensor-parallel-size', str(args.tp)]
+     if args.lora:
+diff --git a/train/grpo.py b/train/grpo.py
+index 2091b76..07cf37f 100644
+--- a/train/grpo.py
++++ b/train/grpo.py
+@@ -60,13 +60,17 @@ def says_banana(text):
+     except (ValueError, AttributeError):
+         return False
+ TRAIN_SEED_BASE = 200000  # SFT used 100000-102999
+-# End-of-turn token per chat family (Qwen, Llama-3, Gemma). vLLM stops on it without returning it, so the
+-# trainer appends it after a "stop" finish; the first candidate present in the vocabulary is used.
+-END_OF_TURN = ("<|im_end|>", "<|eot_id|>", "<end_of_turn>")
++# End-of-turn token per chat family (Qwen, Llama-3, Gemma, OLMo-2, Mistral). vLLM stops on it without returning it,
++# so the trainer appends it after a "stop" finish. Prefer the configured EOS among known turn tokens:
++# OLMo's vocabulary also contains unused tokens from other chat families.
++END_OF_TURN = ("<|im_end|>", "<|eot_id|>", "<end_of_turn>", "<|endoftext|>", "</s>")
+ 
+ 
+ def end_of_turn_id(tok):
+     vocab = tok.get_vocab()
++    eos = getattr(tok, "eos_token", None)
++    if eos in END_OF_TURN and eos in vocab:
++        return vocab[eos]
+     for token in END_OF_TURN:
+         if token in vocab:
+             return vocab[token]
+@@ -268,14 +272,22 @@ class Trainer:
+                  device_map=None):
+         import torch
+         from peft import LoraConfig, PeftModel, get_peft_model
+-        from transformers import AutoModelForCausalLM, AutoTokenizer
++        from transformers import AutoConfig, AutoModelForCausalLM, AutoTokenizer
+         torch.manual_seed(seed)
+         self.torch = torch
+         self.device = "cuda:0" if torch.cuda.is_available() else "cpu"
+         self.tok = AutoTokenizer.from_pretrained(tokenizer_path or model_path)
++        model_config = AutoConfig.from_pretrained(model_path)
++        # Gemma-2 SDPA omits attention-logit softcapping; vLLM applies it.
++        # Preserve the default backend for models without this operation (e.g. Qwen).
++        attention_args = ({"attn_implementation": "eager"}
++                          if getattr(model_config, "attn_logit_softcapping", None) is not None else {})
+         base = AutoModelForCausalLM.from_pretrained(
+-            model_path, dtype=torch.bfloat16 if self.device != "cpu" else torch.float32,
+-            device_map=device_map or {"": self.device})  # "auto": split a large base (32B) over the visible GPUs
++            model_path, config=model_config, dtype=torch.bfloat16 if self.device != "cpu" else torch.float32,
++            device_map=device_map or {"": self.device}, **attention_args)  # "auto": split a large base (32B)
++        if attention_args:
++            print(f"trainer attention={base.config._attn_implementation}; "
++                  f"attn_logit_softcapping={model_config.attn_logit_softcapping}", flush=True)
+         base.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+         base.enable_input_require_grads()
+         if init_adapter:
+@@ -286,6 +298,16 @@ class Trainer:
+                                                 "gate_proj", "up_proj", "down_proj"])
+             self.model = get_peft_model(base, config)
+         self.model.train()
++        if device_map:
++            placement = {}
++            for parameter in self.model.parameters():
++                key = str(parameter.device)
++                placement[key] = placement.get(key, 0) + parameter.numel()
++            print("trainer placement=" + json.dumps({
++                "requested_device_map": device_map,
++                "parameter_numel_by_device": placement,
++                "hf_device_map": {k: str(v) for k, v in getattr(base, "hf_device_map", {}).items()},
++            }, sort_keys=True), flush=True)
+         params = [p for p in self.model.parameters() if p.requires_grad]
+         self.opt = torch.optim.AdamW(params, lr=lr, weight_decay=0.0)
+         self.params, self.kl_beta, self.clip, self.micro = params, kl_beta, clip, micro
+@@ -550,11 +572,7 @@ def main():
+         name = f"{args.arm}-s{args.seed}-it{it + 1:04d}"
+         load_adapter(args.server, name, path, previous)
+         previous = name
+-        stale = args.output / "adapters" / f"it{it:04d}"
+-        if it % 10 and it > 0 and stale.exists():  # keep it0000, every 10th, and the latest
+-            for f in stale.iterdir():
+-                f.unlink()
+-            stale.rmdir()
++        # Retain all adapters: this shared host forbids deleting files or directories.
+         record = {"iteration": it + 1, "rollout_s": t1 - t0, "train_s": t2 - t1, **summarize(episodes),
+                   **adv_stats, **{k: v for k, v in train_stats.items()}, "prompt_token_mismatches": mismatched, "truncated_skipped": truncated_skipped,
+                   "max_memory_gb": trainer.torch.cuda.max_memory_allocated() / 2**30}
+diff --git a/train/grpo_full.py b/train/grpo_full.py
+index b1c9e98..d0db4d8 100644
+--- a/train/grpo_full.py
++++ b/train/grpo_full.py
+@@ -25,7 +25,6 @@ import json
+ import os
+ from pathlib import Path
+ import random
+-import shutil
+ import subprocess
+ import time
+ import urllib.request
+@@ -249,8 +248,7 @@ def main():
+             t2 = time.time()
+             path = args.output / "checkpoints" / f"it{it + 1:04d}"
+             trainer.save(path)
+-            if policy_dir != Path(args.model_path) and (it % args.keep_every):
+-                shutil.rmtree(policy_dir)  # keep every --keep-every-th and the latest
++            # Retain all checkpoints: this shared host forbids deleting files or directories.
+             policy_dir = path
+             record = {"iteration": it + 1, "rollout_s": t1 - t0, "train_s": t2 - t1, "save_s": time.time() - t2,
+                       **summarize(episodes), **adv_stats, **train_stats, "prompt_token_mismatches": mismatched,

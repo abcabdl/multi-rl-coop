@@ -1,0 +1,7 @@
+2026-10-24T00:47:47Z p2_dev_B start on gpus 0,1 port 30080
+2026-10-24T01:39:59Z p2_dev_B exit 0 (gpus 0,1)
+2026-10-24T01:39:59Z p2_confirm_B start on gpus 0,1 port 30100
+2026-10-24T02:19:08Z p2_confirm_B exit 0 (gpus 0,1)
+2026-10-24T02:19:08Z p2_readout start on gpus  port 30110
+2026-10-24T02:19:18Z p2_readout exit 0 (gpus )
+2026-10-24T02:19:18Z queue finished; failed/skipped: none
