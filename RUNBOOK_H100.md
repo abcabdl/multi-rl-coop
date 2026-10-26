@@ -19,7 +19,7 @@
 2. **不开 SSH、隧道或监听端口**。运维有监控。vLLM 只监听 127.0.0.1，这是允许的。
 3. **路径**：
    - 代码在 `/workspace/fudan/zhangrunzhe/multi-rl-coop`；
-   - 环境、模型、结果、缓存都在 `/data/fd/zhangrunzhe`；
+   - 环境、模型、结果、缓存都在 `/workspace/fudan/zhangrunzhe/data`（2026-10-25 从 `/data/fd/zhangrunzhe` 迁来；迁移后先跑文末"迁移后检查"）；
    - 不碰其他人的目录。
 4. **停多卡任务**：先 Ctrl+Z，再 `kill %作业号`。停队列：`kill <queue pid>`，pid 在 `$H200_ROOT/queue.log` 第一行附近。
 5. **不改训练合同**：lr、σ、TIS、KL、每轮局数、温度都不能改。唯一允许的调整：OOM 时在 `TRAIN_ARGS` 末尾加 `--micro 2` 或 `--micro 1`。这只改梯度累积的分块，损失不变。改了要在汇报里写明。
@@ -41,17 +41,17 @@ bash ops/h200/setup_env.sh models             # Qwen3-8B（GPU5 同一 revision�
   HF_TOKEN=... bash ops/h200/setup_env.sh models
   ```
   token 不要写进任何文件，也不要提交。
-- **检查**：setup 最后会打印 `train venv 2.6.0+cu124 True 8 ...` 和 `vllm venv 0.8.5 ...`。`/data/fd/zhangrunzhe/models/REVISIONS.txt` 里会记录各模型的 revision。
+- **检查**：setup 最后会打印 `train venv 2.6.0+cu124 True 8 ...` 和 `vllm venv 0.8.5 ...`。`/workspace/fudan/zhangrunzhe/data/models/REVISIONS.txt` 里会记录各模型的 revision。
 
 ## 第 1 步：P0 冒烟（约 2–3 小时），然后停下来汇报
 
 ```bash
 cd /workspace/fudan/zhangrunzhe/multi-rl-coop
 HOST_PROFILE=h100 bash ops/h200/run.sh p0
-tail -f /data/fd/zhangrunzhe/h100_results/queue.log      # 全部作业结束后会打印 queue finished
+tail -f /workspace/fudan/zhangrunzhe/data/h100_results/queue.log      # 全部作业结束后会打印 queue finished
 ```
 
-每个作业的日志在 `$H200_ROOT/queue/<作业名>.log`，`$H200_ROOT = /data/fd/zhangrunzhe/h100_results`。
+每个作业的日志在 `$H200_ROOT/queue/<作业名>.log`，`$H200_ROOT = /workspace/fudan/zhangrunzhe/data/h100_results`。
 
 逐项检查，写进 `reports/h100/P0_READOUT.md`：
 
@@ -104,3 +104,18 @@ HOST_PROFILE=h100 bash ops/h200/run.sh p0 p1 p2 p3     # 已完成的 P0 作业�
 - **OOM**：按规则 5 处理。32B 训练器 OOM 时先确认 `device_map auto` 生效，日志里应有 `trainer gpus a,b`。
 - **vLLM 起不来**：看 `.../serve/server.log`。不要改 `--conservative`（eager、不开 prefix cache），这是所有主实验共用的采样合同。
 - **拿不准就停下来问用户**，不要自行改设计。
+
+
+## 迁移后检查（2026-10-25，数据从 /data/fd/zhangrunzhe 迁到 /workspace/fudan/zhangrunzhe/data 之后先做一次）
+
+venv 写死了建环境时的绝对路径，整体挪目录后可能失效；指向旧路径的符号链接也会失效。
+
+```bash
+cd /workspace/fudan/zhangrunzhe/multi-rl-coop && git pull --ff-only
+bash -c 'source ops/h200/env.sh; echo COOP_WORKSPACE=$COOP_WORKSPACE H200_ROOT=$H200_ROOT COOP_CACHE=$COOP_CACHE; "$PY" -c "import sys, torch; print(sys.prefix, torch.__version__)"; head -1 $COOP_WORKSPACE/.venv/bin/pip'
+#   路径都应在 /workspace/fudan/zhangrunzhe/data 下；sys.prefix = $COOP_WORKSPACE/.venv；pip 第一行不应含 /data/fd
+find /workspace/fudan/zhangrunzhe/data -maxdepth 3 -type l -lname '/data/fd/*' | head    # 应无输出
+grep -n 'large data' /workspace/fudan/zhangrunzhe/AGENTS.md                              # 应为 /workspace/fudan/zhangrunzhe/data（zrz_codex.sh 下次启动时自动改）
+```
+
+有任一项不对，先停下把输出发回来，不要删除或重建。

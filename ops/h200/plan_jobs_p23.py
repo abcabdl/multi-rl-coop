@@ -11,7 +11,7 @@ List order is priority (P3 first: fewer cards, shorter). A ready job that does n
 import json
 import os
 
-ROOT = os.environ.get("H200_ROOT", "/data/fd/zhangrunzhe/h100_results")
+ROOT = os.environ.get("H200_ROOT", "/workspace/fudan/zhangrunzhe/data/h100_results")
 H = "ops/h200"
 SEEDS = (10, 11, 12)
 CARDS = dict(lora32b=4, eval32b=2, full=2, eval8b=1)

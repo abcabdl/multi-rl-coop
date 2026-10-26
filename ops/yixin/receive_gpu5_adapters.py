@@ -38,7 +38,7 @@ def digest(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed", type=int, action="append", choices=(11, 12))
-    parser.add_argument("--root", type=Path, default=Path("/data/fd/zhangrunzhe/imported"))
+    parser.add_argument("--root", type=Path, default=Path("/workspace/fudan/zhangrunzhe/data/imported"))
     args = parser.parse_args()
     for seed in args.seed or (11, 12):
         receive(seed, args.root / f"gpu5_team20_s{seed}")

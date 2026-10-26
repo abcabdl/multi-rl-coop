@@ -161,10 +161,14 @@ EOF
 [ -f "$WORK/AGENTS.md" ] || cat > "$WORK/AGENTS.md" <<'EOF'
 # Rules for agents on this shared machine
 - Never delete files or directories (no rm, rmdir, git clean, find -delete, rsync --delete). Ask the user instead.
-- Code goes in /workspace/fudan/zhangrunzhe, large data in /data/fd/zhangrunzhe. Do not touch other users' folders.
+- Code goes in /workspace/fudan/zhangrunzhe, large data in /workspace/fudan/zhangrunzhe/data. Do not touch other users' folders.
 - Do not open SSH connections, tunnels or listening ports; ops monitors them.
 - Stop multi-GPU jobs with Ctrl+Z then kill %<job>, not Ctrl+C.
 EOF
+# 2026-10-25 data moved from /data/fd to /workspace/fudan/zhangrunzhe/data: update the data rule of an existing AGENTS.md in place
+if grep -q 'large data in /data/fd/zhangrunzhe' "$WORK/AGENTS.md"; then
+  sed -i 's#large data in /data/fd/zhangrunzhe#large data in /workspace/fudan/zhangrunzhe/data#' "$WORK/AGENTS.md"
+fi
 
 cd "$WORK"
 echo "启动 Codex：CPA $CPA，模型 $MODEL，工作目录 $WORK，沙箱 $SANDBOX。"

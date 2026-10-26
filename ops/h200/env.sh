@@ -5,10 +5,11 @@ HOST_PROFILE=${HOST_PROFILE:-h100}
 
 if [ "$HOST_PROFILE" = h100 ]; then
   ME=zhangrunzhe
+  ZRZ_DATA=${ZRZ_DATA:-/workspace/fudan/$ME/data}                     # all large data (moved from /data/fd/$ME on 2026-10-25)
   export COOP_V2=${COOP_V2:-/workspace/fudan/$ME/multi-rl-coop}         # this git checkout (code only)
-  export COOP_CACHE=${COOP_CACHE:-/data/fd/$ME/cache}                   # tmp / HF / vLLM caches
-  export COOP_WORKSPACE=${COOP_WORKSPACE:-/data/fd/$ME}                 # venvs and models live here
-  export H200_ROOT=${H200_ROOT:-/data/fd/$ME/h100_results}              # all run outputs (large)
+  export COOP_CACHE=${COOP_CACHE:-$ZRZ_DATA/cache}                   # tmp / HF / vLLM caches
+  export COOP_WORKSPACE=${COOP_WORKSPACE:-$ZRZ_DATA}                 # venvs and models live here
+  export H200_ROOT=${H200_ROOT:-$ZRZ_DATA/h100_results}              # all run outputs (large)
   export H200_GPUS=${H200_GPUS:-0,1,2,3,4,5,6,7}
 else
   export COOP_WORKSPACE=${COOP_WORKSPACE:-/path/to/coop-rl}
